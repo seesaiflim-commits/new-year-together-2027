@@ -3,6 +3,7 @@
 
 
 
+
 <!DOCTYPE html>
 <html lang="th">
 <head>
@@ -16,31 +17,43 @@
 
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:#080d2b;color:#fff;font-family:Kanit,sans-serif;overflow-x:hidden}
+body{
+margin:0;background:#080d2b;color:#fff;
+font-family:Kanit,sans-serif;overflow-x:hidden
+}
 
 #world{
-height:100svh;min-height:570px;position:relative;overflow:hidden;
+height:100svh;min-height:570px;position:relative;
+overflow:hidden;
 background:radial-gradient(circle at 50% 38%,#493064 0,#1a2257 42%,#08133b 100%)
 }
 #scene{position:absolute;inset:0;width:100%;height:100%}
-.shade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,#050a2480 0%,transparent 32%,transparent 65%,#080d2be8 100%)}
-
+.shade{
+position:absolute;inset:0;pointer-events:none;
+background:linear-gradient(180deg,#050a2480,transparent 32%,transparent 65%,#080d2be8)
+}
 .top{
-position:absolute;top:70px;left:0;right:0;text-align:center;
-z-index:2;padding:0 12px;text-shadow:0 3px 14px #000
+position:absolute;top:70px;left:0;right:0;
+text-align:center;z-index:2;padding:0 12px;
+text-shadow:0 3px 14px #000
 }
 .kicker{font-size:11px;letter-spacing:4px;color:#ffd8ef}
-h1{font:600 clamp(32px,6vw,58px)/1.1 'Playfair Display',serif;margin:8px 0;color:#fff;text-shadow:0 0 22px #ffb7dd80}
+h1{
+font:600 clamp(32px,6vw,58px)/1.1 'Playfair Display',serif;
+margin:8px 0;color:#fff;text-shadow:0 0 22px #ffb7dd80
+}
 .top p{margin:4px 0;color:#f9e2f2;font-weight:300;font-size:14px}
 
 .countbox{
 position:absolute;z-index:3;top:48%;left:50%;
-transform:translate(-50%,-50%);text-align:center;min-width:170px;width:95%
+transform:translate(-50%,-50%);
+text-align:center;min-width:170px;width:95%
 }
-.countlabel{font-size:12px;letter-spacing:3px;color:#ffe0ef;text-shadow:0 2px 10px #000}
+.countlabel{font-size:12px;letter-spacing:3px;color:#ffe0ef}
 .countnum{
 font:700 clamp(54px,13vw,120px)/1.1 'Playfair Display',serif;
-color:#fff;text-shadow:0 0 12px #ffb6d9,0 0 45px #ff5bb2,0 5px 10px #000;
+color:#fff;
+text-shadow:0 0 12px #ffb6d9,0 0 45px #ff5bb2,0 5px 10px #000;
 animation:pulse 1s infinite alternate;white-space:nowrap
 }
 @keyframes pulse{to{transform:scale(1.04);filter:brightness(1.3)}}
@@ -48,36 +61,47 @@ animation:pulse 1s infinite alternate;white-space:nowrap
 .sign{
 display:inline-block;margin-top:12px;padding:10px 24px;
 background:linear-gradient(100deg,#ff9ecb,#ffe0a8);
-border:3px solid #fff5;border-radius:999px;color:#46233f;
-font-weight:600;font-size:20px;box-shadow:0 5px 24px #ff8ecb80;cursor:pointer
+border:3px solid #fff5;border-radius:999px;
+color:#46233f;font-weight:600;font-size:20px;
+box-shadow:0 5px 24px #ff8ecb80;cursor:pointer
 }
 .sign:active{transform:scale(.96)}
 
 .status{
-position:absolute;bottom:22px;left:0;right:0;text-align:center;
-z-index:3;font-size:13px;color:#f9e5f4;text-shadow:0 2px 8px #000;padding:0 12px
+position:absolute;bottom:22px;left:0;right:0;
+text-align:center;z-index:3;font-size:13px;
+color:#f9e5f4;text-shadow:0 2px 8px #000;padding:0 12px
 }
-.controls{position:absolute;z-index:5;right:14px;top:14px;display:flex;gap:8px}
-
+.controls{
+position:absolute;z-index:5;right:14px;top:14px;
+display:flex;gap:8px
+}
 button{
-font:500 13px Kanit,sans-serif;border:0;border-radius:999px;
-padding:10px 15px;background:linear-gradient(100deg,#ffacd2,#ffe2b9);
+font:500 13px Kanit,sans-serif;border:0;
+border-radius:999px;padding:10px 15px;
+background:linear-gradient(100deg,#ffacd2,#ffe2b9);
 color:#43213d;cursor:pointer;box-shadow:0 4px 18px #0004
 }
 button.alt{background:#101b46b8;border:1px solid #ffffff55;color:#fff}
 
 main{max-width:850px;margin:auto;padding:24px 15px 60px}
 .intro{text-align:center;padding:15px 10px 25px}
-.intro h2{font:600 30px 'Playfair Display',serif;margin:0 0 7px;color:#ffd5e9}
+.intro h2{
+font:600 30px 'Playfair Display',serif;
+margin:0 0 7px;color:#ffd5e9
+}
 .intro p{color:#d9d7f0;font-weight:300;margin:0}
 
 .cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .card{
 background:linear-gradient(145deg,#ffffff14,#ffffff08);
-border:1px solid #ffffff26;border-radius:22px;padding:20px;
-box-shadow:0 15px 45px #0003
+border:1px solid #ffffff26;border-radius:22px;
+padding:20px;box-shadow:0 15px 45px #0003
 }
-.card h3{text-align:center;margin:0 0 5px;color:#ffe0ef;font-size:18px;font-weight:500}
+.card h3{
+text-align:center;margin:0 0 5px;
+color:#ffe0ef;font-size:18px;font-weight:500
+}
 .hint{text-align:center;color:#cfc5e2;font-size:12px;margin:0 0 14px}
 
 input,textarea{
@@ -89,13 +113,11 @@ input::placeholder,textarea::placeholder{color:#bfb6d1}
 textarea{min-height:75px;resize:vertical}
 .row{display:flex;gap:8px;margin-top:7px}
 .row button{flex:1}
-
 #messages{display:grid;gap:8px;margin-top:12px;max-height:230px;overflow:auto}
 .msg{padding:10px 12px;border-radius:12px;background:#ffffff12;overflow-wrap:anywhere}
 .msg b{color:#ffbedc}
 .msg p{margin:3px 0 0;font-weight:300;white-space:pre-wrap}
 .empty{text-align:center;color:#bfb6d1;font-size:13px;padding:12px}
-
 .qr{text-align:center}
 .qrbox{
 display:inline-flex;min-width:180px;min-height:180px;
@@ -105,10 +127,9 @@ border-radius:15px;padding:9px
 .qrbox img{width:180px;height:180px;display:none}
 .qrbox span{color:#49324c;font-size:12px;max-width:155px}
 .small{font-size:11px;color:#bdb2d1;line-height:1.7;margin-top:12px}
+footer{text-align:center;color:#bdb2d1;font-size:12px;margin:25px 0 0}
 
 audio{display:none}
-
-footer{text-align:center;color:#bdb2d1;font-size:12px;margin:25px 0 0}
 
 .floating-wish{
 position:fixed;z-index:20;left:var(--x);bottom:-45px;
@@ -131,7 +152,6 @@ background:#070b25df;backdrop-filter:blur(7px)
 }
 .midnight-wish.show{display:flex;animation:midFade .8s ease both}
 @keyframes midFade{from{opacity:0}to{opacity:1}}
-
 .midnight-card{
 width:min(92vw,480px);padding:30px 22px;text-align:center;
 border:1px solid #ffd9ed99;border-radius:26px;
@@ -140,8 +160,14 @@ box-shadow:0 0 55px #ff8fc866
 }
 .midnight-sparkle{font-size:28px;color:#ffe0a8;letter-spacing:10px}
 .midnight-small{font-size:11px;letter-spacing:4px;color:#ffd8ef}
-.midnight-card h2{font:600 clamp(28px,7vw,42px) 'Playfair Display',serif;color:#fff;margin:12px 0 0}
-.midnight-year{font:700 56px 'Playfair Display',serif;color:#ffd6e9;text-shadow:0 0 25px #ff8fc8}
+.midnight-card h2{
+font:600 clamp(28px,7vw,42px) 'Playfair Display',serif;
+color:#fff;margin:12px 0 0
+}
+.midnight-year{
+font:700 56px 'Playfair Display',serif;
+color:#ffd6e9;text-shadow:0 0 25px #ff8fc8
+}
 .midnight-card p{line-height:1.9;color:#fff0f8}
 .midnight-note{font-size:14px;color:#ffe0a8!important}
 
@@ -154,9 +180,7 @@ box-shadow:0 0 55px #ff8fc866
 .top p{font-size:12px}
 .countnum{font-size:clamp(48px,12vw,76px)}
 }
-@media(max-width:480px){
-.midnight-card{padding:24px 16px}
-}
+@media(max-width:480px){.midnight-card{padding:24px 16px}}
 </style>
 </head>
 
@@ -182,7 +206,9 @@ box-shadow:0 0 55px #ff8fc866
 <button class="sign" id="yearSign" type="button">NEXT 2027 🎆</button>
 </div>
 
-<div class="status" id="status">เมืองแห่งความสุขกำลังรอทุกคนอยู่ ✨</div>
+<div class="status" id="status">
+เมืองแห่งความสุขกำลังรอทุกคนอยู่ ✨
+</div>
 </section>
 
 <main>
@@ -206,7 +232,7 @@ box-shadow:0 0 55px #ff8fc866
 <button class="alt" id="reload" type="button">รีเฟรช</button>
 </div>
 
-<div class="hint" id="connection" style="margin-top:12px">
+<div class="hint" style="margin-top:12px">
 โหมดในเครื่อง: ข้อความจะแสดงเฉพาะเบราว์เซอร์นี้
 </div>
 
@@ -236,8 +262,15 @@ box-shadow:0 0 55px #ff8fc866
 
 </div>
 
-<!-- เครื่องเล่นเพลงซ่อนอยู่ ไม่มีเมนูหรือปุ่มเปิดเพลง -->
-<audio id="songAudio" autoplay playsinline preload="auto"></audio>
+<!-- เครื่องเล่นเพลงซ่อน ไม่มีเมนู -->
+
+<audio id="song1" preload="auto" autoplay playsinline>
+<source src="TATTOO%20COLOUR%20-%20No.1%20%5BOfficial%20Lyrics%5D.mp4" type="video/mp4">
+</audio>
+
+<audio id="song2" preload="auto" playsinline>
+<source src="TATTOO%20COLOUR%201-100%20%5BMusic%20Video%5D.mp4" type="video/mp4">
+</audio>
 
 <section id="midnightWish" class="midnight-wish" aria-live="polite">
 <div class="midnight-card">
@@ -245,8 +278,13 @@ box-shadow:0 0 55px #ff8fc866
 <p class="midnight-small">A NEW CHAPTER BEGINS</p>
 <h2>HAPPY NEW YEAR</h2>
 <div class="midnight-year">2027 ♡</div>
-<p>ขอให้ปีใหม่นี้เต็มไปด้วยรอยยิ้ม<br>ความรัก ความสุข และเรื่องดี ๆ</p>
-<p class="midnight-note">ขอบคุณที่ได้ใช้ช่วงเวลาพิเศษนี้ด้วยกันนะ 💗</p>
+<p>
+ขอให้ปีใหม่นี้เต็มไปด้วยรอยยิ้ม<br>
+ความรัก ความสุข และเรื่องดี ๆ
+</p>
+<p class="midnight-note">
+ขอบคุณที่ได้ใช้ช่วงเวลาพิเศษนี้ด้วยกันนะ 💗
+</p>
 <button type="button" id="closeMidnight">ปิดข้อความ</button>
 </div>
 </section>
@@ -254,11 +292,12 @@ box-shadow:0 0 55px #ff8fc866
 <footer>
 Made with love ♡ • Thailand time (UTC+7) • See you at midnight!
 </footer>
-
 </main>
 
 <script>
 const $=id=>document.getElementById(id);
+
+/* COUNTDOWN */
 
 const target=new Date('2027-01-01T00:00:00+07:00').getTime();
 let reachedNewYear=false;
@@ -287,15 +326,19 @@ const s=Math.floor(ms%60000/1000);
 
 if(d>0){
 $('countlabel').textContent='DAYS • HOURS • MINUTES • SECONDS';
-$('countnum').textContent=`${d}d ${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+$('countnum').textContent=
+`${d}d ${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
 }else{
 $('countlabel').textContent='COUNTDOWN TO 2027';
-$('countnum').textContent=`${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+$('countnum').textContent=
+`${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
 }
 }
 
 updateCountdown();
 setInterval(updateCountdown,250);
+
+/* FLOATING WISHES */
 
 const floatingWishes=[
 'ขอให้มีความสุขนะ ♡',
@@ -327,19 +370,19 @@ $('midnightWish').classList.add('show');
 for(let i=0;i<24;i++)setTimeout(floatWish,i*180);
 }
 
+/* FIREWORK ACTION */
+
 function startCelebration(){
-$('status').textContent='HAPPY NEW YEAR 2027 🎆 ขอให้เรามีความสุขไปด้วยกันนะ ♡';
+$('status').textContent=
+'HAPPY NEW YEAR 2027 🎆 ขอให้เรามีความสุขไปด้วยกันนะ ♡';
 
 for(let i=0;i<24;i++){
 setTimeout(firework,i*180);
 }
 }
 
-// กด HAPPY NEW YEAR แล้วพลุขึ้นอีกครั้ง
 $('yearSign').addEventListener('click',()=>{
-for(let i=0;i<18;i++){
-setTimeout(floatWish,i*130);
-}
+for(let i=0;i<18;i++)setTimeout(floatWish,i*130);
 startCelebration();
 });
 
@@ -347,72 +390,80 @@ $('closeMidnight').addEventListener('click',()=>{
 $('midnightWish').classList.remove('show');
 });
 
-/* ระบบเพลงอัตโนมัติ */
-const songs=[
-{
-title:'No.1',
-file:'TATTOO%20COLOUR%20-%20No.1%20%5BOfficial%20Lyrics%5D.mp4'
-},
-{
-title:'1-100',
-file:'TATTOO%20COLOUR%201-100%20%5BMusic%20Video%5D.mp4'
-}
-];
+/* MUSIC - PRELOAD SONG 2 */
 
-let currentSong=0;
-const audio=$('songAudio');
+const song1=$('song1');
+const song2=$('song2');
 
-function playCurrentSong(){
-const song=songs[currentSong];
+song1.volume=.7;
+song2.volume=.7;
 
-audio.src=song.file;
-audio.load();
+// เตรียมเพลงที่สองล่วงหน้า
+song2.load();
 
-const attempt=audio.play();
+let song2Started=false;
 
-if(attempt && typeof attempt.catch==='function'){
-attempt.catch(()=>{});
-}
+function startSong1(){
+const p=song1.play();
+if(p&&p.catch)p.catch(()=>{});
 }
 
-// เมื่อเพลงแรกจบ เล่นเพลงถัดไป
-audio.addEventListener('ended',()=>{
-if(currentSong<songs.length-1){
-currentSong++;
-playCurrentSong();
-}
+function startSong2(){
+if(song2Started)return;
+song2Started=true;
+
+song2.currentTime=0;
+
+const p=song2.play();
+if(p&&p.catch){
+p.catch(()=>{
+song2Started=false;
 });
+}
+}
 
-audio.addEventListener('error',()=>{
-console.warn('โหลดเพลงไม่สำเร็จ กรุณาตรวจสอบชื่อไฟล์ MP4');
-});
-
-// พยายามเล่นทันทีเมื่อเข้าเว็บไซต์
+// พยายามเล่นเพลงแรกเมื่อโหลดเว็บ
 window.addEventListener('load',()=>{
-audio.muted=false;
-audio.volume=0.7;
-playCurrentSong();
+startSong1();
 });
 
-// หาก iPhone บล็อกเสียงอัตโนมัติ ให้ลองอีกครั้งเมื่อแตะหน้าจอครั้งแรก
-let firstTouchHandled=false;
+// เพลงแรกจบ เล่นเพลงสองทันที
+song1.addEventListener('ended',()=>{
+startSong2();
+});
 
-function retryAutoplay(){
-if(firstTouchHandled)return;
-firstTouchHandled=true;
+// หากเพลงแรกโหลดไม่สำเร็จ ไม่ให้เว็บค้าง
+song1.addEventListener('error',()=>{
+console.warn('ไม่สามารถโหลดเพลง No.1 ได้');
+});
 
-if(audio.paused){
-const attempt=audio.play();
-if(attempt && attempt.catch){
-attempt.catch(()=>{});
+// เตรียมเพลงสองอีกครั้งเมื่อโหลด metadata
+song2.addEventListener('canplay',()=>{
+console.log('เพลง 1-100 พร้อมเล่นแล้ว');
+});
+
+// iPhone อาจบล็อก autoplay
+let musicUnlocked=false;
+
+function unlockMusic(){
+if(musicUnlocked)return;
+musicUnlocked=true;
+
+if(song1.paused&&!song2Started){
+startSong1();
 }
 }
-}
 
-document.addEventListener('touchstart',retryAutoplay,{once:true,passive:true});
-document.addEventListener('click',retryAutoplay,{once:true});
+document.addEventListener('touchstart',unlockMusic,{
+once:true,passive:true
+});
 
-/* สมุดข้อความ */
+document.addEventListener('click',unlockMusic,{
+once:true
+});
+
+/* MESSAGE BOARD */
+
 let localMessages=[];
 
 function esc(s){
@@ -428,7 +479,10 @@ return String(s).replace(/[&<>"']/g,c=>({
 function draw(items){
 $('messages').innerHTML=items.length
 ?items.slice(-50).reverse().map(v=>
-`<div class="msg"><b>${esc(v.name||'Guest')}</b><p>${esc(v.message||'')}</p></div>`
+`<div class="msg">
+<b>${esc(v.name||'Guest')}</b>
+<p>${esc(v.message||'')}</p>
+</div>`
 ).join('')
 :'<div class="empty">ยังไม่มีข้อความ มาเป็นคนแรกกันนะ ♡</div>';
 }
@@ -469,7 +523,8 @@ $('guestMessage').value='';
 $('reload').onclick=localLoad;
 localLoad();
 
-/* QR และแชร์เว็บไซต์ */
+/* QR CODE */
+
 const url=location.href.split('#')[0];
 
 const isOnline=
@@ -515,43 +570,224 @@ copyUrl();
 $('share').onclick=shareUrl;
 $('share2').onclick=shareUrl;
 
-/* ฉากดาวและพลุ */
+/* CITY SCENE */
+
 const canvas=$('scene');
 const ctx=canvas.getContext('2d');
-let stars=[],particles=[];
+
+let stars=[];
+let particles=[];
+let sceneW=0;
+let sceneH=0;
 
 function resizeCanvas(){
 const dpr=Math.min(devicePixelRatio||1,2);
-const w=innerWidth;
-const h=$('world').clientHeight;
 
-canvas.width=w*dpr;
-canvas.height=h*dpr;
-canvas.style.width=w+'px';
-canvas.style.height=h+'px';
+sceneW=innerWidth;
+sceneH=$('world').clientHeight;
+
+canvas.width=sceneW*dpr;
+canvas.height=sceneH*dpr;
+
+canvas.style.width=sceneW+'px';
+canvas.style.height=sceneH+'px';
 
 ctx.setTransform(dpr,0,0,dpr,0,0);
 
-stars=Array.from({length:150},()=>({
-x:Math.random()*w,
-y:Math.random()*h*.68,
-r:Math.random()*1.5+.3,
-a:Math.random()
+stars=Array.from({length:125},()=>({
+x:Math.random()*sceneW,
+y:Math.random()*sceneH*.72,
+r:Math.random()*1.5+.35,
+phase:Math.random()*6.28
 }));
 }
 
+function roundedRect(x,y,w,h,r,fill){
+ctx.fillStyle=fill;
+ctx.beginPath();
+ctx.roundRect(x,y,w,h,r);
+ctx.fill();
+}
+
+/* BUILDINGS */
+
+function drawBuilding(x,base,w,h,shade,seed){
+const top=base-h;
+
+ctx.fillStyle=shade;
+ctx.fillRect(x,top,w,h);
+
+ctx.fillStyle='rgba(10,13,45,.25)';
+ctx.fillRect(x+w*.78,top,w*.22,h);
+
+for(let yy=top+18;yy<base-10;yy+=27){
+for(let xx=x+9;xx<x+w-7;xx+=Math.max(15,w/4)){
+const n=Math.floor((xx*3+yy*7+seed)%5);
+if(n===0||n===3)continue;
+
+ctx.fillStyle=
+n===1?'#f4c8a0':
+n===2?'#e9a6ce':'#82c9ec';
+
+ctx.globalAlpha=.75;
+ctx.fillRect(xx,yy,Math.max(4,w*.09),Math.max(7,w*.025));
+}
+}
+ctx.globalAlpha=1;
+}
+
+/* CITY AND WALKWAY */
+
+function drawCity(){
+const w=sceneW;
+const h=sceneH;
+const horizon=h*.68;
+
+// ตึกซ้าย
+drawBuilding(-8,horizon,74,h*.49,'#17183f',4);
+drawBuilding(w*.07,horizon,55,h*.63,'#17163b',9);
+drawBuilding(w*.18,horizon,42,h*.34,'#202047',12);
+
+// ตึกขวา
+drawBuilding(w*.72,horizon,50,h*.35,'#171b45',7);
+drawBuilding(w*.80,horizon,68,h*.51,'#17183e',3);
+drawBuilding(w*.91,horizon,72,h*.65,'#15183c',11);
+
+// แสงเมือง
+const glow=ctx.createLinearGradient(0,horizon-30,0,horizon+100);
+glow.addColorStop(0,'rgba(255,153,205,0)');
+glow.addColorStop(1,'rgba(255,142,202,.12)');
+ctx.fillStyle=glow;
+ctx.fillRect(0,horizon-30,w,130);
+
+// พื้นทางเดิน
+ctx.beginPath();
+ctx.moveTo(w*.18,h*.68);
+ctx.lineTo(w*.82,h*.68);
+ctx.lineTo(w*1.12,h);
+ctx.lineTo(-w*.12,h);
+ctx.closePath();
+
+const floor=ctx.createLinearGradient(0,h*.68,0,h);
+floor.addColorStop(0,'#49345d');
+floor.addColorStop(1,'#171936');
+ctx.fillStyle=floor;
+ctx.fill();
+
+// แสงกลางทาง
+ctx.beginPath();
+ctx.moveTo(w*.43,h*.68);
+ctx.lineTo(w*.57,h*.68);
+ctx.lineTo(w*.73,h);
+ctx.lineTo(w*.27,h);
+ctx.closePath();
+ctx.fillStyle='rgba(255,188,222,.055)';
+ctx.fill();
+
+// ราวระเบียง
+for(const side of [-1,1]){
+const xTop=side<0?w*.18:w*.82;
+const xBottom=side<0?-w*.08:w*1.08;
+
+ctx.strokeStyle='#bd83b2';
+ctx.lineWidth=5;
+ctx.beginPath();
+ctx.moveTo(xTop,h*.68);
+ctx.lineTo(xBottom,h);
+ctx.stroke();
+
+ctx.strokeStyle='#f4b7d5';
+ctx.lineWidth=2;
+ctx.beginPath();
+ctx.moveTo(xTop+side*4,h*.68);
+ctx.lineTo(xBottom+side*4,h);
+ctx.stroke();
+
+for(let i=0;i<9;i++){
+const t=i/8;
+const x=xTop+(xBottom-xTop)*t;
+const y=h*.68+(h*.32)*t;
+
+ctx.fillStyle='#c18bb7';
+ctx.fillRect(x-3,y-20*(1-t*.45),6,20*(1-t*.45));
+
+ctx.fillStyle='#ffe1ef';
+ctx.globalAlpha=.65;
+ctx.beginPath();
+ctx.arc(x,y-24*(1-t*.45),3+3*t,0,Math.PI*2);
+ctx.fill();
+ctx.globalAlpha=1;
+}
+}
+
+// คนสองคน
+const scale=Math.max(.75,Math.min(1.25,w/390));
+
+function person(cx,cy,coat){
+ctx.save();
+ctx.translate(cx,cy);
+ctx.scale(scale,scale);
+
+// รองเท้า
+roundedRect(-15,49,12,12,5,'#11142f');
+roundedRect(4,49,12,12,5,'#11142f');
+
+// เสื้อ
+const body=ctx.createLinearGradient(-20,0,20,0);
+body.addColorStop(0,coat);
+body.addColorStop(.5,'#ffffff35');
+body.addColorStop(1,'#080d2b88');
+
+roundedRect(-19,-5,38,61,16,body);
+
+// หน้า
+ctx.fillStyle='#d5a9a2';
+ctx.beginPath();
+ctx.arc(0,-15,17,0,Math.PI*2);
+ctx.fill();
+
+// ผม
+ctx.fillStyle='#17162e';
+ctx.beginPath();
+ctx.arc(0,-20,17,Math.PI,Math.PI*2);
+ctx.fill();
+ctx.fillRect(-16,-21,32,8);
+
+ctx.restore();
+}
+
+const peopleY=h*.83;
+person(w*.45,peopleY,'#c78caf');
+person(w*.55,peopleY,'#344d83');
+
+// ไฟข้างทาง
+for(let i=0;i<7;i++){
+const t=i/6;
+const x=w*.5+(i%2?1:-1)*(w*.38*(1-t*.68));
+const y=h*.72+t*h*.23;
+
+ctx.fillStyle='rgba(255,222,241,.75)';
+ctx.shadowColor='#ffc1e4';
+ctx.shadowBlur=12;
+ctx.beginPath();
+ctx.arc(x,y,2+3*t,0,Math.PI*2);
+ctx.fill();
+ctx.shadowBlur=0;
+}
+}
+
+/* FIREWORKS */
+
 function firework(){
-const w=innerWidth;
-const h=$('world').clientHeight;
+const w=sceneW;
+const h=sceneH;
+
 const x=Math.random()*w;
-const y=50+Math.random()*h*.48;
+const y=45+Math.random()*h*.42;
 
 const colors=[
-'#ff8fc8',
-'#ffd36e',
-'#9ddaff',
-'#ffffff',
-'#c6a2ff'
+'#ff8fc8','#ffd36e','#9ddaff',
+'#ffffff','#c6a2ff'
 ];
 
 const color=colors[Math.floor(Math.random()*colors.length)];
@@ -564,21 +800,27 @@ particles.push({
 x,y,
 vx:Math.cos(a)*v,
 vy:Math.sin(a)*v,
-life:70,
+life:65,
 color
 });
 }
 }
 
+/* ANIMATION */
+
 function animateCanvas(){
-const w=innerWidth;
-const h=$('world').clientHeight;
+const w=sceneW;
+const h=sceneH;
 
 ctx.clearRect(0,0,w,h);
 
+// วาดเมืองก่อนพลุเสมอ
+drawCity();
+
+// ดาว
 stars.forEach(s=>{
-s.a+=.025;
-ctx.globalAlpha=.35+.5*Math.abs(Math.sin(s.a));
+s.phase+=.018;
+ctx.globalAlpha=.28+.55*Math.abs(Math.sin(s.phase));
 ctx.fillStyle='#fff0f8';
 ctx.beginPath();
 ctx.arc(s.x,s.y,s.r,0,Math.PI*2);
@@ -587,6 +829,7 @@ ctx.fill();
 
 ctx.globalAlpha=1;
 
+// พลุ
 particles=particles.filter(p=>p.life>0);
 
 particles.forEach(p=>{
@@ -595,7 +838,7 @@ p.y+=p.vy;
 p.vy+=.018;
 p.life--;
 
-ctx.globalAlpha=p.life/70;
+ctx.globalAlpha=p.life/65;
 ctx.fillStyle=p.color;
 ctx.beginPath();
 ctx.arc(p.x,p.y,2,0,Math.PI*2);
@@ -603,6 +846,7 @@ ctx.fill();
 });
 
 ctx.globalAlpha=1;
+
 requestAnimationFrame(animateCanvas);
 }
 
@@ -610,9 +854,10 @@ resizeCanvas();
 animateCanvas();
 
 addEventListener('resize',resizeCanvas);
-setInterval(firework,5000);
-</script>
 
+// พลุตามช่วงเวลา
+setInterval(firework,6500);
+
+</script>
 </body>
 </html>
-
