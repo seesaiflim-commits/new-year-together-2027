@@ -1,5 +1,6 @@
 
 
+
 <!DOCTYPE html>
 <html lang="th">
 <head>
@@ -28,260 +29,117 @@ position:relative;
 overflow:hidden;
 background:radial-gradient(circle at 50% 38%,#493064,#1a2257 42%,#08133b);
 }
-#scene{
-position:absolute;
-inset:0;
-width:100%;
-height:100%;
-}
+#scene{position:absolute;inset:0;width:100%;height:100%}
 .shade{
-position:absolute;
-inset:0;
-pointer-events:none;
+position:absolute;inset:0;pointer-events:none;
 background:linear-gradient(180deg,#050a2480,transparent 32%,transparent 65%,#080d2be8);
 }
 .top{
-position:absolute;
-top:70px;
-left:0;
-right:0;
-text-align:center;
-z-index:2;
-padding:0 12px;
+position:absolute;top:70px;left:0;right:0;
+text-align:center;z-index:2;padding:0 12px;
 text-shadow:0 3px 14px #000;
 }
-.kicker{
-font-size:11px;
-letter-spacing:4px;
-color:#ffd8ef;
-}
+.kicker{font-size:11px;letter-spacing:4px;color:#ffd8ef}
 h1{
 font:600 clamp(32px,6vw,58px)/1.1 'Playfair Display',serif;
-margin:8px 0;
-color:white;
-text-shadow:0 0 22px #ffb7dd80;
+margin:8px 0;color:white;text-shadow:0 0 22px #ffb7dd80;
 }
-.top p{
-margin:4px 0;
-color:#f9e2f2;
-font-weight:300;
-font-size:14px;
-}
+.top p{margin:4px 0;color:#f9e2f2;font-weight:300;font-size:14px}
 
 .countbox{
-position:absolute;
-z-index:3;
-top:48%;
-left:50%;
+position:absolute;z-index:3;top:48%;left:50%;
 transform:translate(-50%,-50%);
-text-align:center;
-width:95%;
+text-align:center;width:95%;
 }
-.countlabel{
-font-size:12px;
-letter-spacing:3px;
-color:#ffe0ef;
-}
+.countlabel{font-size:12px;letter-spacing:3px;color:#ffe0ef}
 .countnum{
 font:700 clamp(48px,12vw,110px)/1.1 'Playfair Display',serif;
 color:white;
 text-shadow:0 0 12px #ffb6d9,0 0 45px #ff5bb2,0 5px 10px #000;
-animation:pulse 1s infinite alternate;
-white-space:nowrap;
+animation:pulse 1s infinite alternate;white-space:nowrap;
 }
-@keyframes pulse{
-to{transform:scale(1.04);filter:brightness(1.3)}
-}
+@keyframes pulse{to{transform:scale(1.04);filter:brightness(1.3)}}
 
 .sign{
-display:inline-block;
-margin-top:12px;
-padding:10px 24px;
+display:inline-block;margin-top:12px;padding:10px 24px;
 background:linear-gradient(100deg,#ff9ecb,#ffe0a8);
-border:3px solid #fff5;
-border-radius:999px;
-color:#46233f;
-font-weight:600;
-font-size:20px;
-box-shadow:0 5px 24px #ff8ecb80;
-cursor:pointer;
+border:3px solid #fff5;border-radius:999px;
+color:#46233f;font-weight:600;font-size:20px;
+box-shadow:0 5px 24px #ff8ecb80;cursor:pointer;
 }
 .sign:active{transform:scale(.96)}
 
 .status{
-position:absolute;
-bottom:22px;
-left:0;
-right:0;
-text-align:center;
-z-index:3;
-font-size:13px;
-color:#f9e5f4;
-text-shadow:0 2px 8px #000;
-padding:0 12px;
+position:absolute;bottom:22px;left:0;right:0;
+text-align:center;z-index:3;font-size:13px;
+color:#f9e5f4;text-shadow:0 2px 8px #000;padding:0 12px;
 }
-.controls{
-position:absolute;
-z-index:5;
-right:14px;
-top:14px;
-}
+.controls{position:absolute;z-index:5;right:14px;top:14px}
 button{
-font:500 13px Kanit,sans-serif;
-border:0;
-border-radius:999px;
+font:500 13px Kanit,sans-serif;border:0;border-radius:999px;
 padding:10px 15px;
 background:linear-gradient(100deg,#ffacd2,#ffe2b9);
-color:#43213d;
-cursor:pointer;
-box-shadow:0 4px 18px #0004;
+color:#43213d;cursor:pointer;box-shadow:0 4px 18px #0004;
 }
 button.alt{
-background:#101b46b8;
-border:1px solid #ffffff55;
-color:white;
+background:#101b46b8;border:1px solid #ffffff55;color:white;
 }
 
-main{
-max-width:850px;
-margin:auto;
-padding:24px 15px 60px;
-}
-.intro{
-text-align:center;
-padding:15px 10px 25px;
-}
+main{max-width:850px;margin:auto;padding:24px 15px 60px}
+.intro{text-align:center;padding:15px 10px 25px}
 .intro h2{
 font:600 30px 'Playfair Display',serif;
-margin:0 0 7px;
-color:#ffd5e9;
+margin:0 0 7px;color:#ffd5e9;
 }
-.intro p{
-color:#d9d7f0;
-font-weight:300;
-margin:0;
-}
+.intro p{color:#d9d7f0;font-weight:300;margin:0}
 
-.cards{
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:14px;
-}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .card{
 background:linear-gradient(145deg,#ffffff14,#ffffff08);
-border:1px solid #ffffff26;
-border-radius:22px;
-padding:20px;
-box-shadow:0 15px 45px #0003;
+border:1px solid #ffffff26;border-radius:22px;
+padding:20px;box-shadow:0 15px 45px #0003;
 }
 .card h3{
-text-align:center;
-margin:0 0 5px;
-color:#ffe0ef;
-font-size:18px;
-font-weight:500;
+text-align:center;margin:0 0 5px;color:#ffe0ef;
+font-size:18px;font-weight:500;
 }
-.hint{
-text-align:center;
-color:#cfc5e2;
-font-size:12px;
-margin:0 0 14px;
-}
+.hint{text-align:center;color:#cfc5e2;font-size:12px;margin:0 0 14px}
 input,textarea{
-width:100%;
-border:1px solid #ffffff35;
-border-radius:13px;
-background:#080d2b88;
-color:white;
-padding:11px 13px;
-font:300 14px Kanit;
-outline:none;
-margin:5px 0;
+width:100%;border:1px solid #ffffff35;border-radius:13px;
+background:#080d2b88;color:white;padding:11px 13px;
+font:300 14px Kanit;outline:none;margin:5px 0;
 }
 input::placeholder,textarea::placeholder{color:#bfb6d1}
-textarea{
-min-height:75px;
-resize:vertical;
-}
-.row{
-display:flex;
-gap:8px;
-margin-top:7px;
-}
+textarea{min-height:75px;resize:vertical}
+.row{display:flex;gap:8px;margin-top:7px}
 .row button{flex:1}
 #messages{
-display:grid;
-gap:8px;
-margin-top:12px;
-max-height:230px;
-overflow:auto;
+display:grid;gap:8px;margin-top:12px;
+max-height:230px;overflow:auto;
 }
-.msg{
-padding:10px 12px;
-border-radius:12px;
-background:#ffffff12;
-overflow-wrap:anywhere;
-}
+.msg{padding:10px 12px;border-radius:12px;background:#ffffff12;overflow-wrap:anywhere}
 .msg b{color:#ffbedc}
-.msg p{
-margin:3px 0 0;
-font-weight:300;
-white-space:pre-wrap;
-}
-.empty{
-text-align:center;
-color:#bfb6d1;
-font-size:13px;
-padding:12px;
-}
+.msg p{margin:3px 0 0;font-weight:300;white-space:pre-wrap}
+.empty{text-align:center;color:#bfb6d1;font-size:13px;padding:12px}
 .qr{text-align:center}
 .qrbox{
-display:inline-flex;
-min-width:180px;
-min-height:180px;
-align-items:center;
-justify-content:center;
-background:white;
-border-radius:15px;
-padding:9px;
+display:inline-flex;min-width:180px;min-height:180px;
+align-items:center;justify-content:center;
+background:white;border-radius:15px;padding:9px;
 }
-.qrbox img{
-width:180px;
-height:180px;
-display:none;
-}
-.qrbox span{
-color:#49324c;
-font-size:12px;
-max-width:155px;
-}
-.small{
-font-size:11px;
-color:#bdb2d1;
-line-height:1.7;
-margin-top:12px;
-}
-footer{
-text-align:center;
-color:#bdb2d1;
-font-size:12px;
-margin:25px 0 0;
-}
+.qrbox img{width:180px;height:180px;display:none}
+.qrbox span{color:#49324c;font-size:12px;max-width:155px}
+.small{font-size:11px;color:#bdb2d1;line-height:1.7;margin-top:12px}
+footer{text-align:center;color:#bdb2d1;font-size:12px;margin:25px 0 0}
 audio{display:none}
 
-/* ข้อความลอย */
+/* ข้อความลอย แสดงเมื่อกดปุ่มเท่านั้น */
 .floating-wish{
-position:fixed;
-z-index:60;
-left:var(--x);
-bottom:-45px;
-max-width:90vw;
-color:#ffe0ef;
+position:fixed;z-index:60;left:var(--x);bottom:-45px;
+max-width:90vw;color:#ffe0ef;
 font:500 17px Kanit,sans-serif;
 text-shadow:0 0 12px #ff8fc8,0 0 22px #ff5bb2,0 2px 8px #000;
-white-space:normal;
-text-align:center;
-pointer-events:none;
+white-space:normal;text-align:center;pointer-events:none;
 animation:wishRise var(--duration) ease-out forwards;
 }
 @keyframes wishRise{
@@ -291,63 +149,32 @@ animation:wishRise var(--duration) ease-out forwards;
 100%{transform:translateY(-110vh) scale(1.2);opacity:0}
 }
 
-/* กล่องคำอวยพร */
+/* กล่องคำอวยพร เริ่มต้นซ่อนไว้ */
 .midnight-wish{
-position:fixed;
-inset:0;
-z-index:50;
-display:none;
-align-items:center;
-justify-content:center;
-padding:18px;
-background:#070b25df;
-backdrop-filter:blur(7px);
+position:fixed;inset:0;z-index:50;
+display:none;align-items:center;justify-content:center;
+padding:18px;background:#070b25df;backdrop-filter:blur(7px);
 }
-.midnight-wish.show{
-display:flex;
-animation:midFade .5s ease both;
-}
-@keyframes midFade{
-from{opacity:0}
-to{opacity:1}
-}
+.midnight-wish.show{display:flex;animation:midFade .5s ease both}
+@keyframes midFade{from{opacity:0}to{opacity:1}}
 .midnight-card{
-width:min(92vw,480px);
-padding:30px 22px;
-text-align:center;
-border:1px solid #ffd9ed99;
-border-radius:26px;
+width:min(92vw,480px);padding:30px 22px;text-align:center;
+border:1px solid #ffd9ed99;border-radius:26px;
 background:linear-gradient(145deg,#292052f5,#612c65f5);
 box-shadow:0 0 55px #ff8fc866;
 }
-.midnight-sparkle{
-font-size:28px;
-color:#ffe0a8;
-letter-spacing:10px;
-}
-.midnight-small{
-font-size:11px;
-letter-spacing:4px;
-color:#ffd8ef;
-}
+.midnight-sparkle{font-size:28px;color:#ffe0a8;letter-spacing:10px}
+.midnight-small{font-size:11px;letter-spacing:4px;color:#ffd8ef}
 .midnight-card h2{
 font:600 clamp(28px,7vw,42px) 'Playfair Display',serif;
-color:white;
-margin:12px 0 0;
+color:white;margin:12px 0 0;
 }
 .midnight-year{
 font:700 56px 'Playfair Display',serif;
-color:#ffd6e9;
-text-shadow:0 0 25px #ff8fc8;
+color:#ffd6e9;text-shadow:0 0 25px #ff8fc8;
 }
-.midnight-card p{
-line-height:1.9;
-color:#fff0f8;
-}
-.midnight-note{
-font-size:14px;
-color:#ffe0a8!important;
-}
+.midnight-card p{line-height:1.9;color:#fff0f8}
+.midnight-note{font-size:14px;color:#ffe0a8!important}
 
 @media(max-width:650px){
 .cards{grid-template-columns:1fr}
@@ -378,8 +205,8 @@ color:#ffe0a8!important;
 
 <div class="countbox">
 <div class="countlabel" id="countlabel">COUNTDOWN TO 2027</div>
-<div class="countnum" id="countnum">--</div>
-<button class="sign" id="yearSign" type="button">NEXT 2027 🎆</button>
+<div class="countnum" id="countnum">2027</div>
+<button class="sign" id="yearSign" type="button">HAPPY NEW YEAR ♡</button>
 </div>
 
 <div class="status" id="status">
@@ -438,7 +265,7 @@ color:#ffe0a8!important;
 
 </div>
 
-<!-- เพลง: โหลดทั้งสองเพลงไว้ล่วงหน้า -->
+<!-- เพลง -->
 <audio id="song1" preload="auto" playsinline>
 <source src="TATTOO%20COLOUR%20-%20No.1%20%5BOfficial%20Lyrics%5D.mp4" type="video/mp4">
 </audio>
@@ -476,10 +303,10 @@ const $=id=>document.getElementById(id);
 
 /* =========================
    COUNTDOWN
+   เมื่อถึงปีใหม่แล้ว จะไม่เปิดกล่องเอง
 ========================= */
 
 const target=new Date('2027-01-01T00:00:00+07:00').getTime();
-let reachedNewYear=false;
 
 function updateCountdown(){
 const ms=target-Date.now();
@@ -488,12 +315,7 @@ if(ms<=0){
 $('countlabel').textContent='HAPPY NEW YEAR';
 $('countnum').textContent='2027';
 $('yearSign').textContent='HAPPY NEW YEAR ♡';
-$('status').textContent='ขอให้ปีนี้เต็มไปด้วยความสุขและเรื่องดี ๆ 🎆';
-
-if(!reachedNewYear){
-reachedNewYear=true;
-showMidnightWish();
-}
+$('status').textContent='ปี 2027 แล้ว มาเริ่มต้นปีใหม่ด้วยกันนะ 🎆';
 return;
 }
 
@@ -514,7 +336,7 @@ $('countnum').textContent=
 }
 
 updateCountdown();
-setInterval(updateCountdown,250);
+setInterval(updateCountdown,1000);
 
 
 /* =========================
@@ -556,7 +378,10 @@ setTimeout(()=>el.remove(),8500);
 
 /* =========================
    กล่องคำอวยพรและพลุ
+   ทำงานเมื่อกดปุ่มเท่านั้น
 ========================= */
+
+let fireworksTimers=[];
 
 function showMidnightWish(){
 
@@ -568,29 +393,29 @@ wishBox.classList.add('show');
 $('status').textContent=
 'HAPPY NEW YEAR 2027 🎆 ขอให้เรามีความสุขไปด้วยกันนะ ♡';
 
-/* พลุชุดใหญ่ทุกครั้งที่กด */
+/* พลุชุดใหญ่ */
 for(let i=0;i<35;i++){
-setTimeout(()=>firework(),i*100);
+fireworksTimers.push(setTimeout(()=>firework(),i*100));
 }
 
 /* ข้อความจากกล่องอวยพรลอยขึ้น */
 greetingWishes.forEach((message,index)=>{
-setTimeout(()=>floatWish(message),index*350);
+fireworksTimers.push(setTimeout(()=>floatWish(message),index*350));
 });
 
 /* ข้อความอวยพรเพิ่มเติม */
 for(let i=0;i<8;i++){
-setTimeout(()=>floatWish(),i*500+250);
+fireworksTimers.push(setTimeout(()=>floatWish(),i*500+250));
 }
 
 /* พลุชุดพิเศษ */
-setTimeout(()=>{firework();firework()},700);
-setTimeout(()=>{firework();firework()},1300);
-setTimeout(()=>{firework();firework()},2000);
+fireworksTimers.push(setTimeout(()=>{firework();firework()},700));
+fireworksTimers.push(setTimeout(()=>{firework();firework()},1300));
+fireworksTimers.push(setTimeout(()=>{firework();firework()},2000));
 }
 
+/* กดปุ่มได้ทุกครั้ง แม้ปิดกล่องไปแล้ว */
 $('yearSign').addEventListener('click',()=>{
-$('yearSign').textContent='HAPPY NEW YEAR ♡';
 showMidnightWish();
 });
 
@@ -598,11 +423,17 @@ $('closeMidnight').addEventListener('click',()=>{
 $('midnightWish').classList.remove('show');
 });
 
+/* แตะพื้นหลังกล่องเพื่อปิด */
+$('midnightWish').addEventListener('click',e=>{
+if(e.target===$('midnightWish')){
+$('midnightWish').classList.remove('show');
+}
+});
+
 
 /* =========================
    MUSIC
-   เริ่มเพลงแรกทันทีที่เปิดเว็บ
-   โหลดเพลงที่สองล่วงหน้า
+   โหลดเพลงทั้งคู่ล่วงหน้า
 ========================= */
 
 const song1=$('song1');
@@ -614,7 +445,6 @@ song2.volume=.7;
 song1.preload='auto';
 song2.preload='auto';
 
-/* สั่งโหลดทั้งสองเพลงล่วงหน้า */
 song1.load();
 song2.load();
 
@@ -648,12 +478,12 @@ song1.addEventListener('ended',()=>{
 startSong2();
 });
 
-/* พยายามเล่นเพลงแรกเมื่อหน้าเว็บโหลด */
+/* พยายามเล่นเพลงแรกทันทีเมื่อหน้าเว็บโหลด */
 window.addEventListener('load',()=>{
 startSong1();
 });
 
-/* iPhone/Safari อาจต้องแตะหน้าจอก่อนจึงอนุญาตเสียง */
+/* ปลดล็อกเสียงเมื่อผู้ใช้แตะหน้าจอ */
 function unlockMusic(){
 if(musicUnlocked)return;
 musicUnlocked=true;
@@ -672,9 +502,8 @@ document.addEventListener('click',unlockMusic,{
 once:true
 });
 
-/* หากเพลงที่สองพร้อม ให้เก็บสถานะไว้ */
 song2.addEventListener('canplaythrough',()=>{
-console.log('เพลงที่สองพร้อมเล่น');
+console.log('เพลงที่สองโหลดพร้อมเล่นแล้ว');
 });
 
 
@@ -708,6 +537,7 @@ $('messages').innerHTML=items.length
 function localLoad(){
 try{
 localMessages=JSON.parse(localStorage.getItem('ny27-msgs')||'[]');
+if(!Array.isArray(localMessages))localMessages=[];
 }catch(e){
 localMessages=[];
 }
