@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="th">
 <head>
@@ -63,15 +64,10 @@ footer{text-align:center;color:#bdb2d1;font-size:12px;margin:25px 0 0}
  .top p{font-size:12px}
  .countnum{font-size:clamp(48px,12vw,76px)}
 }
-</style>
-
-<style>
 .floating-wish{position:fixed;z-index:20;left:var(--x);bottom:-45px;color:#ffe0ef;font:500 17px Kanit,sans-serif;text-shadow:0 0 12px #ff8fc8,0 2px 8px #000;white-space:nowrap;pointer-events:none;animation:wishRise var(--duration) ease-out forwards}
 @keyframes wishRise{0%{transform:translateY(0) scale(.7) rotate(-5deg);opacity:0}12%{opacity:1}75%{opacity:1}100%{transform:translateY(-110vh) scale(1.25) rotate(8deg);opacity:0}}
 #yearSign{cursor:pointer;transition:transform .2s,filter .2s}
 #yearSign:active{transform:scale(.94);filter:brightness(1.25)}
-</style>
-<style>
 .song-list{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:12px 0}
 .song-choice{background:#ffffff16;border:1px solid #ffc4df88;color:#ffe5f2}
 .song-choice.active{background:linear-gradient(100deg,#ffacd2,#ffe2b9);color:#43213d}
@@ -93,7 +89,7 @@ footer{text-align:center;color:#bdb2d1;font-size:12px;margin:25px 0 0}
 <section id="world">
  <canvas id="scene"></canvas><div class="shade"></div>
  <div class="controls">
-  <button id="music" type="button">♫ เปิดเพลง</button>
+  <button id="music" type="button">♫ เปิดเสียงเพลง</button>
   <button class="alt" id="share" type="button">แชร์ ♡</button>
  </div>
  <header class="top">
@@ -114,7 +110,6 @@ footer{text-align:center;color:#bdb2d1;font-size:12px;margin:25px 0 0}
   <h2>Our little midnight celebration</h2>
   <p>แม้จะอยู่คนละที่ ก็มาอยู่ในช่วงเวลาพิเศษเดียวกันได้ 💗</p>
  </div>
-
  <div class="cards">
   <section class="card">
    <h3>💌 ฝากข้อความถึงกัน</h3>
@@ -128,7 +123,6 @@ footer{text-align:center;color:#bdb2d1;font-size:12px;margin:25px 0 0}
    <div class="hint" id="connection" style="margin-top:12px">โหมดตัวอย่าง: ข้อความจะแสดงเฉพาะในเบราว์เซอร์นี้</div>
    <div id="messages"><div class="empty">มาเขียนคำอวยพรเป็นคนแรกกันนะ ♡</div></div>
   </section>
-
   <section class="card qr">
    <h3>📱 ชวนคนพิเศษมาที่นี่</h3>
    <p class="hint">สแกน QR เพื่อเข้าร่วมเค้าดาว</p>
@@ -141,7 +135,7 @@ footer{text-align:center;color:#bdb2d1;font-size:12px;margin:25px 0 0}
     <button class="alt" id="share2" type="button">แชร์ให้คนรู้ใจ</button>
    </div>
    <p class="small" id="qrNote">เผยแพร่เว็บไซต์ก่อน แล้ว QR จะสร้างจากลิงก์จริงโดยอัตโนมัติ</p>
-   <p class="small">กด “เปิดเพลง” ด้านบนเพื่อฟังเพลงของเรา หรือเลือกรักแรกพบจากรายการด้านล่างก็ได้ ♡</p>
+   <p class="small">กด “เปิดเสียงเพลง” ด้านบนเพื่อฟังเพลง หรือเลือกรายการด้านล่างได้เลย ♡</p>
   </section>
  </div>
 
@@ -154,12 +148,12 @@ footer{text-align:center;color:#bdb2d1;font-size:12px;margin:25px 0 0}
   </div>
   <p id="songTitle" class="song-title">กำลังเลือกเพลง: เพลงของเรา ♡</p>
   <iframe id="songFrame"
-   src="https://www.youtube.com/embed/uI2PiEz7MRk?playsinline=1&enablejsapi=1"
+   src="https://www.youtube.com/embed/uI2PiEz7MRk?playsinline=1&enablejsapi=1&autoplay=1&mute=1"
    title="Tattoo Colour Playlist"
    allow="autoplay; encrypted-media; picture-in-picture"
    allowfullscreen>
   </iframe>
-  <p class="small">เลือกเพลงที่อยากฟังได้เลย เพลงจะเล่นเมื่อกดปุ่มเล่นใน YouTube นะ ♡</p>
+  <p class="small">หากเพลงไม่เริ่มเอง ให้แตะปุ่มเปิดเสียงเพลงด้านบน หรือกดเล่นใน YouTube นะ ♡</p>
  </section>
 
  <section id="midnightWish" class="midnight-wish" aria-live="polite">
@@ -177,7 +171,6 @@ footer{text-align:center;color:#bdb2d1;font-size:12px;margin:25px 0 0}
 </main>
 
 <script>
-/* หากต้องการสมุดข้อความออนไลน์ร่วมกัน ให้ใส่ Firebase config ของโปรเจกต์คุณ */
 const FIREBASE_CONFIG={
  apiKey:"PASTE_API_KEY_HERE",
  authDomain:"PASTE_PROJECT_ID.firebaseapp.com",
@@ -217,10 +210,8 @@ function updateCountdown(){
  }
 }
 updateCountdown();
-
 setInterval(updateCountdown,250);
 
-// Cute floating wishes and a fireworks show when NEXT 2027 is tapped.
 const floatingWishes=['ขอให้มีความสุขนะ ♡','รักและยิ้มเยอะ ๆ 💗','ปีใหม่นี้ใจฟู ✨','ขอให้สมหวังทุกเรื่อง 🌟','You are special ♡','เริ่มต้นสิ่งดี ๆ ด้วยกัน','กอดแน่น ๆ รับปีใหม่ 💕','ขอให้โชคดีตลอดปี 🎀'];
 function floatWish(){
  const el=document.createElement('div');
@@ -239,38 +230,49 @@ $('yearSign').addEventListener('click',()=>{
  window.dispatchEvent(new CustomEvent('ny27-fireworks'));
 });
 
+/* เพลงเริ่มเล่นแบบปิดเสียงอัตโนมัติ เพื่อให้รองรับข้อจำกัดของเบราว์เซอร์ */
+let playing=true;
+let soundOn=false;
 
-/* ปุ่มเปิดเพลงควบคุมเพลง YouTube เพลงเดียวกับเครื่องเล่นด้านล่าง */
-let playing=false;
 function youtubeCommand(command){
  const frame=$('songFrame');
- frame.contentWindow.postMessage(JSON.stringify({
-  event:'command',func:command,args:[]
- }), '*');
+ if(frame && frame.contentWindow){
+  frame.contentWindow.postMessage(JSON.stringify({
+   event:'command',func:command,args:[]
+  }), '*');
+ }
 }
+
+$('music').textContent='♫ เปิดเสียงเพลง';
 $('music').addEventListener('click',()=>{
- if(!playing){
+ if(!soundOn){
+  youtubeCommand('unMute');
   youtubeCommand('playVideo');
+  soundOn=true;
   playing=true;
   $('music').textContent='♫ ปิดเพลง';
   $('musicBox').scrollIntoView({behavior:'smooth',block:'center'});
- }else{
+ }else if(playing){
   youtubeCommand('pauseVideo');
   playing=false;
-  $('music').textContent='♫ เปิดเพลง';
+  $('music').textContent='♫ เล่นเพลงต่อ';
+ }else{
+  youtubeCommand('playVideo');
+  playing=true;
+  $('music').textContent='♫ ปิดเพลง';
  }
 });
 
-// Playlist: switch among Tattoo Colour videos.
 document.querySelectorAll('.song-choice').forEach(button=>{
  button.addEventListener('click',()=>{
   const video=button.dataset.video;
   const title=button.dataset.title;
-  $('songFrame').src='https://www.youtube.com/embed/'+video+'?playsinline=1&enablejsapi=1&autoplay=1';
-  $('songTitle').textContent='กำลังเลือกเพลง: '+title+' ♡';
+  $('songFrame').src='https://www.youtube.com/embed/'+video+'?playsinline=1&enablejsapi=1&autoplay=1&mute=0';
+  $('songTitle').textContent='กำลังเล่นเพลง: '+title+' ♡';
   document.querySelectorAll('.song-choice').forEach(b=>b.classList.remove('active'));
   button.classList.add('active');
   playing=true;
+  soundOn=true;
   $('music').textContent='♫ ปิดเพลง';
  });
 });
@@ -291,7 +293,7 @@ function showMidnightWish(){
 }
 $('closeMidnight').addEventListener('click',()=> $('midnightWish').classList.remove('show'));
 
-/* Guestbook: local mode works immediately; Firebase enables shared messages */
+/* สมุดข้อความ */
 let db=null,remote=false,localMessages=[];
 function esc(s){
  return String(s).replace(/[&<>"']/g,c=>({
@@ -367,7 +369,7 @@ function setupFirebase(){
 localLoad();
 setupFirebase();
 
-/* QR และแชร์ลิงก์เว็บไซต์ */
+/* QR และแชร์เว็บไซต์ */
 const url=location.href.split('#')[0];
 const isOnline=/^https?:$/.test(location.protocol)&&
  !url.includes('localhost')&&!url.includes('127.0.0.1');
@@ -528,7 +530,7 @@ for(let i=0;i<240;i++)starPos.push((Math.random()-.5)*100,8+Math.random()*30,-Ma
 starGeo.setAttribute('position',new THREE.Float32BufferAttribute(starPos,3));
 scene.add(new THREE.Points(starGeo,new THREE.PointsMaterial({color:0xffe5f2,size:.16})));
 
-/* ระบบพลุ: เรียกใช้ได้จากปุ่ม NEXT 2027 */
+/* ระบบพลุ */
 const bursts=[];
 function launchFirework(){
  const x=(Math.random()-.5)*35;
@@ -586,7 +588,6 @@ function animate(){
  camera.position.x=Math.sin(t*.08)*.6;
  camera.lookAt(0,5,-9);
 
- /* พลุประดับเป็นครั้งคราว */
  if(t-lastBurst>5.5){
   launchFirework();
   lastBurst=t;
@@ -613,3 +614,4 @@ animate();
 </script>
 </body>
 </html>
+
