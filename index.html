@@ -427,7 +427,7 @@ footer{
 
  </div>
 
- <!-- MUSIC PLAYER -->
+ <!-- MUSIC PLAYER: ONLY TWO SONGS -->
 
  <section class="music-box" id="musicBox">
 
@@ -438,12 +438,6 @@ footer{
   <div class="song-list">
 
    <button class="song-choice active"
-    data-file="Tattoo Colour - เพลงของเรา [lyrics video].mp4"
-    data-title="เพลงของเรา">
-    เพลงของเรา
-   </button>
-
-   <button class="song-choice"
     data-file="TATTOO COLOUR - No.1 [Official Lyrics].mp4"
     data-title="No.1">
     No.1
@@ -462,17 +456,17 @@ footer{
    <div class="audio-icon">🎧 ♡</div>
 
    <p class="song-title" id="songTitle">
-    กำลังเลือกเพลง: เพลงของเรา ♡
+    กำลังเลือกเพลง: No.1 ♡
    </p>
 
    <p class="audio-note">
-    เพลงของเราจะเล่นเฉพาะเสียงนะ 💗
+    เพลงจะเล่นเฉพาะเสียงนะ 💗
     <br>
     ไม่มีภาพวิดีโอแสดงบนเว็บไซต์
    </p>
 
    <audio id="audioPlayer" controls playsinline preload="metadata">
-    <source src="Tattoo%20Colour%20-%20%E0%B9%80%E0%B8%9E%E0%B8%A5%E0%B8%87%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B2%20%5Blyrics%20video%5D.mp4" type="audio/mp4">
+    <source src="TATTOO%20COLOUR%20-%20No.1%20%5BOfficial%20Lyrics%5D.mp4" type="audio/mp4">
     เบราว์เซอร์ไม่รองรับการเล่นเสียง
    </audio>
 
@@ -609,25 +603,19 @@ $('yearSign').addEventListener('click',()=>{
 });
 
 
-/* AUDIO PLAYER - LOCAL MP4 */
+/* AUDIO PLAYER - TWO SONGS ONLY */
 
 const audio=$('audioPlayer');
 
 const songs=document.querySelectorAll('.song-choice');
-
-let currentSong=0;
 
 function playSong(button){
 
  const filename=button.dataset.file;
  const title=button.dataset.title;
 
- currentSong=Array.from(songs).indexOf(button);
-
  audio.pause();
-
  audio.src=encodeURI(filename);
-
  audio.load();
 
  $('songTitle').textContent='กำลังเล่นเพลง: '+title+' ♡';
@@ -684,6 +672,14 @@ $('musicButton').addEventListener('click',async()=>{
 
 });
 
+audio.addEventListener('play',()=>{
+ $('musicButton').textContent='♫ ปิดเพลง';
+});
+
+audio.addEventListener('pause',()=>{
+ $('musicButton').textContent='♫ เล่นเพลงต่อ';
+});
+
 audio.addEventListener('ended',()=>{
 
  $('musicButton').textContent='♫ เล่นเพลงต่อ';
@@ -706,9 +702,7 @@ function showMidnightWish(){
  $('midnightWish').classList.add('show');
 
  for(let i=0;i<24;i++){
-
   setTimeout(floatWish,i*180);
-
  }
 
 }
@@ -862,9 +856,6 @@ async function shareUrl(){
 
 $('share').onclick=shareUrl;
 $('share2').onclick=shareUrl;
-
-
-/* 3D CITY AND FIREWORKS */
 
 </script>
 
