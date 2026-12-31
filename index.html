@@ -1,5 +1,6 @@
 
 
+
 <!DOCTYPE html>
 <html lang="th">
 <head>
@@ -15,63 +16,311 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:#080d2b;color:#fff;font-family:Kanit,sans-serif;overflow-x:hidden}
-#world{height:100svh;min-height:570px;position:relative;overflow:hidden;background:linear-gradient(#08133b,#1a2257 60%,#34214d)}
-#scene{position:absolute;inset:0;width:100%;height:100%;display:block}
-.shade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,#050a2480,transparent 40%,#080d2be8)}
-.top{position:absolute;top:75px;left:0;right:0;text-align:center;z-index:2;padding:0 12px;text-shadow:0 3px 14px #000}
+
+#world{
+height:100svh;
+min-height:570px;
+position:relative;
+overflow:hidden;
+background:linear-gradient(#08133b,#1a2257 60%,#34214d)
+}
+
+#scene{
+position:absolute;
+inset:0;
+width:100%;
+height:100%;
+display:block
+}
+
+.shade{
+position:absolute;
+inset:0;
+pointer-events:none;
+background:linear-gradient(180deg,#050a2480,transparent 40%,#080d2be8)
+}
+
+.top{
+position:absolute;
+top:75px;
+left:0;
+right:0;
+text-align:center;
+z-index:2;
+padding:0 12px;
+text-shadow:0 3px 14px #000
+}
+
 .kicker{font-size:11px;letter-spacing:4px;color:#ffd8ef}
-h1{font:600 clamp(32px,6vw,58px)/1.1 'Playfair Display',serif;margin:10px 0;color:white;text-shadow:0 0 22px #ffb7dd80}
+
+h1{
+font:600 clamp(32px,6vw,58px)/1.1 'Playfair Display',serif;
+margin:10px 0;
+color:white;
+text-shadow:0 0 22px #ffb7dd80
+}
+
 .top p{font-weight:300;font-size:14px;color:#f9e2f2}
-.countbox{position:absolute;z-index:3;top:48%;left:50%;transform:translate(-50%,-50%);text-align:center;width:95%}
+
+.countbox{
+position:absolute;
+z-index:3;
+top:48%;
+left:50%;
+transform:translate(-50%,-50%);
+text-align:center;
+width:95%
+}
+
 .countlabel{font-size:12px;letter-spacing:3px;color:#ffe0ef}
-.countnum{font:700 clamp(48px,12vw,100px)/1.1 'Playfair Display',serif;color:#fff;text-shadow:0 0 12px #ffb6d9,0 0 45px #ff5bb2;animation:pulse 1s infinite alternate;white-space:nowrap}
-@keyframes pulse{to{transform:scale(1.04);filter:brightness(1.3)}}
-button{font:500 14px Kanit,sans-serif;border:0;border-radius:999px;padding:11px 17px;background:linear-gradient(100deg,#ffacd2,#ffe2b9);color:#43213d;cursor:pointer}
+
+.countnum{
+font:700 clamp(48px,12vw,100px)/1.1 'Playfair Display',serif;
+color:#fff;
+text-shadow:0 0 12px #ffb6d9,0 0 45px #ff5bb2;
+animation:pulse 1s infinite alternate;
+white-space:nowrap
+}
+
+@keyframes pulse{
+to{transform:scale(1.04);filter:brightness(1.3)}
+}
+
+button{
+font:500 14px Kanit,sans-serif;
+border:0;
+border-radius:999px;
+padding:11px 17px;
+background:linear-gradient(100deg,#ffacd2,#ffe2b9);
+color:#43213d;
+cursor:pointer
+}
+
 button:active{transform:scale(.96)}
-button.alt{background:#101b46;border:1px solid #ffffff55;color:white}
+
+button.alt{
+background:#101b46;
+border:1px solid #ffffff55;
+color:white
+}
+
 .sign{margin-top:12px;font-size:20px;font-weight:600}
-.status{position:absolute;bottom:22px;left:0;right:0;text-align:center;z-index:3;font-size:13px;color:#f9e5f4;padding:0 12px}
-.controls{position:absolute;z-index:5;right:12px;top:14px;display:flex;gap:8px}
+
+.status{
+position:absolute;
+bottom:22px;
+left:0;
+right:0;
+text-align:center;
+z-index:3;
+font-size:13px;
+color:#f9e5f4;
+padding:0 12px
+}
+
+.controls{
+position:absolute;
+z-index:5;
+right:12px;
+top:14px;
+display:flex;
+gap:8px
+}
+
 main{max-width:850px;margin:auto;padding:24px 15px 60px}
+
 .intro{text-align:center;padding:15px 10px 25px}
-.intro h2{font:600 30px 'Playfair Display',serif;color:#ffd5e9}
+
+.intro h2{
+font:600 30px 'Playfair Display',serif;
+color:#ffd5e9
+}
+
 .intro p{color:#d9d7f0;font-weight:300}
+
 .cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.card{background:linear-gradient(145deg,#ffffff14,#ffffff08);border:1px solid #ffffff26;border-radius:22px;padding:20px;box-shadow:0 15px 45px #0003}
+
+.card{
+background:linear-gradient(145deg,#ffffff14,#ffffff08);
+border:1px solid #ffffff26;
+border-radius:22px;
+padding:20px;
+box-shadow:0 15px 45px #0003
+}
+
 .card h3{text-align:center;color:#ffe0ef;font-size:18px;font-weight:500}
+
 .hint{text-align:center;color:#cfc5e2;font-size:12px}
-input,textarea{width:100%;border:1px solid #ffffff35;border-radius:13px;background:#080d2b88;color:white;padding:11px 13px;font:300 14px Kanit;margin:5px 0}
+
+input,textarea{
+width:100%;
+border:1px solid #ffffff35;
+border-radius:13px;
+background:#080d2b88;
+color:white;
+padding:11px 13px;
+font:300 14px Kanit;
+margin:5px 0
+}
+
 textarea{min-height:75px;resize:vertical}
+
 .row{display:flex;gap:8px;margin-top:8px}
 .row button{flex:1}
-#messages{display:grid;gap:8px;margin-top:12px;max-height:230px;overflow:auto}
-.msg{padding:10px 12px;border-radius:12px;background:#ffffff12;overflow-wrap:anywhere}
+
+#messages{
+display:grid;
+gap:8px;
+margin-top:12px;
+max-height:230px;
+overflow:auto
+}
+
+.msg{
+padding:10px 12px;
+border-radius:12px;
+background:#ffffff12;
+overflow-wrap:anywhere
+}
+
 .msg b{color:#ffbedc}
 .msg p{margin:3px 0;white-space:pre-wrap}
+
 .empty{text-align:center;color:#bfb6d1;font-size:13px;padding:12px}
+
 .qr{text-align:center}
-.qrbox{display:inline-flex;min-width:180px;min-height:180px;align-items:center;justify-content:center;background:#fff;border-radius:15px;padding:9px}
+
+.qrbox{
+display:inline-flex;
+min-width:180px;
+min-height:180px;
+align-items:center;
+justify-content:center;
+background:#fff;
+border-radius:15px;
+padding:9px
+}
+
 .qrbox img{width:180px;height:180px}
-.small{font-size:11px;color:#bdb2d1;line-height:1.7;margin-top:12px}
-.music-box{width:100%;max-width:520px;margin:35px auto;text-align:center;color:white;padding:22px 16px;background:linear-gradient(145deg,#ffffff12,#ffffff05);border:1px solid #ffffff25;border-radius:25px;box-shadow:0 15px 45px #0003}
+
+.small{
+font-size:11px;
+color:#bdb2d1;
+line-height:1.7;
+margin-top:12px
+}
+
+.music-box{
+width:100%;
+max-width:520px;
+margin:35px auto;
+text-align:center;
+color:white;
+padding:22px 16px;
+background:linear-gradient(145deg,#ffffff12,#ffffff05);
+border:1px solid #ffffff25;
+border-radius:25px;
+box-shadow:0 15px 45px #0003
+}
+
 .music-box h2{font-size:24px;color:#ffc4df;font-weight:500}
-.song-list{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:18px 0}
-.song-choice{background:#ffffff16;border:1px solid #ffc4df88;color:#ffe5f2;padding:11px 25px}
-.song-choice.active{background:linear-gradient(100deg,#ffacd2,#ffe2b9);color:#43213d}
+
+.song-list{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:10px;
+margin:18px 0
+}
+
+.song-choice{
+background:#ffffff16;
+border:1px solid #ffc4df88;
+color:#ffe5f2;
+padding:11px 25px
+}
+
+.song-choice.active{
+background:linear-gradient(100deg,#ffacd2,#ffe2b9);
+color:#43213d
+}
+
 .song-title{font-size:14px;color:#ffe0ef;margin:12px 0}
-.audio-panel{background:#080d2b;border:1px solid #ffffff30;border-radius:18px;padding:20px 12px;margin-top:15px}
+
+.audio-panel{
+background:#080d2b;
+border:1px solid #ffffff30;
+border-radius:18px;
+padding:20px 12px;
+margin-top:15px
+}
+
 .audio-icon{font-size:43px;margin:8px}
 .audio-panel audio{width:100%;height:48px;margin-top:12px}
 .audio-note{color:#ffd5e9;font-size:13px;line-height:1.8}
+
 footer{text-align:center;color:#bdb2d1;font-size:12px;margin:30px 0 0}
-.floating-wish{position:fixed;z-index:60;left:var(--x);bottom:-45px;color:#ffe0ef;font:500 17px Kanit;text-shadow:0 0 12px #ff8fc8;white-space:nowrap;pointer-events:none;animation:wishRise var(--duration) ease-out forwards}
-@keyframes wishRise{0%{transform:translateY(0) scale(.7);opacity:0}12%{opacity:1}75%{opacity:1}100%{transform:translateY(-110vh) scale(1.2);opacity:0}}
-.midnight-wish{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:18px;background:#070b25df;backdrop-filter:blur(7px)}
+
+.floating-wish{
+position:fixed;
+z-index:60;
+left:var(--x);
+bottom:-45px;
+color:#ffe0ef;
+font:500 17px Kanit;
+text-shadow:0 0 12px #ff8fc8;
+white-space:nowrap;
+pointer-events:none;
+animation:wishRise var(--duration) ease-out forwards
+}
+
+@keyframes wishRise{
+0%{transform:translateY(0) scale(.7);opacity:0}
+12%{opacity:1}
+75%{opacity:1}
+100%{transform:translateY(-110vh) scale(1.2);opacity:0}
+}
+
+/* หน้าต่างข้อความโปร่งใส เพื่อให้เห็นพลุด้านหลัง */
+
+.midnight-wish{
+position:fixed;
+inset:0;
+z-index:50;
+display:none;
+align-items:center;
+justify-content:center;
+padding:18px;
+background:#070b2570;
+backdrop-filter:blur(2px);
+-webkit-backdrop-filter:blur(2px)
+}
+
 .midnight-wish.show{display:flex}
-.midnight-card{width:min(92vw,480px);padding:30px 22px;text-align:center;border:1px solid #ffd9ed99;border-radius:26px;background:linear-gradient(145deg,#292052,#612c65);box-shadow:0 0 55px #ff8fc866}
-.midnight-card h2{font:600 36px 'Playfair Display',serif}
-.midnight-year{font:700 56px 'Playfair Display',serif;color:#ffd6e9}
+
+.midnight-card{
+position:relative;
+z-index:2;
+width:min(92vw,480px);
+padding:30px 22px;
+text-align:center;
+border:1px solid #ffd9ed99;
+border-radius:26px;
+background:linear-gradient(145deg,#292052eF,#612c65eF);
+box-shadow:0 0 55px #ff8fc866
+}
+
+.midnight-card h2{
+font:600 36px 'Playfair Display',serif
+}
+
+.midnight-year{
+font:700 56px 'Playfair Display',serif;
+color:#ffd6e9
+}
+
 .midnight-card p{line-height:1.9}
+
 @media(max-width:650px){
 .cards{grid-template-columns:1fr}
 .top{top:75px}
@@ -122,10 +371,12 @@ footer{text-align:center;color:#bdb2d1;font-size:12px;margin:30px 0 0}
 <p class="hint">ส่งคำอวยพรให้ทุกคนในปาร์ตี้</p>
 <input id="guestName" maxlength="28" placeholder="ชื่อเล่นของคุณ">
 <textarea id="guestMessage" maxlength="280" placeholder="ขอให้ปีใหม่นี้..."></textarea>
+
 <div class="row">
 <button id="send">ส่งข้อความ ♡</button>
 <button class="alt" id="reload">รีเฟรช</button>
 </div>
+
 <div class="hint" style="margin-top:12px">โหมดตัวอย่าง: ข้อความจะแสดงเฉพาะในเบราว์เซอร์นี้</div>
 <div id="messages"><div class="empty">มาเขียนคำอวยพรเป็นคนแรกกันนะ ♡</div></div>
 </section>
@@ -134,10 +385,12 @@ footer{text-align:center;color:#bdb2d1;font-size:12px;margin:30px 0 0}
 <h3>📱 ชวนคนพิเศษมาที่นี่</h3>
 <p class="hint">สแกน QR เพื่อเข้าร่วมเค้าดาว</p>
 <div class="qrbox"><img id="qrImage" alt="QR Code"></div>
+
 <div class="row">
 <button id="copy">คัดลอกลิงก์</button>
 <button class="alt" id="share2">แชร์ให้คนรู้ใจ</button>
 </div>
+
 <p class="small">QR Code สำหรับเว็บไซต์ของเรา ♡</p>
 </section>
 
@@ -169,7 +422,7 @@ footer{text-align:center;color:#bdb2d1;font-size:12px;margin:30px 0 0}
 <div class="midnight-year">2027 ♡</div>
 <p>ขอให้ปีใหม่นี้เต็มไปด้วยรอยยิ้ม<br>ความรัก ความสุข และเรื่องดี ๆ</p>
 <p>ขอบคุณที่ได้ใช้ช่วงเวลาพิเศษนี้ด้วยกันนะ 💗</p>
-<button id="closeMidnight">ปิดข้อความ</button>
+<button id="closeMidnight">HAPPY NEW YEAR 🎆</button>
 </div>
 </section>
 
@@ -206,12 +459,12 @@ $('countlabel').textContent='COUNTDOWN TO 2027';
 $('countnum').textContent=`${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
 }
 }
+
 updateCountdown();
 setInterval(updateCountdown,250);
 
 
-/* FLOATING MESSAGES
-   ไม่มี setInterval ตรงนี้ ข้อความจะขึ้นเมื่อกด NEXT เท่านั้น */
+/* FLOATING WISHES */
 
 const wishes=[
 'ขอให้มีความสุขนะ ♡',
@@ -235,8 +488,14 @@ document.body.appendChild(el);
 setTimeout(()=>el.remove(),8500);
 }
 
+function showFloatingWishes(amount,delay){
+for(let i=0;i<amount;i++){
+setTimeout(floatWish,i*delay);
+}
+}
 
-/* NEXT 2027: แสดงข้อความและยิงพลุ */
+
+/* NEXT 2027: SHOW MESSAGE AND FIREWORKS */
 
 let nextClicked=false;
 
@@ -248,17 +507,26 @@ $('yearSign').textContent='HAPPY NEW YEAR ♡';
 $('midnightWish').classList.add('show');
 $('status').textContent='HAPPY NEW YEAR 2027 🎆 ขอให้มีความสุขนะ ♡';
 
-for(let i=0;i<60;i++){
-setTimeout(floatWish,i*90);
-}
+showFloatingWishes(60,90);
 
 if(window.launchManyFireworks){
 window.launchManyFireworks();
 }
 });
 
+
+/* CLOSE MESSAGE: FIRE ANOTHER BIG FIREWORK SHOW */
+
 $('closeMidnight').addEventListener('click',()=>{
 $('midnightWish').classList.remove('show');
+
+if(window.launchManyFireworks){
+window.launchManyFireworks();
+}
+
+showFloatingWishes(45,100);
+
+$('status').textContent='HAPPY NEW YEAR 2027 🎆 ขอให้เรามีความสุขไปด้วยกันนะ ♡';
 });
 
 
@@ -304,7 +572,7 @@ $('audioStatus').textContent='กดปุ่มเล่นบนเครื�
 }
 }
 
-/* เริ่มเพลงแรกเมื่อผู้ใช้กดเล่น */
+/* เลือกเพลง */
 
 songButtons.forEach((button,index)=>{
 button.addEventListener('click',()=>{
@@ -313,7 +581,7 @@ loadSong(index,true);
 });
 });
 
-/* เล่นเพลงถัดไปทันทีเมื่อเพลงแรกจบ */
+/* เพลงแรกจบแล้วเล่นเพลงที่สอง */
 
 audio.addEventListener('ended',()=>{
 if(currentSong===0){
@@ -325,6 +593,8 @@ $('musicButton').textContent='♫ เล่นเพลงอีกครั้�
 $('audioStatus').textContent='เล่นครบทั้งสองเพลงแล้ว ขอบคุณที่รับฟังนะ ♡';
 }
 });
+
+/* ปุ่มเล่นเพลงด้านบน */
 
 $('musicButton').addEventListener('click',()=>{
 if(!audio.src || secondSongFinished){
@@ -357,7 +627,8 @@ audio.addEventListener('error',()=>{
 $('audioStatus').textContent='โหลดเพลงไม่สำเร็จ กรุณาตรวจสอบชื่อไฟล์ MP4 ใน GitHub ให้ตรงทุกตัวอักษร';
 });
 
-/* เตรียม No.1 ไว้ แต่ไม่เล่นเองตอนเปิดหน้า */
+/* เตรียมเพลงแรกไว้ แต่ไม่เล่นเอง */
+
 audio.src=encodeURI(songFiles[0]);
 
 
@@ -367,7 +638,11 @@ let localMessages=[];
 
 function esc(s){
 return String(s).replace(/[&<>"']/g,c=>({
-'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
+'&':'&amp;',
+'<':'&lt;',
+'>':'&gt;',
+'"':'&quot;',
+"'":'&#39;'
 }[c]));
 }
 
@@ -380,8 +655,11 @@ $('messages').innerHTML=items.length
 }
 
 function localLoad(){
-try{localMessages=JSON.parse(localStorage.getItem('ny27-msgs')||'[]');}
-catch(e){localMessages=[];}
+try{
+localMessages=JSON.parse(localStorage.getItem('ny27-msgs')||'[]');
+}catch(e){
+localMessages=[];
+}
 draw(localMessages);
 }
 
@@ -451,7 +729,9 @@ import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.m
 const canvas=document.getElementById('scene');
 
 const renderer=new THREE.WebGLRenderer({
-canvas,antialias:true,alpha:true
+canvas,
+antialias:true,
+alpha:true
 });
 
 renderer.setPixelRatio(Math.min(devicePixelRatio,2));
@@ -472,23 +752,38 @@ scene.add(moonLight);
 
 function mat(c,em=0){
 return new THREE.MeshStandardMaterial({
-color:c,emissive:c,emissiveIntensity:em,roughness:.65
+color:c,
+emissive:c,
+emissiveIntensity:em,
+roughness:.65
 });
 }
+
 
 /* GROUND */
 
 const ground=new THREE.Mesh(
 new THREE.PlaneGeometry(180,180),
-new THREE.MeshStandardMaterial({color:0x171a42,roughness:.9})
+new THREE.MeshStandardMaterial({
+color:0x171a42,
+roughness:.9
+})
 );
+
 ground.rotation.x=-Math.PI/2;
 ground.position.y=-.12;
 scene.add(ground);
 
+
 /* CITY */
 
-const cityColors=[0x202e65,0x26366e,0x30275c,0x183a60,0x3c2a65];
+const cityColors=[
+0x202e65,
+0x26366e,
+0x30275c,
+0x183a60,
+0x3c2a65
+];
 
 for(let i=0;i<46;i++){
 const side=i%2?1:-1;
@@ -500,8 +795,11 @@ const d=2+Math.random()*3;
 
 const building=new THREE.Mesh(
 new THREE.BoxGeometry(w,h,d),
-new THREE.MeshStandardMaterial({color:cityColors[i%cityColors.length]})
+new THREE.MeshStandardMaterial({
+color:cityColors[i%cityColors.length]
+})
 );
+
 building.position.set(x,h/2-.1,z);
 scene.add(building);
 
@@ -512,14 +810,25 @@ if(Math.random()<.28)continue;
 const win=new THREE.Mesh(
 new THREE.PlaneGeometry(.32,.48),
 new THREE.MeshBasicMaterial({
-color:[0xffd99b,0x86c9ff,0xffa9d5][Math.floor(Math.random()*3)]
+color:[
+0xffd99b,
+0x86c9ff,
+0xffa9d5
+][Math.floor(Math.random()*3)]
 })
 );
-win.position.set(x-w/2+.45+c*.7,r*1.55+.8,z+d/2+.012);
+
+win.position.set(
+x-w/2+.45+c*.7,
+r*1.55+.8,
+z+d/2+.012
+);
+
 scene.add(win);
 }
 }
 }
+
 
 /* WALKWAY */
 
@@ -527,6 +836,7 @@ const deck=new THREE.Mesh(
 new THREE.BoxGeometry(12,.45,26),
 new THREE.MeshStandardMaterial({color:0x603c59})
 );
+
 deck.position.set(0,.1,7);
 scene.add(deck);
 
@@ -535,6 +845,7 @@ const rail=new THREE.Mesh(
 new THREE.BoxGeometry(.18,1.1,25),
 mat(0xffb9d7,.25)
 );
+
 rail.position.set(side*5.8,.8,7);
 scene.add(rail);
 
@@ -543,10 +854,12 @@ const post=new THREE.Mesh(
 new THREE.BoxGeometry(.22,1.4,.22),
 mat(0xffd4a1,.2)
 );
+
 post.position.set(side*5.8,.8,-4+i*2);
 scene.add(post);
 }
 }
+
 
 /* STREET LIGHTS */
 
@@ -560,10 +873,12 @@ const bulb=new THREE.Mesh(
 new THREE.SphereGeometry(.12,10,8),
 new THREE.MeshBasicMaterial({color:0xffd9e8})
 );
+
 bulb.position.copy(lamp.position);
 scene.add(bulb);
 }
 }
+
 
 /* FERRIS WHEEL */
 
@@ -583,17 +898,30 @@ const spoke=new THREE.Mesh(
 new THREE.CylinderGeometry(.055,.055,5.5,8),
 mat(0xffc6dc,.5)
 );
+
 spoke.rotation.z=-a;
-spoke.position.set(Math.cos(a)*2.75,Math.sin(a)*2.75,0);
+spoke.position.set(
+Math.cos(a)*2.75,
+Math.sin(a)*2.75,
+0
+);
+
 wheelGroup.add(spoke);
 
 const cabin=new THREE.Mesh(
 new THREE.BoxGeometry(.65,.55,.65),
 mat(i%2?0xffb7d8:0xffd68c,.3)
 );
-cabin.position.set(Math.cos(a)*5.5,Math.sin(a)*5.5,0);
+
+cabin.position.set(
+Math.cos(a)*5.5,
+Math.sin(a)*5.5,
+0
+);
+
 wheelGroup.add(cabin);
 }
+
 
 /* CHARACTERS */
 
@@ -601,39 +929,50 @@ function avatar(coat,hair){
 const g=new THREE.Group();
 
 const body=new THREE.Mesh(
-new THREE.CapsuleGeometry(.42,.95,5,10),mat(coat,.08)
+new THREE.CapsuleGeometry(.42,.95,5,10),
+mat(coat,.08)
 );
+
 body.position.y=1.05;
 g.add(body);
 
 const head=new THREE.Mesh(
-new THREE.SphereGeometry(.34,18,14),mat(0xffd1b8)
+new THREE.SphereGeometry(.34,18,14),
+mat(0xffd1b8)
 );
+
 head.position.y=1.95;
 g.add(head);
 
 const hairMesh=new THREE.Mesh(
-new THREE.SphereGeometry(.36,16,12,0,Math.PI*2,0,Math.PI*.58),
+new THREE.SphereGeometry( .36,16,12,0,Math.PI*2,0,Math.PI*.58),
 mat(hair)
 );
+
 hairMesh.position.set(0,2.08,0);
 g.add(hairMesh);
 
 for(const sx of [-.19,.19]){
 const leg=new THREE.Mesh(
-new THREE.CylinderGeometry(.12,.14,.65,8),mat(0x252947)
+new THREE.CylinderGeometry(.12,.14,.65,8),
+mat(0x252947)
 );
+
 leg.position.set(sx,.35,0);
 g.add(leg);
 }
+
 return g;
 }
 
 const girl=avatar(0xf5b5d0,0x39243d);
 const boy=avatar(0x263d68,0x25202b);
+
 girl.position.set(-.8,.4,7);
 boy.position.set(.8,.4,7);
+
 scene.add(girl,boy);
+
 
 /* STARS */
 
@@ -641,15 +980,26 @@ const starGeo=new THREE.BufferGeometry();
 const starPos=[];
 
 for(let i=0;i<240;i++){
-starPos.push((Math.random()-.5)*100,8+Math.random()*30,-Math.random()*75);
+starPos.push(
+(Math.random()-.5)*100,
+8+Math.random()*30,
+-Math.random()*75
+);
 }
 
-starGeo.setAttribute('position',new THREE.Float32BufferAttribute(starPos,3));
+starGeo.setAttribute(
+'position',
+new THREE.Float32BufferAttribute(starPos,3)
+);
 
 scene.add(new THREE.Points(
 starGeo,
-new THREE.PointsMaterial({color:0xffe5f2,size:.16})
+new THREE.PointsMaterial({
+color:0xffe5f2,
+size:.16
+})
 ));
+
 
 /* FIREWORKS */
 
@@ -665,8 +1015,13 @@ group.position.set(x,y,z);
 scene.add(group);
 
 const color=[
-0xff8fc8,0xffd36e,0x9ddaff,0xffffff,
-0xc6a2ff,0xff6b9d,0x8effd2
+0xff8fc8,
+0xffd36e,
+0x9ddaff,
+0xffffff,
+0xc6a2ff,
+0xff6b9d,
+0x8effd2
 ][Math.floor(Math.random()*7)];
 
 for(let i=0;i<110;i++){
@@ -675,7 +1030,10 @@ const v=1+Math.random()*4.2;
 
 const particle=new THREE.Mesh(
 new THREE.SphereGeometry(.075,6,6),
-new THREE.MeshBasicMaterial({color,transparent:true})
+new THREE.MeshBasicMaterial({
+color,
+transparent:true
+})
 );
 
 particle.userData.vel=new THREE.Vector3(
@@ -687,10 +1045,14 @@ Math.sin(a)*v,
 group.add(particle);
 }
 
-bursts.push({group,life:100});
+bursts.push({
+group,
+life:100
+});
 }
 
-/* ยิงพลุเป็นชุดใหญ่เมื่อกด NEXT */
+
+/* FIREWORKS SHOW: BIG BURST */
 
 window.launchManyFireworks=()=>{
 for(let round=0;round<5;round++){
@@ -700,6 +1062,7 @@ setTimeout(launchFirework,round*1200+i*65);
 }
 };
 
+
 /* RESIZE */
 
 function resize(){
@@ -707,7 +1070,9 @@ camera.aspect=innerWidth/innerHeight;
 camera.updateProjectionMatrix();
 renderer.setSize(innerWidth,innerHeight);
 }
+
 addEventListener('resize',resize);
+
 
 /* ANIMATION */
 
@@ -715,11 +1080,14 @@ const clock=new THREE.Clock();
 
 function animate(){
 requestAnimationFrame(animate);
+
 const t=clock.getElapsedTime();
 
 wheelGroup.rotation.z=Math.sin(t*.22)*.08;
+
 girl.position.y=.4+Math.sin(t*1.5)*.035;
 boy.position.y=.4+Math.sin(t*1.5+1)*.035;
+
 camera.position.x=Math.sin(t*.08)*.6;
 camera.lookAt(0,5,-9);
 
@@ -735,22 +1103,23 @@ p.material.opacity=Math.max(0,b.life/100);
 
 if(b.life<=0){
 scene.remove(b.group);
+
 b.group.traverse(obj=>{
 if(obj.isMesh){
 obj.geometry.dispose();
 obj.material.dispose();
 }
 });
+
 bursts.splice(i,1);
 }
 }
 
 renderer.render(scene,camera);
 }
+
 animate();
 </script>
 
 </body>
 </html>
-
-
