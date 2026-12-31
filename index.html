@@ -1,4 +1,5 @@
 
+
 <!DOCTYPE html>
 <html lang="th">
 <head>
@@ -268,7 +269,7 @@ margin:25px 0 0;
 }
 audio{display:none}
 
-/* ข้อความลอยขึ้น */
+/* ข้อความลอย */
 .floating-wish{
 position:fixed;
 z-index:60;
@@ -277,26 +278,17 @@ bottom:-45px;
 max-width:90vw;
 color:#ffe0ef;
 font:500 17px Kanit,sans-serif;
-text-shadow:
-0 0 12px #ff8fc8,
-0 0 22px #ff5bb2,
-0 2px 8px #000;
+text-shadow:0 0 12px #ff8fc8,0 0 22px #ff5bb2,0 2px 8px #000;
 white-space:normal;
 text-align:center;
 pointer-events:none;
 animation:wishRise var(--duration) ease-out forwards;
 }
 @keyframes wishRise{
-0%{
-transform:translateY(0) scale(.7);
-opacity:0;
-}
+0%{transform:translateY(0) scale(.7);opacity:0}
 12%{opacity:1}
 75%{opacity:1}
-100%{
-transform:translateY(-110vh) scale(1.2);
-opacity:0;
-}
+100%{transform:translateY(-110vh) scale(1.2);opacity:0}
 }
 
 /* กล่องคำอวยพร */
@@ -371,7 +363,6 @@ color:#ffe0a8!important;
 <body>
 
 <section id="world">
-
 <canvas id="scene"></canvas>
 <div class="shade"></div>
 
@@ -388,15 +379,12 @@ color:#ffe0a8!important;
 <div class="countbox">
 <div class="countlabel" id="countlabel">COUNTDOWN TO 2027</div>
 <div class="countnum" id="countnum">--</div>
-<button class="sign" id="yearSign" type="button">
-NEXT 2027 🎆
-</button>
+<button class="sign" id="yearSign" type="button">NEXT 2027 🎆</button>
 </div>
 
 <div class="status" id="status">
 เมืองแห่งความสุขกำลังรอทุกคนอยู่ ✨
 </div>
-
 </section>
 
 <main>
@@ -413,7 +401,6 @@ NEXT 2027 🎆
 <p class="hint">ส่งคำอวยพรให้ทุกคนในปาร์ตี้</p>
 
 <input id="guestName" maxlength="28" placeholder="ชื่อเล่นของคุณ">
-
 <textarea id="guestMessage" maxlength="280" placeholder="ขอให้ปีใหม่นี้..."></textarea>
 
 <div class="row">
@@ -451,8 +438,8 @@ NEXT 2027 🎆
 
 </div>
 
-<!-- เพลง -->
-<audio id="song1" preload="auto" autoplay playsinline>
+<!-- เพลง: โหลดทั้งสองเพลงไว้ล่วงหน้า -->
+<audio id="song1" preload="auto" playsinline>
 <source src="TATTOO%20COLOUR%20-%20No.1%20%5BOfficial%20Lyrics%5D.mp4" type="video/mp4">
 </audio>
 
@@ -463,28 +450,18 @@ NEXT 2027 🎆
 <!-- กล่องข้อความอวยพร -->
 <section id="midnightWish" class="midnight-wish" aria-live="polite">
 <div class="midnight-card">
-
 <div class="midnight-sparkle">✦ ✧ ✦</div>
-
 <p class="midnight-small">A NEW CHAPTER BEGINS</p>
-
 <h2>HAPPY NEW YEAR</h2>
-
 <div class="midnight-year">2027 ♡</div>
-
 <p>
 ขอให้ปีใหม่นี้เต็มไปด้วยรอยยิ้ม<br>
 ความรัก ความสุข และเรื่องดี ๆ
 </p>
-
 <p class="midnight-note">
 ขอบคุณที่ได้ใช้ช่วงเวลาพิเศษนี้ด้วยกันนะ 💗
 </p>
-
-<button type="button" id="closeMidnight">
-ปิดข้อความ
-</button>
-
+<button type="button" id="closeMidnight">ปิดข้อความ</button>
 </div>
 </section>
 
@@ -502,27 +479,21 @@ const $=id=>document.getElementById(id);
 ========================= */
 
 const target=new Date('2027-01-01T00:00:00+07:00').getTime();
-
 let reachedNewYear=false;
 
 function updateCountdown(){
-
 const ms=target-Date.now();
 
 if(ms<=0){
-
 $('countlabel').textContent='HAPPY NEW YEAR';
 $('countnum').textContent='2027';
 $('yearSign').textContent='HAPPY NEW YEAR ♡';
-
-$('status').textContent=
-'ขอให้ปีนี้เต็มไปด้วยความสุขและเรื่องดี ๆ 🎆';
+$('status').textContent='ขอให้ปีนี้เต็มไปด้วยความสุขและเรื่องดี ๆ 🎆';
 
 if(!reachedNewYear){
 reachedNewYear=true;
 showMidnightWish();
 }
-
 return;
 }
 
@@ -533,19 +504,13 @@ const s=Math.floor(ms%60000/1000);
 
 if(d>0){
 $('countlabel').textContent='DAYS • HOURS • MINUTES • SECONDS';
-
 $('countnum').textContent=
 `${d}d ${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
-
 }else{
-
 $('countlabel').textContent='COUNTDOWN TO 2027';
-
 $('countnum').textContent=
 `${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
-
 }
-
 }
 
 updateCountdown();
@@ -554,6 +519,7 @@ setInterval(updateCountdown,250);
 
 /* =========================
    FLOATING WISHES
+   ไม่มีข้อความลอยตอนเปิดเว็บ
 ========================= */
 
 const floatingWishes=[
@@ -567,7 +533,6 @@ const floatingWishes=[
 'ขอให้โชคดีตลอดปี 🎀'
 ];
 
-/* ข้อความตรงกับกล่องอวยพร */
 const greetingWishes=[
 'ขอให้ปีใหม่นี้เต็มไปด้วยรอยยิ้ม 💗',
 'ความรัก ความสุข และเรื่องดี ๆ ✨',
@@ -577,30 +542,16 @@ const greetingWishes=[
 ];
 
 function floatWish(message){
-
 const el=document.createElement('div');
-
 el.className='floating-wish';
-
-/* ถ้าส่งข้อความมา ให้ใช้ข้อความนั้น
-   ถ้าไม่ส่ง ให้สุ่มข้อความทั่วไป */
-el.textContent=message||
-floatingWishes[Math.floor(Math.random()*floatingWishes.length)];
-
+el.textContent=message||floatingWishes[
+Math.floor(Math.random()*floatingWishes.length)
+];
 el.style.setProperty('--x',(5+Math.random()*70)+'vw');
-
 el.style.setProperty('--duration',(5+Math.random()*3)+'s');
-
 document.body.appendChild(el);
-
 setTimeout(()=>el.remove(),8500);
-
 }
-
-/* ข้อความลอยทั่วไปเป็นระยะ */
-setInterval(()=>{
-floatWish();
-},1800);
 
 
 /* =========================
@@ -609,10 +560,7 @@ floatWish();
 
 function showMidnightWish(){
 
-/* เปิดกล่องใหม่ทุกครั้ง
-   รีเซ็ต animation แม้กล่องจะเปิดอยู่แล้ว */
 const wishBox=$('midnightWish');
-
 wishBox.classList.remove('show');
 void wishBox.offsetWidth;
 wishBox.classList.add('show');
@@ -622,54 +570,30 @@ $('status').textContent=
 
 /* พลุชุดใหญ่ทุกครั้งที่กด */
 for(let i=0;i<35;i++){
-setTimeout(()=>{
-firework();
-},i*100);
+setTimeout(()=>firework(),i*100);
 }
 
-/* ข้อความจากกล่องอวยพรลอยขึ้นพร้อมกัน */
+/* ข้อความจากกล่องอวยพรลอยขึ้น */
 greetingWishes.forEach((message,index)=>{
-setTimeout(()=>{
-floatWish(message);
-},index*350);
+setTimeout(()=>floatWish(message),index*350);
 });
 
-/* เพิ่มข้อความอวยพรสุ่มให้บรรยากาศคึกคัก */
+/* ข้อความอวยพรเพิ่มเติม */
 for(let i=0;i<8;i++){
-setTimeout(()=>{
-floatWish();
-},i*500+250);
+setTimeout(()=>floatWish(),i*500+250);
 }
 
-/* พลุชุดพิเศษเพิ่มเติม */
-setTimeout(()=>{
-firework();
-firework();
-},700);
-
-setTimeout(()=>{
-firework();
-firework();
-},1300);
-
-setTimeout(()=>{
-firework();
-firework();
-},2000);
-
+/* พลุชุดพิเศษ */
+setTimeout(()=>{firework();firework()},700);
+setTimeout(()=>{firework();firework()},1300);
+setTimeout(()=>{firework();firework()},2000);
 }
 
-/* กด NEXT 2027 หรือ HAPPY NEW YEAR
-   แล้วเริ่มพลุและข้อความลอยใหม่ทุกครั้ง */
 $('yearSign').addEventListener('click',()=>{
-
 $('yearSign').textContent='HAPPY NEW YEAR ♡';
-
 showMidnightWish();
-
 });
 
-/* ปิดกล่องอวยพร */
 $('closeMidnight').addEventListener('click',()=>{
 $('midnightWish').classList.remove('show');
 });
@@ -677,6 +601,8 @@ $('midnightWish').classList.remove('show');
 
 /* =========================
    MUSIC
+   เริ่มเพลงแรกทันทีที่เปิดเว็บ
+   โหลดเพลงที่สองล่วงหน้า
 ========================= */
 
 const song1=$('song1');
@@ -685,53 +611,56 @@ const song2=$('song2');
 song1.volume=.7;
 song2.volume=.7;
 
-let song2Started=false;
+song1.preload='auto';
+song2.preload='auto';
 
+/* สั่งโหลดทั้งสองเพลงล่วงหน้า */
+song1.load();
 song2.load();
 
-function startSong1(){
+let song2Started=false;
+let musicUnlocked=false;
 
-const p=song1.play();
-
-if(p&&p.catch){
-p.catch(()=>{});
+async function startSong1(){
+if(!song1.paused)return;
+try{
+await song1.play();
+}catch(e){
+console.log('รอการแตะหน้าจอเพื่อเริ่มเพลง');
+}
 }
 
+async function startSong2(){
+if(song2Started)return;
+song2Started=true;
+
+try{
+song2.currentTime=0;
+await song2.play();
+}catch(e){
+song2Started=false;
+console.log('ไม่สามารถเริ่มเพลงที่สองได้');
+}
 }
 
+/* เพลงแรกจบแล้วต่อเพลงที่สอง */
+song1.addEventListener('ended',()=>{
+startSong2();
+});
+
+/* พยายามเล่นเพลงแรกเมื่อหน้าเว็บโหลด */
 window.addEventListener('load',()=>{
 startSong1();
 });
 
-song1.addEventListener('ended',()=>{
-
-if(song2Started)return;
-
-song2Started=true;
-song2.currentTime=0;
-
-const p=song2.play();
-
-if(p&&p.catch){
-p.catch(()=>{
-song2Started=false;
-});
-}
-
-});
-
-let musicUnlocked=false;
-
+/* iPhone/Safari อาจต้องแตะหน้าจอก่อนจึงอนุญาตเสียง */
 function unlockMusic(){
-
 if(musicUnlocked)return;
-
 musicUnlocked=true;
 
 if(song1.paused&&!song2Started){
 startSong1();
 }
-
 }
 
 document.addEventListener('touchstart',unlockMusic,{
@@ -743,6 +672,11 @@ document.addEventListener('click',unlockMusic,{
 once:true
 });
 
+/* หากเพลงที่สองพร้อม ให้เก็บสถานะไว้ */
+song2.addEventListener('canplaythrough',()=>{
+console.log('เพลงที่สองพร้อมเล่น');
+});
+
 
 /* =========================
    MESSAGE BOARD
@@ -751,7 +685,6 @@ once:true
 let localMessages=[];
 
 function esc(s){
-
 return String(s).replace(/[&<>"']/g,c=>({
 '&':'&amp;',
 '<':'&lt;',
@@ -759,40 +692,29 @@ return String(s).replace(/[&<>"']/g,c=>({
 '"':'&quot;',
 "'":'&#39;'
 }[c]));
-
 }
 
 function draw(items){
-
 $('messages').innerHTML=items.length
-
 ?items.slice(-50).reverse().map(v=>
 `<div class="msg">
 <b>${esc(v.name||'Guest')}</b>
 <p>${esc(v.message||'')}</p>
 </div>`
 ).join('')
-
 :'<div class="empty">ยังไม่มีข้อความ มาเป็นคนแรกกันนะ ♡</div>';
-
 }
 
 function localLoad(){
-
 try{
-localMessages=JSON.parse(
-localStorage.getItem('ny27-msgs')||'[]'
-);
+localMessages=JSON.parse(localStorage.getItem('ny27-msgs')||'[]');
 }catch(e){
 localMessages=[];
 }
-
 draw(localMessages);
-
 }
 
 $('send').onclick=()=>{
-
 const message=$('guestMessage').value.trim();
 
 if(!message){
@@ -801,32 +723,22 @@ return;
 }
 
 localMessages.push({
-
 name:$('guestName').value.trim()||'คนพิเศษ',
-
 message,
-
 createdAt:Date.now()
-
 });
 
 localMessages=localMessages.slice(-50);
 
 try{
-localStorage.setItem(
-'ny27-msgs',
-JSON.stringify(localMessages)
-);
+localStorage.setItem('ny27-msgs',JSON.stringify(localMessages));
 }catch(e){}
 
 draw(localMessages);
-
 $('guestMessage').value='';
-
 };
 
 $('reload').onclick=localLoad;
-
 localLoad();
 
 
@@ -842,58 +754,38 @@ const isOnline=
 !url.includes('127.0.0.1');
 
 if(isOnline){
-
 $('qrImage').src=
 'https://api.qrserver.com/v1/create-qr-code/?size=360x360&margin=12&data='+
 encodeURIComponent(url);
 
 $('qrImage').style.display='block';
-
 $('qrPlaceholder').style.display='none';
-
-$('qrNote').textContent=
-'สแกน QR เพื่อเข้าร่วมปาร์ตี้ได้เลย';
-
+$('qrNote').textContent='สแกน QR เพื่อเข้าร่วมปาร์ตี้ได้เลย';
 }
 
 async function copyUrl(){
-
 try{
-
 await navigator.clipboard.writeText(url);
-
 $('copy').textContent='คัดลอกแล้ว ✓';
-
 }catch(e){
-
 prompt('คัดลอกลิงก์นี้',url);
-
 }
-
 }
 
 $('copy').onclick=copyUrl;
 
 async function shareUrl(){
-
 if(navigator.share){
-
 try{
-
 await navigator.share({
 title:'New Year Together 2027',
 text:'มาเค้าดาวด้วยกันนะ ♡',
 url
 });
-
 }catch(e){}
-
 }else{
-
 copyUrl();
-
 }
-
 }
 
 $('share').onclick=shareUrl;
@@ -913,7 +805,6 @@ let sceneW=0;
 let sceneH=0;
 
 function resizeCanvas(){
-
 const dpr=Math.min(devicePixelRatio||1,2);
 
 sceneW=innerWidth;
@@ -928,32 +819,21 @@ canvas.style.height=sceneH+'px';
 ctx.setTransform(dpr,0,0,dpr,0,0);
 
 stars=Array.from({length:125},()=>({
-
 x:Math.random()*sceneW,
 y:Math.random()*sceneH*.72,
 r:Math.random()*1.5+.35,
 phase:Math.random()*6.28
-
 }));
-
 }
 
-
-/* วาดสี่เหลี่ยมมุมโค้ง */
 function roundedRect(x,y,w,h,r,fill){
-
 ctx.fillStyle=fill;
-
 ctx.beginPath();
 ctx.roundRect(x,y,w,h,r);
 ctx.fill();
-
 }
 
-
-/* ตึกเมือง */
 function drawBuilding(x,base,w,h,shade,seed){
-
 const top=base-h;
 
 ctx.fillStyle=shade;
@@ -963,38 +843,19 @@ ctx.fillStyle='rgba(10,13,45,.25)';
 ctx.fillRect(x+w*.78,top,w*.22,h);
 
 for(let yy=top+18;yy<base-10;yy+=27){
-
 for(let xx=x+9;xx<x+w-7;xx+=Math.max(15,w/4)){
-
 const n=Math.floor((xx*3+yy*7+seed)%5);
-
 if(n===0||n===3)continue;
 
-ctx.fillStyle=
-n===1?'#f4c8a0':
-n===2?'#e9a6ce':
-'#82c9ec';
-
+ctx.fillStyle=n===1?'#f4c8a0':n===2?'#e9a6ce':'#82c9ec';
 ctx.globalAlpha=.75;
-
-ctx.fillRect(
-xx,yy,
-Math.max(4,w*.09),
-Math.max(7,w*.025)
-);
-
+ctx.fillRect(xx,yy,Math.max(4,w*.09),Math.max(7,w*.025));
 }
-
 }
-
 ctx.globalAlpha=1;
-
 }
 
-
-/* เมืองและทางเดิน */
 function drawCity(){
-
 const w=sceneW;
 const h=sceneH;
 const horizon=h*.68;
@@ -1002,57 +863,45 @@ const horizon=h*.68;
 drawBuilding(-8,horizon,74,h*.49,'#17183f',4);
 drawBuilding(w*.07,horizon,55,h*.63,'#17163b',9);
 drawBuilding(w*.18,horizon,42,h*.34,'#202047',12);
-
 drawBuilding(w*.72,horizon,50,h*.35,'#171b45',7);
 drawBuilding(w*.80,horizon,68,h*.51,'#17183e',3);
 drawBuilding(w*.91,horizon,72,h*.65,'#15183c',11);
 
 const glow=ctx.createLinearGradient(0,horizon-30,0,horizon+100);
-
 glow.addColorStop(0,'rgba(255,153,205,0)');
 glow.addColorStop(1,'rgba(255,142,202,.12)');
-
 ctx.fillStyle=glow;
 ctx.fillRect(0,horizon-30,w,130);
 
 ctx.beginPath();
-
 ctx.moveTo(w*.18,h*.68);
 ctx.lineTo(w*.82,h*.68);
 ctx.lineTo(w*1.12,h);
 ctx.lineTo(-w*.12,h);
-
 ctx.closePath();
 
 const floor=ctx.createLinearGradient(0,h*.68,0,h);
-
 floor.addColorStop(0,'#49345d');
 floor.addColorStop(1,'#171936');
-
 ctx.fillStyle=floor;
 ctx.fill();
 
 ctx.beginPath();
-
 ctx.moveTo(w*.43,h*.68);
 ctx.lineTo(w*.57,h*.68);
 ctx.lineTo(w*.73,h);
 ctx.lineTo(w*.27,h);
-
 ctx.closePath();
-
 ctx.fillStyle='rgba(255,188,222,.055)';
 ctx.fill();
 
 /* ราวระเบียง */
 for(const side of [-1,1]){
-
 const xTop=side<0?w*.18:w*.82;
 const xBottom=side<0?-w*.08:w*1.08;
 
 ctx.strokeStyle='#bd83b2';
 ctx.lineWidth=5;
-
 ctx.beginPath();
 ctx.moveTo(xTop,h*.68);
 ctx.lineTo(xBottom,h);
@@ -1060,49 +909,33 @@ ctx.stroke();
 
 ctx.strokeStyle='#f4b7d5';
 ctx.lineWidth=2;
-
 ctx.beginPath();
 ctx.moveTo(xTop+side*4,h*.68);
 ctx.lineTo(xBottom+side*4,h);
 ctx.stroke();
 
 for(let i=0;i<9;i++){
-
 const t=i/8;
-
 const x=xTop+(xBottom-xTop)*t;
 const y=h*.68+(h*.32)*t;
 
 ctx.fillStyle='#c18bb7';
-
-ctx.fillRect(
-x-3,y-20*(1-t*.45),
-6,20*(1-t*.45)
-);
+ctx.fillRect(x-3,y-20*(1-t*.45),6,20*(1-t*.45));
 
 ctx.fillStyle='#ffe1ef';
 ctx.globalAlpha=.65;
-
 ctx.beginPath();
-ctx.arc(
-x,y-24*(1-t*.45),
-3+3*t,0,Math.PI*2
-);
+ctx.arc(x,y-24*(1-t*.45),3+3*t,0,Math.PI*2);
 ctx.fill();
-
 ctx.globalAlpha=1;
-
 }
-
 }
 
 /* คนสองคน */
 const scale=Math.max(.75,Math.min(1.25,w/390));
 
 function person(cx,cy,coat){
-
 ctx.save();
-
 ctx.translate(cx,cy);
 ctx.scale(scale,scale);
 
@@ -1110,7 +943,6 @@ roundedRect(-15,49,12,12,5,'#11142f');
 roundedRect(4,49,12,12,5,'#11142f');
 
 const body=ctx.createLinearGradient(-20,0,20,0);
-
 body.addColorStop(0,coat);
 body.addColorStop(.5,'#ffffff35');
 body.addColorStop(1,'#080d2b88');
@@ -1118,33 +950,26 @@ body.addColorStop(1,'#080d2b88');
 roundedRect(-19,-5,38,61,16,body);
 
 ctx.fillStyle='#d5a9a2';
-
 ctx.beginPath();
 ctx.arc(0,-15,17,0,Math.PI*2);
 ctx.fill();
 
 ctx.fillStyle='#17162e';
-
 ctx.beginPath();
 ctx.arc(0,-20,17,Math.PI,Math.PI*2);
 ctx.fill();
-
 ctx.fillRect(-16,-21,32,8);
 
 ctx.restore();
-
 }
 
 const peopleY=h*.83;
-
 person(w*.45,peopleY,'#c78caf');
 person(w*.55,peopleY,'#344d83');
 
 /* ไฟประดับ */
 for(let i=0;i<7;i++){
-
 const t=i/6;
-
 const x=w*.5+(i%2?1:-1)*(w*.38*(1-t*.68));
 const y=h*.72+t*h*.23;
 
@@ -1155,11 +980,8 @@ ctx.shadowBlur=12;
 ctx.beginPath();
 ctx.arc(x,y,2+3*t,0,Math.PI*2);
 ctx.fill();
-
 ctx.shadowBlur=0;
-
 }
-
 }
 
 
@@ -1168,65 +990,40 @@ ctx.shadowBlur=0;
 ========================= */
 
 function firework(){
-
 const w=sceneW;
 const h=sceneH;
 
 const x=30+Math.random()*(w-60);
 const y=45+Math.random()*h*.42;
 
-const colors=[
-'#ff8fc8',
-'#ffd36e',
-'#9ddaff',
-'#ffffff',
-'#c6a2ff'
-];
+const colors=['#ff8fc8','#ffd36e','#9ddaff','#ffffff','#c6a2ff'];
+const color=colors[Math.floor(Math.random()*colors.length)];
 
-const color=colors[
-Math.floor(Math.random()*colors.length)
-];
-
-/* สะเก็ดพลุ */
 for(let i=0;i<65;i++){
-
 const a=Math.PI*2*i/65;
 const v=1+Math.random()*3.8;
 
 particles.push({
-
 x,y,
-
 vx:Math.cos(a)*v,
 vy:Math.sin(a)*v,
-
 life:65,
 color
-
 });
-
 }
 
-/* สะเก็ดเสริมเพื่อให้พลุแน่นขึ้น */
 for(let i=0;i<20;i++){
-
 const a=Math.random()*Math.PI*2;
 const v=1+Math.random()*2;
 
 particles.push({
-
 x,y,
-
 vx:Math.cos(a)*v,
 vy:Math.sin(a)*v,
-
 life:45,
 color:'#ffe7f5'
-
 });
-
 }
-
 }
 
 
@@ -1235,37 +1032,26 @@ color:'#ffe7f5'
 ========================= */
 
 function animateCanvas(){
-
 const w=sceneW;
 const h=sceneH;
 
 ctx.clearRect(0,0,w,h);
-
-/* วาดเมืองทุกเฟรม */
 drawCity();
 
-/* ดาว */
 stars.forEach(s=>{
-
 s.phase+=.018;
-
 ctx.globalAlpha=.28+.55*Math.abs(Math.sin(s.phase));
-
 ctx.fillStyle='#fff0f8';
-
 ctx.beginPath();
 ctx.arc(s.x,s.y,s.r,0,Math.PI*2);
 ctx.fill();
-
 });
 
 ctx.globalAlpha=1;
 
-/* พลุ */
 particles=particles.filter(p=>p.life>0);
 
 particles.forEach(p=>{
-
 p.x+=p.vx;
 p.y+=p.vy;
 p.vy+=.018;
@@ -1274,22 +1060,17 @@ p.life--;
 
 ctx.globalAlpha=p.life/65;
 ctx.fillStyle=p.color;
-
 ctx.beginPath();
 ctx.arc(p.x,p.y,2.2,0,Math.PI*2);
 ctx.fill();
-
 });
 
 ctx.globalAlpha=1;
-
 requestAnimationFrame(animateCanvas);
-
 }
 
 resizeCanvas();
 animateCanvas();
-
 addEventListener('resize',resizeCanvas);
 
 /* พลุพื้นหลังตามปกติ */
