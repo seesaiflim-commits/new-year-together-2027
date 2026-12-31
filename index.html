@@ -1,5 +1,6 @@
 
 
+<
 <!DOCTYPE html>
 <html lang="th">
 <head>
@@ -19,7 +20,7 @@ body{
  background:#080d2b;
  color:#fff;
  font-family:Kanit,sans-serif;
- overflow-x:hidden
+ overflow-x:hidden;
 }
 
 #world{
@@ -27,7 +28,7 @@ body{
  min-height:570px;
  position:relative;
  overflow:hidden;
- background:linear-gradient(#08133b,#1a2257 60%,#34214d)
+ background:linear-gradient(#08133b,#1a2257 60%,#34214d);
 }
 
 #scene{
@@ -35,14 +36,17 @@ body{
  inset:0;
  width:100%;
  height:100%;
- display:block
+ display:block;
 }
 
 .shade{
  position:absolute;
  inset:0;
  pointer-events:none;
- background:linear-gradient(180deg,#050a2480 0%,transparent 32%,transparent 65%,#080d2be8 100%)
+ background:linear-gradient(
+  180deg,#050a2480 0%,transparent 32%,
+  transparent 65%,#080d2be8 100%
+ );
 }
 
 .top{
@@ -53,27 +57,27 @@ body{
  text-align:center;
  z-index:2;
  padding:0 12px;
- text-shadow:0 3px 14px #000
+ text-shadow:0 3px 14px #000;
 }
 
 .kicker{
  font-size:11px;
  letter-spacing:4px;
- color:#ffd8ef
+ color:#ffd8ef;
 }
 
 h1{
  font:600 clamp(32px,6vw,58px)/1.1 'Playfair Display',serif;
  margin:8px 0;
  color:#fff;
- text-shadow:0 0 22px #ffb7dd80
+ text-shadow:0 0 22px #ffb7dd80;
 }
 
 .top p{
  margin:4px 0;
  color:#f9e2f2;
  font-weight:300;
- font-size:14px
+ font-size:14px;
 }
 
 .countbox{
@@ -84,14 +88,14 @@ h1{
  transform:translate(-50%,-50%);
  text-align:center;
  min-width:170px;
- width:95%
+ width:95%;
 }
 
 .countlabel{
  font-size:12px;
  letter-spacing:3px;
  color:#ffe0ef;
- text-shadow:0 2px 10px #000
+ text-shadow:0 2px 10px #000;
 }
 
 .countnum{
@@ -99,7 +103,7 @@ h1{
  color:#fff;
  text-shadow:0 0 12px #ffb6d9,0 0 45px #ff5bb2,0 5px 10px #000;
  animation:pulse 1s infinite alternate;
- white-space:nowrap
+ white-space:nowrap;
 }
 
 @keyframes pulse{
@@ -112,15 +116,13 @@ h1{
  padding:10px 24px;
  background:linear-gradient(100deg,#ff9ecb,#ffe0a8);
  border:3px solid #fff5;
- border-radius:0;
+ border-radius:20px;
  color:#46233f;
  font-weight:600;
  font-size:20px;
  box-shadow:0 5px 24px #ff8ecb80;
- cursor:pointer
+ cursor:pointer;
 }
-
-.sign:active{transform:scale(.96)}
 
 .status{
  position:absolute;
@@ -132,7 +134,7 @@ h1{
  font-size:13px;
  color:#f9e5f4;
  text-shadow:0 2px 8px #000;
- padding:0 12px
+ padding:0 12px;
 }
 
 .controls{
@@ -141,7 +143,7 @@ h1{
  right:14px;
  top:14px;
  display:flex;
- gap:8px
+ gap:8px;
 }
 
 button{
@@ -152,42 +154,41 @@ button{
  background:linear-gradient(100deg,#ffacd2,#ffe2b9);
  color:#43213d;
  cursor:pointer;
- box-shadow:0 4px 18px #0004
+ box-shadow:0 4px 18px #0004;
 }
 
 button.alt{
  background:#101b46b8;
  border:1px solid #ffffff55;
- color:#fff
+ color:#fff;
 }
 
 main{
  max-width:850px;
  margin:auto;
- padding:24px 15px 60px
+ padding:24px 15px 60px;
 }
 
 .intro{
  text-align:center;
- padding:15px 10px 25px
+ padding:15px 10px 25px;
 }
 
 .intro h2{
  font:600 30px 'Playfair Display',serif;
  margin:0 0 7px;
- color:#ffd5e9
+ color:#ffd5e9;
 }
 
 .intro p{
  color:#d9d7f0;
  font-weight:300;
- margin:0
 }
 
 .cards{
  display:grid;
  grid-template-columns:1fr 1fr;
- gap:14px
+ gap:14px;
 }
 
 .card{
@@ -195,7 +196,7 @@ main{
  border:1px solid #ffffff26;
  border-radius:22px;
  padding:20px;
- box-shadow:0 15px 45px #0003
+ box-shadow:0 15px 45px #0003;
 }
 
 .card h3{
@@ -203,14 +204,14 @@ main{
  margin:0 0 5px;
  color:#ffe0ef;
  font-size:18px;
- font-weight:500
+ font-weight:500;
 }
 
 .hint{
  text-align:center;
  color:#cfc5e2;
  font-size:12px;
- margin:0 0 14px
+ margin:0 0 14px;
 }
 
 input,textarea{
@@ -222,20 +223,22 @@ input,textarea{
  padding:11px 13px;
  font:300 14px Kanit;
  outline:none;
- margin:5px 0
+ margin:5px 0;
 }
 
-input::placeholder,textarea::placeholder{color:#bfb6d1}
+input::placeholder,textarea::placeholder{
+ color:#bfb6d1;
+}
 
 textarea{
  min-height:75px;
- resize:vertical
+ resize:vertical;
 }
 
 .row{
  display:flex;
  gap:8px;
- margin-top:7px
+ margin-top:7px;
 }
 
 .row button{flex:1}
@@ -245,29 +248,24 @@ textarea{
  gap:8px;
  margin-top:12px;
  max-height:230px;
- overflow:auto
+ overflow:auto;
 }
 
 .msg{
  padding:10px 12px;
  border-radius:12px;
  background:#ffffff12;
- overflow-wrap:anywhere
+ overflow-wrap:anywhere;
 }
 
 .msg b{color:#ffbedc}
-
-.msg p{
- margin:3px 0 0;
- font-weight:300;
- white-space:pre-wrap
-}
+.msg p{margin:3px 0 0;font-weight:300;white-space:pre-wrap}
 
 .empty{
  text-align:center;
  color:#bfb6d1;
  font-size:13px;
- padding:12px
+ padding:12px;
 }
 
 .qr{text-align:center}
@@ -280,55 +278,48 @@ textarea{
  justify-content:center;
  background:#fff;
  border-radius:15px;
- padding:9px
+ padding:9px;
 }
 
 .qrbox img{
  width:180px;
  height:180px;
- display:none
+ display:none;
 }
 
 .qrbox span{
  color:#49324c;
  font-size:12px;
- max-width:155px
+ max-width:155px;
 }
 
 .small{
  font-size:11px;
  color:#bdb2d1;
  line-height:1.7;
- margin-top:12px
+ margin-top:12px;
 }
 
-/* MUSIC PLAYER */
+/* PLAYLIST */
 
 .music-box{
  width:90%;
- max-width:480px;
- margin:28px auto;
+ max-width:590px;
+ margin:45px auto 28px;
  text-align:center;
- color:white
+ color:white;
 }
 
-.music-box p{
- font-size:20px;
+.music-box h2{
  color:#ffc4df;
- margin:0 0 12px
+ font-size:23px;
+ font-weight:500;
 }
 
-.music-box video{
- width:100%;
- max-width:480px;
- height:auto;
- min-height:200px;
- max-height:320px;
- object-fit:contain;
- border:1px solid #ffc4df66;
- border-radius:16px;
- background:#050817;
- box-shadow:0 8px 30px #ff8fc833
+.music-box > p:first-child{
+ font-size:22px;
+ color:#ffc4df;
+ margin:0 0 20px;
 }
 
 .song-list{
@@ -336,41 +327,66 @@ textarea{
  flex-wrap:wrap;
  justify-content:center;
  gap:8px;
- margin:12px 0
+ margin:12px 0;
 }
 
 .song-choice{
  background:#ffffff16;
  border:1px solid #ffc4df88;
- color:#ffe5f2
+ color:#ffe5f2;
+ padding:11px 17px;
 }
 
 .song-choice.active{
  background:linear-gradient(100deg,#ffacd2,#ffe2b9);
- color:#43213d
+ color:#43213d;
 }
 
 .song-title{
- font-size:13px!important;
- color:#ffe0ef!important;
- margin:8px 0!important
+ font-size:14px;
+ color:#ffe0ef;
+ margin:15px 0;
+}
+
+.audio-player{
+ width:100%;
+ margin:20px auto;
+ padding:25px 16px;
+ background:linear-gradient(145deg,#211b48,#101631);
+ border:1px solid #ffb7dc88;
+ border-radius:24px;
+ box-shadow:0 10px 35px #ff8fc822;
+ text-align:center;
+}
+
+.audio-icon{
+ font-size:55px;
+ color:#ffc2df;
+ text-shadow:0 0 25px #ff8fc8;
+ animation:pulse 1s infinite alternate;
+}
+
+.audio-player p{
+ font-size:17px;
+ color:#ffe0ef;
+ margin:8px 0 18px;
+}
+
+.audio-player audio{
+ width:100%;
+ height:48px;
+ accent-color:#ffacd2;
+}
+
+audio::-webkit-media-controls-panel{
+ background-color:#f7d9e9;
 }
 
 footer{
  text-align:center;
  color:#bdb2d1;
  font-size:12px;
- margin:25px 0 0
-}
-
-@media(max-width:650px){
- .cards{grid-template-columns:1fr}
- #world{min-height:560px}
- .top{top:72px}
- .controls{top:10px;right:10px}
- .countbox{top:49%}
- .top p{font-size:12px}
- .countnum{font-size:clamp(48px,12vw,76px)}
+ margin:25px 0 0;
 }
 
 .floating-wish{
@@ -383,25 +399,17 @@ footer{
  text-shadow:0 0 12px #ff8fc8,0 2px 8px #000;
  white-space:nowrap;
  pointer-events:none;
- animation:wishRise var(--duration) ease-out forwards
+ animation:wishRise var(--duration) ease-out forwards;
 }
 
 @keyframes wishRise{
- 0%{transform:translateY(0) scale(.7) rotate(-5deg);opacity:0}
+ 0%{transform:translateY(0) scale(.7);opacity:0}
  12%{opacity:1}
  75%{opacity:1}
- 100%{transform:translateY(-110vh) scale(1.25) rotate(8deg);opacity:0}
+ 100%{transform:translateY(-110vh) scale(1.25);opacity:0}
 }
 
-#yearSign{
- cursor:pointer;
- transition:transform .2s,filter .2s
-}
-
-#yearSign:active{
- transform:scale(.94);
- filter:brightness(1.25)
-}
+/* HAPPY NEW YEAR */
 
 .midnight-wish{
  position:fixed;
@@ -412,12 +420,12 @@ footer{
  justify-content:center;
  padding:18px;
  background:#070b25df;
- backdrop-filter:blur(7px)
+ backdrop-filter:blur(7px);
 }
 
 .midnight-wish.show{
  display:flex;
- animation:midFade .8s ease both
+ animation:midFade .8s ease both;
 }
 
 @keyframes midFade{
@@ -432,41 +440,51 @@ footer{
  border:1px solid #ffd9ed99;
  border-radius:26px;
  background:linear-gradient(145deg,#292052f5,#612c65f5);
- box-shadow:0 0 55px #ff8fc866
+ box-shadow:0 0 55px #ff8fc866;
 }
 
 .midnight-sparkle{
  font-size:28px;
  color:#ffe0a8;
- letter-spacing:10px
+ letter-spacing:10px;
 }
 
 .midnight-small{
  font-size:11px;
  letter-spacing:4px;
- color:#ffd8ef
+ color:#ffd8ef;
 }
 
 .midnight-card h2{
  font:600 clamp(28px,7vw,42px) 'Playfair Display',serif;
  color:#fff;
- margin:12px 0 0
+ margin:12px 0 0;
 }
 
 .midnight-year{
  font:700 56px 'Playfair Display',serif;
  color:#ffd6e9;
- text-shadow:0 0 25px #ff8fc8
+ text-shadow:0 0 25px #ff8fc8;
 }
 
 .midnight-card p{
  line-height:1.9;
- color:#fff0f8
+ color:#fff0f8;
 }
 
 .midnight-note{
  font-size:14px;
- color:#ffe0a8!important
+ color:#ffe0a8!important;
+}
+
+@media(max-width:650px){
+ .cards{grid-template-columns:1fr}
+ #world{min-height:560px}
+ .top{top:72px}
+ .controls{top:10px;right:10px}
+ .countbox{top:49%}
+ .top p{font-size:12px}
+ .countnum{font-size:clamp(48px,12vw,76px)}
 }
 
 @media(max-width:480px){
@@ -559,181 +577,167 @@ footer{
    </p>
 
    <p class="small">
-    กด “เปิดเสียงเพลง” ด้านบนเพื่อฟังเพลง หรือเลือกรายการด้านล่างได้เลย ♡
+    กดเปิดเสียงเพลงด้านบนเพื่อฟังเพลง หรือเลือกเพลงด้านล่างได้เลย ♡
    </p>
 
   </section>
 
  </div>
 
- <!-- MUSIC PLAYER MP4 -->
+<!-- MUSIC PLAYER: AUDIO ONLY -->
 
- <section class="music-box" id="musicBox">
+<section class="music-box" id="musicBox">
 
-  <p>♡ Our Cute Tattoo Colour Playlist ♡</p>
+ <p>♡ Our Cute Tattoo Colour Playlist ♡</p>
 
-  <div class="song-list">
+ <div class="song-list">
 
-   <button
-    type="button"
-    class="song-choice active"
-    data-file="Tattoo Colour - เพลงของเรา [lyrics video].mp4"
-    data-title="เพลงของเรา">
-    เพลงของเรา
-   </button>
+  <button
+   type="button"
+   class="song-choice active"
+   data-file="Tattoo Colour - เพลงของเรา [lyrics video].mp4"
+   data-title="เพลงของเรา">
+   เพลงของเรา
+  </button>
 
-   <button
-    type="button"
-    class="song-choice"
-    data-file="TATTOO COLOUR - No.1 [Official Lyrics].mp4"
-    data-title="No.1">
-    No.1
-   </button>
+  <button
+   type="button"
+   class="song-choice"
+   data-file="TATTOO COLOUR - No.1 [Official Lyrics].mp4"
+   data-title="No.1">
+   No.1
+  </button>
 
-   <button
-    type="button"
-    class="song-choice"
-    data-file="TATTOO COLOUR 1-100 [Music Video].mp4"
-    data-title="1-100">
-    1-100
-   </button>
+  <button
+   type="button"
+   class="song-choice"
+   data-file="TATTOO COLOUR 1-100 [Music Video].mp4"
+   data-title="1-100">
+   1-100
+  </button>
 
-  </div>
+ </div>
 
-  <p id="songTitle" class="song-title">
-   กำลังเลือกเพลง: เพลงของเรา ♡
-  </p>
+ <p id="songTitle" class="song-title">
+  กำลังเลือกเพลง: เพลงของเรา ♡
+ </p>
 
-  <video
-   id="songVideo"
-   autoplay
-   muted
-   playsinline
-   webkit-playsinline
-   preload="auto"
-   controls>
+ <div class="audio-player">
 
+  <div class="audio-icon">♫</div>
+
+  <p>Our New Year Music ♡</p>
+
+  <audio
+   id="songAudio"
+   controls
+   preload="metadata"
+   playsinline>
    <source
-    src="./Tattoo%20Colour%20-%20%E0%B9%80%E0%B8%9E%E0%B8%A5%E0%B8%87%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B2%20%5Blyrics%20video%5D.mp4"
+    src="Tattoo Colour - เพลงของเรา [lyrics video].mp4"
     type="video/mp4">
+   เบราว์เซอร์ไม่รองรับการเล่นเสียง
+  </audio>
 
-   เบราว์เซอร์ของคุณไม่รองรับวิดีโอ MP4
+ </div>
 
-  </video>
+ <p class="small">
+  ♡ เลือกเพลงที่ชอบ แล้วกดเล่นเพื่อรับฟังได้เลย
+  เพลงจะเล่นเฉพาะเสียง ไม่มีภาพวิดีโอ
+ </p>
 
-  <p class="small">
-   ♡ เพลงจะเริ่มเล่นแบบปิดเสียงอัตโนมัติ
-   กดปุ่มเปิดเสียงเพลงเพื่อรับฟังได้เลย
+</section>
+
+<!-- MIDNIGHT MESSAGE -->
+
+<section id="midnightWish" class="midnight-wish" aria-live="polite">
+
+ <div class="midnight-card">
+
+  <div class="midnight-sparkle">✦ ✧ ✦</div>
+
+  <p class="midnight-small">A NEW CHAPTER BEGINS</p>
+
+  <h2>HAPPY NEW YEAR</h2>
+
+  <div class="midnight-year">2027 ♡</div>
+
+  <p>
+   ขอให้ปีใหม่นี้เต็มไปด้วยรอยยิ้ม<br>
+   ความรัก ความสุข และเรื่องดี ๆ
   </p>
 
- </section>
+  <p class="midnight-note">
+   ขอบคุณที่ได้ใช้ช่วงเวลาพิเศษนี้ด้วยกันนะ 💗
+  </p>
 
- <!-- MIDNIGHT MESSAGE -->
+  <button type="button" id="closeMidnight">ปิดข้อความ</button>
 
- <section id="midnightWish" class="midnight-wish" aria-live="polite">
+ </div>
 
-  <div class="midnight-card">
+</section>
 
-   <div class="midnight-sparkle">✦ ✧ ✦</div>
-
-   <p class="midnight-small">A NEW CHAPTER BEGINS</p>
-
-   <h2>HAPPY NEW YEAR</h2>
-
-   <div class="midnight-year">2027 ♡</div>
-
-   <p>
-    ขอให้ปีใหม่นี้เต็มไปด้วยรอยยิ้ม<br>
-    ความรัก ความสุข และเรื่องดี ๆ
-   </p>
-
-   <p class="midnight-note">
-    ขอบคุณที่ได้ใช้ช่วงเวลาพิเศษนี้ด้วยกันนะ 💗
-   </p>
-
-   <button type="button" id="closeMidnight">ปิดข้อความ</button>
-
-  </div>
-
- </section>
-
- <footer>
-  Made with love ♡ • Thailand time (UTC+7) • See you at midnight!
- </footer>
+<footer>
+ Made with love ♡ • Thailand time (UTC+7) • See you at midnight!
+</footer>
 
 </main>
 
 <script>
 
-/* ==============================
-   CONFIGURATION
-============================== */
+/* COUNTDOWN */
 
-const FIREBASE_CONFIG={
- apiKey:"PASTE_API_KEY_HERE",
- authDomain:"PASTE_PROJECT_ID.firebaseapp.com",
- databaseURL:"PASTE_DATABASE_URL_HERE",
- projectId:"PASTE_PROJECT_ID",
- appId:"PASTE_APP_ID_HERE"
-};
+const target = new Date('2027-01-01T00:00:00+07:00').getTime();
 
-const target=new Date('2027-01-01T00:00:00+07:00').getTime();
+const $ = id => document.getElementById(id);
 
-const $=id=>document.getElementById(id);
-
-let reachedNewYear=false;
-
-
-/* ==============================
-   COUNTDOWN
-============================== */
+let reachedNewYear = false;
 
 function updateCountdown(){
 
- const ms=target-Date.now();
+ const ms = target - Date.now();
 
- if(ms<=0){
+ if(ms <= 0){
 
-  $('countlabel').textContent='HAPPY NEW YEAR';
-  $('countnum').textContent='2027';
-  $('yearSign').textContent='HAPPY NEW YEAR ♡';
+  $('countlabel').textContent = 'HAPPY NEW YEAR';
+  $('countnum').textContent = '2027';
+  $('yearSign').textContent = 'HAPPY NEW YEAR ♡';
 
-  $('status').textContent=
+  $('status').textContent =
    'ขอให้ปีนี้เต็มไปด้วยความสุขและเรื่องดี ๆ 🎆';
 
   if(!reachedNewYear){
 
-   reachedNewYear=true;
+   reachedNewYear = true;
 
    if(window.startCelebration){
     window.startCelebration();
    }
 
    showMidnightWish();
-
   }
 
   return;
  }
 
- const d=Math.floor(ms/86400000);
- const h=Math.floor(ms%86400000/3600000);
- const m=Math.floor(ms%3600000/60000);
- const s=Math.floor(ms%60000/1000);
+ const d = Math.floor(ms / 86400000);
+ const h = Math.floor(ms % 86400000 / 3600000);
+ const m = Math.floor(ms % 3600000 / 60000);
+ const s = Math.floor(ms % 60000 / 1000);
 
- if(d>0){
+ if(d > 0){
 
-  $('countlabel').textContent=
+  $('countlabel').textContent =
    'DAYS • HOURS • MINUTES • SECONDS';
 
-  $('countnum').textContent=
+  $('countnum').textContent =
    `${d}d ${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
 
  }else{
 
-  $('countlabel').textContent='COUNTDOWN TO 2027';
+  $('countlabel').textContent = 'COUNTDOWN TO 2027';
 
-  $('countnum').textContent=
+  $('countnum').textContent =
    `${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
 
  }
@@ -741,15 +745,12 @@ function updateCountdown(){
 }
 
 updateCountdown();
-
 setInterval(updateCountdown,250);
 
 
-/* ==============================
-   FLOATING WISHES
-============================== */
+/* FLOATING WISHES */
 
-const floatingWishes=[
+const floatingWishes = [
  'ขอให้มีความสุขนะ ♡',
  'รักและยิ้มเยอะ ๆ 💗',
  'ปีใหม่นี้ใจฟู ✨',
@@ -762,24 +763,18 @@ const floatingWishes=[
 
 function floatWish(){
 
- const el=document.createElement('div');
+ const el = document.createElement('div');
 
- el.className='floating-wish';
+ el.className = 'floating-wish';
 
- el.textContent=
+ el.textContent =
   floatingWishes[Math.floor(Math.random()*floatingWishes.length)];
 
- el.style.setProperty(
-  '--x',
-  (5+Math.random()*78)+'vw'
- );
+ el.style.setProperty('--x',(5+Math.random()*78)+'vw');
 
- el.style.setProperty(
-  '--duration',
-  (5+Math.random()*3)+'s'
- );
+ el.style.setProperty('--duration',(5+Math.random()*3)+'s');
 
- el.style.fontSize=(15+Math.random()*9)+'px';
+ el.style.fontSize = (15+Math.random()*9)+'px';
 
  document.body.appendChild(el);
 
@@ -789,10 +784,9 @@ function floatWish(){
 
 setInterval(floatWish,1800);
 
-
 $('yearSign').addEventListener('click',()=>{
 
- $('status').textContent=
+ $('status').textContent =
   'ขอให้คำอธิษฐานทุกข้อกลายเป็นจริงนะ 🎆💗';
 
  for(let i=0;i<18;i++){
@@ -804,66 +798,27 @@ $('yearSign').addEventListener('click',()=>{
 });
 
 
-/* ==============================
-   MP4 MUSIC PLAYER
-============================== */
+/* MUSIC PLAYER - MP4 AUDIO ONLY */
 
-const songVideo=$('songVideo');
+const audio = $('songAudio');
 
-let soundOn=false;
-let playing=false;
+const musicButton = $('music');
 
-const songButtons=document.querySelectorAll('.song-choice');
+let soundOn = false;
 
+musicButton.textContent = '♫ เปิดเสียงเพลง';
 
-/* เริ่มเล่นแบบปิดเสียง */
+musicButton.addEventListener('click',async()=>{
 
-songVideo.muted=true;
-
-function startSong(){
-
- const result=songVideo.play();
-
- if(result!==undefined){
-
-  result.then(()=>{
-
-   playing=true;
-
-  }).catch(()=>{
-
-   playing=false;
-
-   $('songTitle').textContent=
-    'แตะปุ่มเล่นวิดีโอเพื่อเริ่มเพลง ♡';
-
-  });
-
- }
-
-}
-
-startSong();
-
-
-/* เปิดเสียง / ปิดเสียง */
-
-$('music').textContent='♫ เปิดเสียงเพลง';
-
-$('music').addEventListener('click',async()=>{
-
- if(!soundOn){
-
-  songVideo.muted=false;
+ if(audio.paused){
 
   try{
 
-   await songVideo.play();
+   await audio.play();
 
-   soundOn=true;
-   playing=true;
+   soundOn = true;
 
-   $('music').textContent='♫ ปิดเสียงเพลง';
+   musicButton.textContent = '♫ ปิดเพลง';
 
    $('musicBox').scrollIntoView({
     behavior:'smooth',
@@ -872,48 +827,43 @@ $('music').addEventListener('click',async()=>{
 
   }catch(error){
 
-   songVideo.muted=true;
-
-   $('music').textContent='♫ แตะเพื่อเล่นเพลง';
+   alert('ไม่สามารถเล่นเพลงได้ กรุณาตรวจสอบไฟล์ MP4 ♡');
 
   }
 
  }else{
 
-  songVideo.muted=true;
+  audio.pause();
 
-  soundOn=false;
+  soundOn = false;
 
-  $('music').textContent='♫ เปิดเสียงเพลง';
+  musicButton.textContent = '♫ เล่นเพลงต่อ';
 
  }
 
 });
 
 
-/* เปลี่ยนเพลง */
+/* SELECT SONG */
 
-songButtons.forEach(button=>{
+document.querySelectorAll('.song-choice').forEach(button=>{
 
  button.addEventListener('click',async()=>{
 
-  const file=button.dataset.file;
-  const title=button.dataset.title;
+  const file = button.dataset.file;
 
-  songVideo.pause();
+  const title = button.dataset.title;
 
-  // เข้ารหัสชื่อไฟล์เพื่อรองรับภาษาไทยและช่องว่าง
-  songVideo.src='./'+encodeURIComponent(file);
+  audio.pause();
 
-  songVideo.load();
+  audio.src = encodeURI(file);
 
-  // รักษาสถานะเปิด/ปิดเสียง
-  songVideo.muted=!soundOn;
+  audio.load();
 
-  $('songTitle').textContent=
+  $('songTitle').textContent =
    'กำลังเล่นเพลง: '+title+' ♡';
 
-  songButtons.forEach(b=>{
+  document.querySelectorAll('.song-choice').forEach(b=>{
    b.classList.remove('active');
   });
 
@@ -921,16 +871,19 @@ songButtons.forEach(button=>{
 
   try{
 
-   await songVideo.play();
+   await audio.play();
 
-   playing=true;
+   soundOn = true;
+
+   musicButton.textContent = '♫ ปิดเพลง';
 
   }catch(error){
 
-   playing=false;
+   soundOn = false;
 
-   $('songTitle').textContent=
-    'แตะปุ่มเล่นบนวิดีโอเพื่อเริ่มเพลง ♡';
+   musicButton.textContent = '♫ เปิดเสียงเพลง';
+
+   alert('ไม่สามารถเปิดเพลงได้ กรุณาตรวจสอบชื่อไฟล์ MP4 ♡');
 
   }
 
@@ -939,54 +892,43 @@ songButtons.forEach(button=>{
 });
 
 
-/* เมื่อเพลงจบ */
+audio.addEventListener('ended',()=>{
 
-songVideo.addEventListener('ended',()=>{
+ soundOn = false;
 
- playing=false;
-
- $('songTitle').textContent=
-  'เพลงจบแล้ว ♡ เลือกเพลงถัดไปได้เลย';
+ musicButton.textContent = '♫ เปิดเสียงเพลง';
 
 });
 
 
-/* เมื่อวิดีโอมีปัญหา */
+audio.addEventListener('pause',()=>{
 
-songVideo.addEventListener('error',()=>{
+ soundOn = false;
 
- playing=false;
+ musicButton.textContent = '♫ เล่นเพลงต่อ';
 
- $('songTitle').textContent=
-  'โหลดวิดีโอไม่สำเร็จ กรุณาตรวจสอบชื่อไฟล์ MP4';
+});
+
+audio.addEventListener('play',()=>{
+
+ soundOn = true;
+
+ musicButton.textContent = '♫ ปิดเพลง';
 
 });
 
 
-/* อัปเดตสถานะเมื่อเล่นและหยุด */
-
-songVideo.addEventListener('play',()=>{
- playing=true;
-});
-
-songVideo.addEventListener('pause',()=>{
- playing=false;
-});
-
-
-/* ==============================
-   MIDNIGHT WISH
-============================== */
+/* MIDNIGHT WISH */
 
 function showMidnightWish(){
 
- const overlay=$('midnightWish');
+ const overlay = $('midnightWish');
 
  if(overlay){
   overlay.classList.add('show');
  }
 
- const wishes=[
+ const wishes = [
   'ขอให้ทุกวันมีรอยยิ้ม',
   'ขอให้ความรักโอบกอดเราเสมอ',
   'ขอให้สิ่งที่ตั้งใจกลายเป็นจริง',
@@ -997,22 +939,16 @@ function showMidnightWish(){
 
   setTimeout(()=>{
 
-   const el=document.createElement('div');
+   const el = document.createElement('div');
 
-   el.className='floating-wish';
+   el.className = 'floating-wish';
 
-   el.textContent=
+   el.textContent =
     wishes[Math.floor(Math.random()*wishes.length)]+' 💗';
 
-   el.style.setProperty(
-    '--x',
-    (4+Math.random()*78)+'vw'
-   );
+   el.style.setProperty('--x',(4+Math.random()*78)+'vw');
 
-   el.style.setProperty(
-    '--duration',
-    (5+Math.random()*3)+'s'
-   );
+   el.style.setProperty('--duration',(5+Math.random()*3)+'s');
 
    document.body.appendChild(el);
 
@@ -1029,13 +965,9 @@ $('closeMidnight').addEventListener('click',()=>{
 });
 
 
-/* ==============================
-   GUESTBOOK
-============================== */
+/* GUESTBOOK */
 
-let db=null;
-let remote=false;
-let localMessages=[];
+let localMessages = [];
 
 function esc(s){
 
@@ -1051,11 +983,16 @@ function esc(s){
 
 function draw(items){
 
- $('messages').innerHTML=items.length
-  ?items.slice(-50).reverse().map(v=>
-   `<div class="msg"><b>${esc(v.name||'Guest')}</b><p>${esc(v.message||'')}</p></div>`
-  ).join('')
-  :'<div class="empty">ยังไม่มีข้อความ มาเป็นคนแรกกันนะ ♡</div>';
+ $('messages').innerHTML = items.length
+
+  ? items.slice(-50).reverse().map(v=>
+    `<div class="msg">
+      <b>${esc(v.name||'Guest')}</b>
+      <p>${esc(v.message||'')}</p>
+     </div>`
+   ).join('')
+
+  : '<div class="empty">ยังไม่มีข้อความ มาเป็นคนแรกกันนะ ♡</div>';
 
 }
 
@@ -1063,13 +1000,12 @@ function localLoad(){
 
  try{
 
-  localMessages=JSON.parse(
-   localStorage.getItem('ny27-msgs')||'[]'
-  );
+  localMessages =
+   JSON.parse(localStorage.getItem('ny27-msgs')||'[]');
 
  }catch(e){
 
-  localMessages=[];
+  localMessages = [];
 
  }
 
@@ -1077,47 +1013,41 @@ function localLoad(){
 
 }
 
-$('send').onclick=async()=>{
+$('send').onclick = async()=>{
 
- const message=$('guestMessage').value.trim();
+ const message = $('guestMessage').value.trim();
 
  if(!message){
   $('guestMessage').focus();
   return;
  }
 
- const item={
+ const item = {
 
   name:$('guestName').value.trim()||'คนพิเศษ',
+
   message,
+
   createdAt:Date.now()
 
  };
 
- $('send').disabled=true;
+ $('send').disabled = true;
 
  try{
 
-  if(remote){
+  localMessages.push(item);
 
-   await db.ref('guestbook').push(item);
+  localMessages = localMessages.slice(-50);
 
-  }else{
+  localStorage.setItem(
+   'ny27-msgs',
+   JSON.stringify(localMessages)
+  );
 
-   localMessages.push(item);
+  draw(localMessages);
 
-   localMessages=localMessages.slice(-50);
-
-   localStorage.setItem(
-    'ny27-msgs',
-    JSON.stringify(localMessages)
-   );
-
-   draw(localMessages);
-
-  }
-
-  $('guestMessage').value='';
+  $('guestMessage').value = '';
 
  }catch(e){
 
@@ -1125,124 +1055,37 @@ $('send').onclick=async()=>{
 
  }finally{
 
-  $('send').disabled=false;
+  $('send').disabled = false;
 
  }
 
 };
 
-$('reload').onclick=()=>{
-
- if(remote){
-
-  db.ref('guestbook')
-   .limitToLast(50)
-   .once('value')
-   .then(s=>{
-
-    const a=[];
-
-    s.forEach(c=>a.push(c.val()));
-
-    draw(a);
-
-   });
-
- }else{
-
-  localLoad();
-
- }
-
-};
-
-
-function setupFirebase(){
-
- if(FIREBASE_CONFIG.apiKey==='PASTE_API_KEY_HERE'){
-  return;
- }
-
- const appScript=document.createElement('script');
-
- appScript.src=
-  'https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js';
-
- appScript.onload=()=>{
-
-  const dbScript=document.createElement('script');
-
-  dbScript.src=
-   'https://www.gstatic.com/firebasejs/10.14.1/firebase-database-compat.js';
-
-  dbScript.onload=()=>{
-
-   try{
-
-    firebase.initializeApp(FIREBASE_CONFIG);
-
-    db=firebase.database();
-
-    remote=true;
-
-    $('connection').textContent=
-     'เชื่อมต่อสมุดข้อความออนไลน์แล้ว ♡';
-
-    db.ref('guestbook')
-     .limitToLast(50)
-     .on('value',s=>{
-
-      const a=[];
-
-      s.forEach(c=>a.push(c.val()));
-
-      draw(a);
-
-     });
-
-   }catch(e){
-
-    $('connection').textContent=
-     'Firebase config ยังไม่ถูกต้อง';
-
-   }
-
-  };
-
-  document.head.appendChild(dbScript);
-
- };
-
- document.head.appendChild(appScript);
-
-}
+$('reload').onclick = localLoad;
 
 localLoad();
-setupFirebase();
 
 
-/* ==============================
-   QR CODE AND SHARE
-============================== */
+/* QR CODE AND SHARE */
 
-const url=location.href.split('#')[0];
+const url = location.href.split('#')[0];
 
-const isOnline=
- /^https?:$/.test(location.protocol)&&
- !url.includes('localhost')&&
+const isOnline =
+ /^https?:$/.test(location.protocol) &&
+ !url.includes('localhost') &&
  !url.includes('127.0.0.1');
 
 if(isOnline){
 
- $('qrImage').src=
+ $('qrImage').src =
   'https://api.qrserver.com/v1/create-qr-code/?size=360x360&margin=12&data='+
   encodeURIComponent(url);
 
- $('qrImage').style.display='block';
+ $('qrImage').style.display = 'block';
 
- $('qrPlaceholder').style.display='none';
+ $('qrPlaceholder').style.display = 'none';
 
- $('qrNote').textContent=
+ $('qrNote').textContent =
   'สแกน QR เพื่อเข้าร่วมปาร์ตี้ได้เลย';
 
 }
@@ -1253,7 +1096,7 @@ async function copyUrl(){
 
   await navigator.clipboard.writeText(url);
 
-  $('copy').textContent='คัดลอกแล้ว ✓';
+  $('copy').textContent = 'คัดลอกแล้ว ✓';
 
  }catch(e){
 
@@ -1263,7 +1106,7 @@ async function copyUrl(){
 
 }
 
-$('copy').onclick=copyUrl;
+$('copy').onclick = copyUrl;
 
 async function shareUrl(){
 
@@ -1287,24 +1130,22 @@ async function shareUrl(){
 
 }
 
-$('share').onclick=shareUrl;
-$('share2').onclick=shareUrl;
+$('share').onclick = shareUrl;
+$('share2').onclick = shareUrl;
 
 </script>
 
 
-<!-- ==============================
-     THREE.JS 3D CITY AND FIREWORKS
-============================== -->
+<!-- 3D CITY AND FIREWORKS -->
 
 <script type="module">
 
-import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
+import * as THREE from
+'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
 
+const canvas = document.getElementById('scene');
 
-const canvas=document.getElementById('scene');
-
-const renderer=new THREE.WebGLRenderer({
+const renderer = new THREE.WebGLRenderer({
  canvas,
  antialias:true,
  alpha:true
@@ -1314,14 +1155,11 @@ renderer.setPixelRatio(Math.min(devicePixelRatio,2));
 
 renderer.setSize(innerWidth,innerHeight);
 
-renderer.shadowMap.enabled=true;
+const scene = new THREE.Scene();
 
+scene.fog = new THREE.Fog(0x101941,35,115);
 
-const scene=new THREE.Scene();
-
-scene.fog=new THREE.Fog(0x101941,35,115);
-
-const camera=new THREE.PerspectiveCamera(
+const camera = new THREE.PerspectiveCamera(
  48,
  innerWidth/innerHeight,
  .1,
@@ -1332,34 +1170,17 @@ camera.position.set(0,10,28);
 
 camera.lookAt(0,5,-9);
 
-
 scene.add(
  new THREE.HemisphereLight(0xb8c8ff,0x302040,2)
 );
 
-const moonLight=new THREE.DirectionalLight(
- 0xffd9e8,
- 2.2
+const moonLight = new THREE.DirectionalLight(
+ 0xffd9e8,2.2
 );
 
 moonLight.position.set(-10,20,8);
 
 scene.add(moonLight);
-
-
-const ground=new THREE.Mesh(
- new THREE.PlaneGeometry(180,180),
- new THREE.MeshStandardMaterial({
-  color:0x171a42,
-  roughness:.9
- })
-);
-
-ground.rotation.x=-Math.PI/2;
-
-ground.position.y=-.12;
-
-scene.add(ground);
 
 
 function mat(c,em=0){
@@ -1374,9 +1195,26 @@ function mat(c,em=0){
 }
 
 
-/* CITY BUILDINGS */
+/* GROUND */
 
-const cityColors=[
+const ground = new THREE.Mesh(
+ new THREE.PlaneGeometry(180,180),
+ new THREE.MeshStandardMaterial({
+  color:0x171a42,
+  roughness:.9
+ })
+);
+
+ground.rotation.x = -Math.PI/2;
+
+ground.position.y = -.12;
+
+scene.add(ground);
+
+
+/* CITY */
+
+const cityColors = [
  0x202e65,
  0x26366e,
  0x30275c,
@@ -1386,19 +1224,19 @@ const cityColors=[
 
 for(let i=0;i<46;i++){
 
- const side=i%2?1:-1;
+ const side = i%2?1:-1;
 
- const x=side*(9+Math.random()*32);
+ const x = side*(9+Math.random()*32);
 
- const z=-12-Math.random()*52;
+ const z = -12-Math.random()*52;
 
- const w=2+Math.random()*3;
+ const w = 2+Math.random()*3;
 
- const h=5+Math.random()*20;
+ const h = 5+Math.random()*20;
 
- const d=2+Math.random()*3;
+ const d = 2+Math.random()*3;
 
- const building=new THREE.Mesh(
+ const building = new THREE.Mesh(
   new THREE.BoxGeometry(w,h,d),
   new THREE.MeshStandardMaterial({
    color:cityColors[i%cityColors.length],
@@ -1410,9 +1248,9 @@ for(let i=0;i<46;i++){
 
  scene.add(building);
 
- const rows=Math.floor(h/1.8);
+ const rows = Math.floor(h/1.8);
 
- const cols=Math.max(1,Math.floor(w/.75));
+ const cols = Math.max(1,Math.floor(w/.75));
 
  for(let r=0;r<rows;r++){
 
@@ -1420,7 +1258,7 @@ for(let i=0;i<46;i++){
 
    if(Math.random()<.28)continue;
 
-   const win=new THREE.Mesh(
+   const win = new THREE.Mesh(
     new THREE.PlaneGeometry(.32,.48),
     new THREE.MeshBasicMaterial({
      color:[
@@ -1448,7 +1286,7 @@ for(let i=0;i<46;i++){
 
 /* WALKWAY */
 
-const deck=new THREE.Mesh(
+const deck = new THREE.Mesh(
  new THREE.BoxGeometry(12,.45,26),
  new THREE.MeshStandardMaterial({
   color:0x603c59,
@@ -1460,10 +1298,9 @@ deck.position.set(0,.1,7);
 
 scene.add(deck);
 
-
 for(const side of [-1,1]){
 
- const rail=new THREE.Mesh(
+ const rail = new THREE.Mesh(
   new THREE.BoxGeometry(.18,1.1,25),
   mat(0xffb9d7,.25)
  );
@@ -1474,7 +1311,7 @@ for(const side of [-1,1]){
 
  for(let i=0;i<12;i++){
 
-  const post=new THREE.Mesh(
+  const post = new THREE.Mesh(
    new THREE.BoxGeometry(.22,1.4,.22),
    mat(0xffd4a1,.2)
   );
@@ -1488,17 +1325,21 @@ for(const side of [-1,1]){
 }
 
 
+/* LIGHTS */
+
 for(const side of [-1,1]){
 
  for(let i=0;i<10;i++){
 
-  const lamp=new THREE.PointLight(0xffb5d9,1.2,5);
+  const lamp = new THREE.PointLight(
+   0xffb5d9,1.2,5
+  );
 
   lamp.position.set(side*4.8,1,-4+i*2.2);
 
   scene.add(lamp);
 
-  const bulb=new THREE.Mesh(
+  const bulb = new THREE.Mesh(
    new THREE.SphereGeometry(.12,10,8),
    new THREE.MeshBasicMaterial({
     color:0xffd9e8
@@ -1516,7 +1357,7 @@ for(const side of [-1,1]){
 
 /* FERRIS WHEEL */
 
-const wheelGroup=new THREE.Group();
+const wheelGroup = new THREE.Group();
 
 wheelGroup.position.set(-13,9,-18);
 
@@ -1538,14 +1379,14 @@ wheelGroup.add(
 
 for(let i=0;i<12;i++){
 
- const a=i*Math.PI/6;
+ const a = i*Math.PI/6;
 
- const spoke=new THREE.Mesh(
+ const spoke = new THREE.Mesh(
   new THREE.CylinderGeometry(.055,.055,5.5,8),
   mat(0xffc6dc,.5)
  );
 
- spoke.rotation.z=-a;
+ spoke.rotation.z = -a;
 
  spoke.position.set(
   Math.cos(a)*2.75,
@@ -1555,7 +1396,7 @@ for(let i=0;i<12;i++){
 
  wheelGroup.add(spoke);
 
- const cabin=new THREE.Mesh(
+ const cabin = new THREE.Mesh(
   new THREE.BoxGeometry(.65,.55,.65),
   mat(i%2?0xffb7d8:0xffd68c,.3)
  );
@@ -1575,35 +1416,29 @@ for(let i=0;i<12;i++){
 
 function avatar(x,coat,hair){
 
- const g=new THREE.Group();
+ const g = new THREE.Group();
 
- const body=new THREE.Mesh(
+ const body = new THREE.Mesh(
   new THREE.CapsuleGeometry(.42,.95,5,10),
   mat(coat,.08)
  );
 
- body.position.y=1.05;
+ body.position.y = 1.05;
 
  g.add(body);
 
- const head=new THREE.Mesh(
+ const head = new THREE.Mesh(
   new THREE.SphereGeometry(.34,18,14),
   mat(0xffd1b8)
  );
 
- head.position.y=1.95;
+ head.position.y = 1.95;
 
  g.add(head);
 
- const hairMesh=new THREE.Mesh(
+ const hairMesh = new THREE.Mesh(
   new THREE.SphereGeometry(
-   .36,
-   16,
-   12,
-   0,
-   Math.PI*2,
-   0,
-   Math.PI*.58
+   .36,16,12,0,Math.PI*2,0,Math.PI*.58
   ),
   mat(hair)
  );
@@ -1612,11 +1447,11 @@ function avatar(x,coat,hair){
 
  g.add(hairMesh);
 
- const legmat=mat(0x252947);
+ const legmat = mat(0x252947);
 
  for(const sx of [-.19,.19]){
 
-  const leg=new THREE.Mesh(
+  const leg = new THREE.Mesh(
    new THREE.CylinderGeometry(.12,.14,.65,8),
    legmat
   );
@@ -1631,9 +1466,9 @@ function avatar(x,coat,hair){
 
 }
 
-const girl=avatar(-.8,0xf5b5d0,0x39243d);
+const girl = avatar(-.8,0xf5b5d0,0x39243d);
 
-const boy=avatar(.8,0x263d68,0x25202b);
+const boy = avatar(.8,0x263d68,0x25202b);
 
 girl.position.set(-.8,.4,7);
 
@@ -1644,9 +1479,9 @@ scene.add(girl,boy);
 
 /* STARS */
 
-const starGeo=new THREE.BufferGeometry();
+const starGeo = new THREE.BufferGeometry();
 
-const starPos=[];
+const starPos = [];
 
 for(let i=0;i<240;i++){
 
@@ -1676,23 +1511,23 @@ scene.add(
 
 /* FIREWORKS */
 
-const bursts=[];
+const bursts = [];
 
 function launchFirework(){
 
- const x=(Math.random()-.5)*35;
+ const x = (Math.random()-.5)*35;
 
- const y=8+Math.random()*13;
+ const y = 8+Math.random()*13;
 
- const z=-12-Math.random()*24;
+ const z = -12-Math.random()*24;
 
- const group=new THREE.Group();
+ const group = new THREE.Group();
 
  group.position.set(x,y,z);
 
  scene.add(group);
 
- const color=[
+ const color = [
   0xff8fc8,
   0xffd36e,
   0x9ddaff,
@@ -1702,11 +1537,11 @@ function launchFirework(){
 
  for(let i=0;i<65;i++){
 
-  const a=Math.random()*Math.PI*2;
+  const a = Math.random()*Math.PI*2;
 
-  const v=1+Math.random()*3.2;
+  const v = 1+Math.random()*3.2;
 
-  const particle=new THREE.Mesh(
+  const particle = new THREE.Mesh(
    new THREE.SphereGeometry(.075,6,6),
    new THREE.MeshBasicMaterial({
     color,
@@ -1714,7 +1549,7 @@ function launchFirework(){
    })
   );
 
-  particle.userData.vel=new THREE.Vector3(
+  particle.userData.vel = new THREE.Vector3(
    Math.cos(a)*v,
    Math.sin(a)*v,
    (Math.random()-.5)*2
@@ -1732,14 +1567,14 @@ function launchFirework(){
 }
 
 
-let celebrationTimer=null;
+let celebrationTimer = null;
 
-window.startCelebration=function(){
+window.startCelebration = function(){
 
- document.getElementById('status').textContent=
+ document.getElementById('status').textContent =
   'HAPPY NEW YEAR 2027 🎆 ขอให้เรามีความสุขไปด้วยกันนะ ♡';
 
- document.getElementById('countlabel').textContent=
+ document.getElementById('countlabel').textContent =
   'LET’S CELEBRATE';
 
  for(let i=0;i<18;i++){
@@ -1749,23 +1584,19 @@ window.startCelebration=function(){
  }
 
  if(celebrationTimer){
-
   clearInterval(celebrationTimer);
-
  }
 
- let remaining=12;
+ let remaining = 12;
 
- celebrationTimer=setInterval(()=>{
+ celebrationTimer = setInterval(()=>{
 
   launchFirework();
 
   remaining--;
 
   if(remaining<=0){
-
    clearInterval(celebrationTimer);
-
   }
 
  },650);
@@ -1773,19 +1604,11 @@ window.startCelebration=function(){
 };
 
 
-document.getElementById('yearSign').addEventListener(
- 'click',
- window.startCelebration
-);
-
-
-let lastBurst=0;
-
 window.addEventListener('ny27-fireworks',()=>{
 
  for(let i=0;i<14;i++){
 
-  setTimeout(()=>launchFirework(),i*170);
+  setTimeout(launchFirework,i*170);
 
  }
 
@@ -1796,7 +1619,7 @@ window.addEventListener('ny27-fireworks',()=>{
 
 function resize(){
 
- camera.aspect=innerWidth/innerHeight;
+ camera.aspect = innerWidth/innerHeight;
 
  camera.updateProjectionMatrix();
 
@@ -1809,37 +1632,37 @@ addEventListener('resize',resize);
 
 /* ANIMATION */
 
-const clock=new THREE.Clock();
+const clock = new THREE.Clock();
+
+let lastBurst = 0;
 
 function animate(){
 
  requestAnimationFrame(animate);
 
- const t=clock.getElapsedTime();
+ const t = clock.getElapsedTime();
 
- wheelGroup.rotation.z=Math.sin(t*.22)*.08;
+ wheelGroup.rotation.z = Math.sin(t*.22)*.08;
 
- girl.position.y=.4+Math.sin(t*1.5)*.035;
+ girl.position.y = .4+Math.sin(t*1.5)*.035;
 
- boy.position.y=.4+Math.sin(t*1.5+1)*.035;
+ boy.position.y = .4+Math.sin(t*1.5+1)*.035;
 
- camera.position.x=Math.sin(t*.08)*.6;
+ camera.position.x = Math.sin(t*.08)*.6;
 
  camera.lookAt(0,5,-9);
-
 
  if(t-lastBurst>5.5){
 
   launchFirework();
 
-  lastBurst=t;
+  lastBurst = t;
 
  }
 
-
  for(let i=bursts.length-1;i>=0;i--){
 
-  const b=bursts[i];
+  const b = bursts[i];
 
   b.life--;
 
@@ -1847,9 +1670,9 @@ function animate(){
 
    p.position.addScaledVector(p.userData.vel,.035);
 
-   p.userData.vel.y-=.012;
+   p.userData.vel.y -= .012;
 
-   p.material.opacity=Math.max(0,b.life/100);
+   p.material.opacity = Math.max(0,b.life/100);
 
   }
 
