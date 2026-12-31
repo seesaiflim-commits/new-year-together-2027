@@ -1,4 +1,5 @@
 
+
 <!DOCTYPE html>
 <html lang="th">
 <head>
@@ -6,55 +7,362 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#080d2b">
 <title>New Year Together 2027 ✨</title>
+
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600&family=Playfair+Display:wght@500;600;700&display=swap');
+
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:#080d2b;color:#fff;font-family:Kanit,sans-serif;overflow-x:hidden}
-#world{height:100svh;min-height:570px;position:relative;overflow:hidden;background:linear-gradient(#08133b,#1a2257 60%,#34214d)}
-#scene{position:absolute;inset:0;width:100%;height:100%;display:block}
-.shade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,#050a2480 0%,transparent 32%,transparent 65%,#080d2be8 100%)}
-.top{position:absolute;top:70px;left:0;right:0;text-align:center;z-index:2;padding:0 12px;text-shadow:0 3px 14px #000}
-.kicker{font-size:11px;letter-spacing:4px;color:#ffd8ef}
-h1{font:600 clamp(32px,6vw,58px)/1.1 'Playfair Display',serif;margin:8px 0;color:#fff;text-shadow:0 0 22px #ffb7dd80}
-.top p{margin:4px 0;color:#f9e2f2;font-weight:300;font-size:14px}
-.countbox{position:absolute;z-index:3;top:48%;left:50%;transform:translate(-50%,-50%);text-align:center;min-width:170px;width:95%}
-.countlabel{font-size:12px;letter-spacing:3px;color:#ffe0ef;text-shadow:0 2px 10px #000}
-.countnum{font:700 clamp(54px,13vw,120px)/1.1 'Playfair Display',serif;color:#fff;text-shadow:0 0 12px #ffb6d9,0 0 45px #ff5bb2,0 5px 10px #000;animation:pulse 1s infinite alternate;white-space:nowrap}
-@keyframes pulse{to{transform:scale(1.04);filter:brightness(1.3)}}
-.sign{display:inline-block;margin-top:12px;padding:10px 24px;background:linear-gradient(100deg,#ff9ecb,#ffe0a8);border:3px solid #fff5;border-radius:0;color:#46233f;font-weight:600;font-size:20px;box-shadow:0 5px 24px #ff8ecb80;cursor:pointer}
+
+body{
+ margin:0;
+ background:#080d2b;
+ color:#fff;
+ font-family:Kanit,sans-serif;
+ overflow-x:hidden
+}
+
+#world{
+ height:100svh;
+ min-height:570px;
+ position:relative;
+ overflow:hidden;
+ background:linear-gradient(#08133b,#1a2257 60%,#34214d)
+}
+
+#scene{
+ position:absolute;
+ inset:0;
+ width:100%;
+ height:100%;
+ display:block
+}
+
+.shade{
+ position:absolute;
+ inset:0;
+ pointer-events:none;
+ background:linear-gradient(180deg,#050a2480 0%,transparent 32%,transparent 65%,#080d2be8 100%)
+}
+
+.top{
+ position:absolute;
+ top:70px;
+ left:0;
+ right:0;
+ text-align:center;
+ z-index:2;
+ padding:0 12px;
+ text-shadow:0 3px 14px #000
+}
+
+.kicker{
+ font-size:11px;
+ letter-spacing:4px;
+ color:#ffd8ef
+}
+
+h1{
+ font:600 clamp(32px,6vw,58px)/1.1 'Playfair Display',serif;
+ margin:8px 0;
+ color:#fff;
+ text-shadow:0 0 22px #ffb7dd80
+}
+
+.top p{
+ margin:4px 0;
+ color:#f9e2f2;
+ font-weight:300;
+ font-size:14px
+}
+
+.countbox{
+ position:absolute;
+ z-index:3;
+ top:48%;
+ left:50%;
+ transform:translate(-50%,-50%);
+ text-align:center;
+ min-width:170px;
+ width:95%
+}
+
+.countlabel{
+ font-size:12px;
+ letter-spacing:3px;
+ color:#ffe0ef;
+ text-shadow:0 2px 10px #000
+}
+
+.countnum{
+ font:700 clamp(54px,13vw,120px)/1.1 'Playfair Display',serif;
+ color:#fff;
+ text-shadow:0 0 12px #ffb6d9,0 0 45px #ff5bb2,0 5px 10px #000;
+ animation:pulse 1s infinite alternate;
+ white-space:nowrap
+}
+
+@keyframes pulse{
+ to{transform:scale(1.04);filter:brightness(1.3)}
+}
+
+.sign{
+ display:inline-block;
+ margin-top:12px;
+ padding:10px 24px;
+ background:linear-gradient(100deg,#ff9ecb,#ffe0a8);
+ border:3px solid #fff5;
+ border-radius:0;
+ color:#46233f;
+ font-weight:600;
+ font-size:20px;
+ box-shadow:0 5px 24px #ff8ecb80;
+ cursor:pointer
+}
+
 .sign:active{transform:scale(.96)}
-.status{position:absolute;bottom:22px;left:0;right:0;text-align:center;z-index:3;font-size:13px;color:#f9e5f4;text-shadow:0 2px 8px #000;padding:0 12px}
-.controls{position:absolute;z-index:5;right:14px;top:14px;display:flex;gap:8px}
-button{font:500 13px Kanit,sans-serif;border:0;border-radius:999px;padding:10px 15px;background:linear-gradient(100deg,#ffacd2,#ffe2b9);color:#43213d;cursor:pointer;box-shadow:0 4px 18px #0004}
-button.alt{background:#101b46b8;border:1px solid #ffffff55;color:#fff}
-main{max-width:850px;margin:auto;padding:24px 15px 60px}
-.intro{text-align:center;padding:15px 10px 25px}
-.intro h2{font:600 30px 'Playfair Display',serif;margin:0 0 7px;color:#ffd5e9}
-.intro p{color:#d9d7f0;font-weight:300;margin:0}
-.cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.card{background:linear-gradient(145deg,#ffffff14,#ffffff08);border:1px solid #ffffff26;border-radius:22px;padding:20px;box-shadow:0 15px 45px #0003}
-.card h3{text-align:center;margin:0 0 5px;color:#ffe0ef;font-size:18px;font-weight:500}
-.hint{text-align:center;color:#cfc5e2;font-size:12px;margin:0 0 14px}
-input,textarea{width:100%;border:1px solid #ffffff35;border-radius:13px;background:#080d2b88;color:white;padding:11px 13px;font:300 14px Kanit;outline:none;margin:5px 0}
+
+.status{
+ position:absolute;
+ bottom:22px;
+ left:0;
+ right:0;
+ text-align:center;
+ z-index:3;
+ font-size:13px;
+ color:#f9e5f4;
+ text-shadow:0 2px 8px #000;
+ padding:0 12px
+}
+
+.controls{
+ position:absolute;
+ z-index:5;
+ right:14px;
+ top:14px;
+ display:flex;
+ gap:8px
+}
+
+button{
+ font:500 13px Kanit,sans-serif;
+ border:0;
+ border-radius:999px;
+ padding:10px 15px;
+ background:linear-gradient(100deg,#ffacd2,#ffe2b9);
+ color:#43213d;
+ cursor:pointer;
+ box-shadow:0 4px 18px #0004
+}
+
+button.alt{
+ background:#101b46b8;
+ border:1px solid #ffffff55;
+ color:#fff
+}
+
+main{
+ max-width:850px;
+ margin:auto;
+ padding:24px 15px 60px
+}
+
+.intro{
+ text-align:center;
+ padding:15px 10px 25px
+}
+
+.intro h2{
+ font:600 30px 'Playfair Display',serif;
+ margin:0 0 7px;
+ color:#ffd5e9
+}
+
+.intro p{
+ color:#d9d7f0;
+ font-weight:300;
+ margin:0
+}
+
+.cards{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:14px
+}
+
+.card{
+ background:linear-gradient(145deg,#ffffff14,#ffffff08);
+ border:1px solid #ffffff26;
+ border-radius:22px;
+ padding:20px;
+ box-shadow:0 15px 45px #0003
+}
+
+.card h3{
+ text-align:center;
+ margin:0 0 5px;
+ color:#ffe0ef;
+ font-size:18px;
+ font-weight:500
+}
+
+.hint{
+ text-align:center;
+ color:#cfc5e2;
+ font-size:12px;
+ margin:0 0 14px
+}
+
+input,textarea{
+ width:100%;
+ border:1px solid #ffffff35;
+ border-radius:13px;
+ background:#080d2b88;
+ color:white;
+ padding:11px 13px;
+ font:300 14px Kanit;
+ outline:none;
+ margin:5px 0
+}
+
 input::placeholder,textarea::placeholder{color:#bfb6d1}
-textarea{min-height:75px;resize:vertical}
-.row{display:flex;gap:8px;margin-top:7px}
+
+textarea{
+ min-height:75px;
+ resize:vertical
+}
+
+.row{
+ display:flex;
+ gap:8px;
+ margin-top:7px
+}
+
 .row button{flex:1}
-#messages{display:grid;gap:8px;margin-top:12px;max-height:230px;overflow:auto}
-.msg{padding:10px 12px;border-radius:12px;background:#ffffff12;overflow-wrap:anywhere}
+
+#messages{
+ display:grid;
+ gap:8px;
+ margin-top:12px;
+ max-height:230px;
+ overflow:auto
+}
+
+.msg{
+ padding:10px 12px;
+ border-radius:12px;
+ background:#ffffff12;
+ overflow-wrap:anywhere
+}
+
 .msg b{color:#ffbedc}
-.msg p{margin:3px 0 0;font-weight:300;white-space:pre-wrap}
-.empty{text-align:center;color:#bfb6d1;font-size:13px;padding:12px}
+
+.msg p{
+ margin:3px 0 0;
+ font-weight:300;
+ white-space:pre-wrap
+}
+
+.empty{
+ text-align:center;
+ color:#bfb6d1;
+ font-size:13px;
+ padding:12px
+}
+
 .qr{text-align:center}
-.qrbox{display:inline-flex;min-width:180px;min-height:180px;align-items:center;justify-content:center;background:#fff;border-radius:15px;padding:9px}
-.qrbox img{width:180px;height:180px;display:none}
-.qrbox span{color:#49324c;font-size:12px;max-width:155px}
-.small{font-size:11px;color:#bdb2d1;line-height:1.7;margin-top:12px}
-.music-box{width:90%;max-width:480px;margin:28px auto;text-align:center;color:white}
-.music-box p{font-size:20px;color:#ffc4df;margin:0 0 12px}
-.music-box iframe{width:100%;height:200px;border:0;border-radius:14px;background:#111}
-footer{text-align:center;color:#bdb2d1;font-size:12px;margin:25px 0 0}
+
+.qrbox{
+ display:inline-flex;
+ min-width:180px;
+ min-height:180px;
+ align-items:center;
+ justify-content:center;
+ background:#fff;
+ border-radius:15px;
+ padding:9px
+}
+
+.qrbox img{
+ width:180px;
+ height:180px;
+ display:none
+}
+
+.qrbox span{
+ color:#49324c;
+ font-size:12px;
+ max-width:155px
+}
+
+.small{
+ font-size:11px;
+ color:#bdb2d1;
+ line-height:1.7;
+ margin-top:12px
+}
+
+/* MUSIC PLAYER */
+
+.music-box{
+ width:90%;
+ max-width:480px;
+ margin:28px auto;
+ text-align:center;
+ color:white
+}
+
+.music-box p{
+ font-size:20px;
+ color:#ffc4df;
+ margin:0 0 12px
+}
+
+.music-box video{
+ width:100%;
+ max-width:480px;
+ height:auto;
+ min-height:200px;
+ max-height:320px;
+ object-fit:contain;
+ border:1px solid #ffc4df66;
+ border-radius:16px;
+ background:#050817;
+ box-shadow:0 8px 30px #ff8fc833
+}
+
+.song-list{
+ display:flex;
+ flex-wrap:wrap;
+ justify-content:center;
+ gap:8px;
+ margin:12px 0
+}
+
+.song-choice{
+ background:#ffffff16;
+ border:1px solid #ffc4df88;
+ color:#ffe5f2
+}
+
+.song-choice.active{
+ background:linear-gradient(100deg,#ffacd2,#ffe2b9);
+ color:#43213d
+}
+
+.song-title{
+ font-size:13px!important;
+ color:#ffe0ef!important;
+ margin:8px 0!important
+}
+
+footer{
+ text-align:center;
+ color:#bdb2d1;
+ font-size:12px;
+ margin:25px 0 0
+}
+
 @media(max-width:650px){
  .cards{grid-template-columns:1fr}
  #world{min-height:560px}
@@ -64,113 +372,303 @@ footer{text-align:center;color:#bdb2d1;font-size:12px;margin:25px 0 0}
  .top p{font-size:12px}
  .countnum{font-size:clamp(48px,12vw,76px)}
 }
-.floating-wish{position:fixed;z-index:20;left:var(--x);bottom:-45px;color:#ffe0ef;font:500 17px Kanit,sans-serif;text-shadow:0 0 12px #ff8fc8,0 2px 8px #000;white-space:nowrap;pointer-events:none;animation:wishRise var(--duration) ease-out forwards}
-@keyframes wishRise{0%{transform:translateY(0) scale(.7) rotate(-5deg);opacity:0}12%{opacity:1}75%{opacity:1}100%{transform:translateY(-110vh) scale(1.25) rotate(8deg);opacity:0}}
-#yearSign{cursor:pointer;transition:transform .2s,filter .2s}
-#yearSign:active{transform:scale(.94);filter:brightness(1.25)}
-.song-list{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:12px 0}
-.song-choice{background:#ffffff16;border:1px solid #ffc4df88;color:#ffe5f2}
-.song-choice.active{background:linear-gradient(100deg,#ffacd2,#ffe2b9);color:#43213d}
-.song-title{font-size:13px;color:#ffe0ef;margin:8px 0}
-.midnight-wish{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:18px;background:#070b25df;backdrop-filter:blur(7px)}
-.midnight-wish.show{display:flex;animation:midFade .8s ease both}
-@keyframes midFade{from{opacity:0}to{opacity:1}}
-.midnight-card{width:min(92vw,480px);padding:30px 22px;text-align:center;border:1px solid #ffd9ed99;border-radius:26px;background:linear-gradient(145deg,#292052f5,#612c65f5);box-shadow:0 0 55px #ff8fc866}
-.midnight-sparkle{font-size:28px;color:#ffe0a8;letter-spacing:10px}
-.midnight-small{font-size:11px;letter-spacing:4px;color:#ffd8ef}
-.midnight-card h2{font:600 clamp(28px,7vw,42px) 'Playfair Display',serif;color:#fff;margin:12px 0 0}
-.midnight-year{font:700 56px 'Playfair Display',serif;color:#ffd6e9;text-shadow:0 0 25px #ff8fc8}
-.midnight-card p{line-height:1.9;color:#fff0f8}
-.midnight-note{font-size:14px;color:#ffe0a8!important}
-@media(max-width:480px){.song-choice{font-size:12px;padding:9px 11px}.midnight-card{padding:24px 16px}}
+
+.floating-wish{
+ position:fixed;
+ z-index:20;
+ left:var(--x);
+ bottom:-45px;
+ color:#ffe0ef;
+ font:500 17px Kanit,sans-serif;
+ text-shadow:0 0 12px #ff8fc8,0 2px 8px #000;
+ white-space:nowrap;
+ pointer-events:none;
+ animation:wishRise var(--duration) ease-out forwards
+}
+
+@keyframes wishRise{
+ 0%{transform:translateY(0) scale(.7) rotate(-5deg);opacity:0}
+ 12%{opacity:1}
+ 75%{opacity:1}
+ 100%{transform:translateY(-110vh) scale(1.25) rotate(8deg);opacity:0}
+}
+
+#yearSign{
+ cursor:pointer;
+ transition:transform .2s,filter .2s
+}
+
+#yearSign:active{
+ transform:scale(.94);
+ filter:brightness(1.25)
+}
+
+.midnight-wish{
+ position:fixed;
+ inset:0;
+ z-index:50;
+ display:none;
+ align-items:center;
+ justify-content:center;
+ padding:18px;
+ background:#070b25df;
+ backdrop-filter:blur(7px)
+}
+
+.midnight-wish.show{
+ display:flex;
+ animation:midFade .8s ease both
+}
+
+@keyframes midFade{
+ from{opacity:0}
+ to{opacity:1}
+}
+
+.midnight-card{
+ width:min(92vw,480px);
+ padding:30px 22px;
+ text-align:center;
+ border:1px solid #ffd9ed99;
+ border-radius:26px;
+ background:linear-gradient(145deg,#292052f5,#612c65f5);
+ box-shadow:0 0 55px #ff8fc866
+}
+
+.midnight-sparkle{
+ font-size:28px;
+ color:#ffe0a8;
+ letter-spacing:10px
+}
+
+.midnight-small{
+ font-size:11px;
+ letter-spacing:4px;
+ color:#ffd8ef
+}
+
+.midnight-card h2{
+ font:600 clamp(28px,7vw,42px) 'Playfair Display',serif;
+ color:#fff;
+ margin:12px 0 0
+}
+
+.midnight-year{
+ font:700 56px 'Playfair Display',serif;
+ color:#ffd6e9;
+ text-shadow:0 0 25px #ff8fc8
+}
+
+.midnight-card p{
+ line-height:1.9;
+ color:#fff0f8
+}
+
+.midnight-note{
+ font-size:14px;
+ color:#ffe0a8!important
+}
+
+@media(max-width:480px){
+ .song-choice{font-size:12px;padding:9px 11px}
+ .midnight-card{padding:24px 16px}
+}
 </style>
 </head>
+
 <body>
+
 <section id="world">
- <canvas id="scene"></canvas><div class="shade"></div>
+
+ <canvas id="scene"></canvas>
+ <div class="shade"></div>
+
  <div class="controls">
   <button id="music" type="button">♫ เปิดเสียงเพลง</button>
   <button class="alt" id="share" type="button">แชร์ ♡</button>
  </div>
+
  <header class="top">
   <div class="kicker">✦ A NIGHT TO REMEMBER ✦</div>
   <h1>New Year Together 2027</h1>
   <p>คืนนี้เรามานับถอยหลังไปด้วยกันนะ ♡</p>
  </header>
+
  <div class="countbox">
   <div class="countlabel" id="countlabel">COUNTDOWN TO 2027</div>
   <div class="countnum" id="countnum">--</div>
   <button class="sign" id="yearSign" type="button">NEXT 2027 🎆</button>
  </div>
- <div class="status" id="status">เมืองแห่งความสุขกำลังรอทุกคนอยู่ ✨</div>
+
+ <div class="status" id="status">
+  เมืองแห่งความสุขกำลังรอทุกคนอยู่ ✨
+ </div>
+
 </section>
 
 <main>
+
  <div class="intro">
   <h2>Our little midnight celebration</h2>
   <p>แม้จะอยู่คนละที่ ก็มาอยู่ในช่วงเวลาพิเศษเดียวกันได้ 💗</p>
  </div>
+
  <div class="cards">
+
   <section class="card">
+
    <h3>💌 ฝากข้อความถึงกัน</h3>
    <p class="hint">ส่งคำอวยพรให้ทุกคนในปาร์ตี้</p>
+
    <input id="guestName" maxlength="28" placeholder="ชื่อเล่นของคุณ">
+
    <textarea id="guestMessage" maxlength="280" placeholder="ขอให้ปีใหม่นี้..."></textarea>
+
    <div class="row">
     <button id="send" type="button">ส่งข้อความ ♡</button>
     <button class="alt" id="reload" type="button">รีเฟรช</button>
    </div>
-   <div class="hint" id="connection" style="margin-top:12px">โหมดตัวอย่าง: ข้อความจะแสดงเฉพาะในเบราว์เซอร์นี้</div>
-   <div id="messages"><div class="empty">มาเขียนคำอวยพรเป็นคนแรกกันนะ ♡</div></div>
+
+   <div class="hint" id="connection" style="margin-top:12px">
+    โหมดตัวอย่าง: ข้อความจะแสดงเฉพาะในเบราว์เซอร์นี้
+   </div>
+
+   <div id="messages">
+    <div class="empty">มาเขียนคำอวยพรเป็นคนแรกกันนะ ♡</div>
+   </div>
+
   </section>
+
   <section class="card qr">
+
    <h3>📱 ชวนคนพิเศษมาที่นี่</h3>
    <p class="hint">สแกน QR เพื่อเข้าร่วมเค้าดาว</p>
+
    <div class="qrbox">
     <span id="qrPlaceholder">QR จะพร้อมเมื่อเว็บไซต์ออนไลน์แล้ว</span>
     <img id="qrImage" alt="QR code เปิดเว็บไซต์">
    </div>
+
    <div class="row">
     <button id="copy" type="button">คัดลอกลิงก์</button>
     <button class="alt" id="share2" type="button">แชร์ให้คนรู้ใจ</button>
    </div>
-   <p class="small" id="qrNote">เผยแพร่เว็บไซต์ก่อน แล้ว QR จะสร้างจากลิงก์จริงโดยอัตโนมัติ</p>
-   <p class="small">กด “เปิดเสียงเพลง” ด้านบนเพื่อฟังเพลง หรือเลือกรายการด้านล่างได้เลย ♡</p>
+
+   <p class="small" id="qrNote">
+    เผยแพร่เว็บไซต์ก่อน แล้ว QR จะสร้างจากลิงก์จริงโดยอัตโนมัติ
+   </p>
+
+   <p class="small">
+    กด “เปิดเสียงเพลง” ด้านบนเพื่อฟังเพลง หรือเลือกรายการด้านล่างได้เลย ♡
+   </p>
+
   </section>
+
  </div>
 
+ <!-- MUSIC PLAYER MP4 -->
+
  <section class="music-box" id="musicBox">
+
   <p>♡ Our Cute Tattoo Colour Playlist ♡</p>
+
   <div class="song-list">
-   <button type="button" class="song-choice active" data-video="uI2PiEz7MRk" data-title="เพลงของเรา">เพลงของเรา</button>
-   <button type="button" class="song-choice" data-video="d1sm_7lOm3k" data-title="No.1">No.1</button>
-   <button type="button" class="song-choice" data-video="rc7KnQAh_1I" data-title="รักแรกพบ">รักแรกพบ</button>
+
+   <button
+    type="button"
+    class="song-choice active"
+    data-file="Tattoo Colour - เพลงของเรา [lyrics video].mp4"
+    data-title="เพลงของเรา">
+    เพลงของเรา
+   </button>
+
+   <button
+    type="button"
+    class="song-choice"
+    data-file="TATTOO COLOUR - No.1 [Official Lyrics].mp4"
+    data-title="No.1">
+    No.1
+   </button>
+
+   <button
+    type="button"
+    class="song-choice"
+    data-file="TATTOO COLOUR 1-100 [Music Video].mp4"
+    data-title="1-100">
+    1-100
+   </button>
+
   </div>
-  <p id="songTitle" class="song-title">กำลังเลือกเพลง: เพลงของเรา ♡</p>
-  <iframe id="songFrame"
-   src="https://www.youtube.com/embed/uI2PiEz7MRk?playsinline=1&enablejsapi=1&autoplay=1&mute=1"
-   title="Tattoo Colour Playlist"
-   allow="autoplay; encrypted-media; picture-in-picture"
-   allowfullscreen>
-  </iframe>
-  <p class="small">หากเพลงไม่เริ่มเอง ให้แตะปุ่มเปิดเสียงเพลงด้านบน หรือกดเล่นใน YouTube นะ ♡</p>
+
+  <p id="songTitle" class="song-title">
+   กำลังเลือกเพลง: เพลงของเรา ♡
+  </p>
+
+  <video
+   id="songVideo"
+   autoplay
+   muted
+   playsinline
+   webkit-playsinline
+   preload="auto"
+   controls>
+
+   <source
+    src="./Tattoo%20Colour%20-%20%E0%B9%80%E0%B8%9E%E0%B8%A5%E0%B8%87%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B2%20%5Blyrics%20video%5D.mp4"
+    type="video/mp4">
+
+   เบราว์เซอร์ของคุณไม่รองรับวิดีโอ MP4
+
+  </video>
+
+  <p class="small">
+   ♡ เพลงจะเริ่มเล่นแบบปิดเสียงอัตโนมัติ
+   กดปุ่มเปิดเสียงเพลงเพื่อรับฟังได้เลย
+  </p>
+
  </section>
 
+ <!-- MIDNIGHT MESSAGE -->
+
  <section id="midnightWish" class="midnight-wish" aria-live="polite">
+
   <div class="midnight-card">
+
    <div class="midnight-sparkle">✦ ✧ ✦</div>
+
    <p class="midnight-small">A NEW CHAPTER BEGINS</p>
+
    <h2>HAPPY NEW YEAR</h2>
+
    <div class="midnight-year">2027 ♡</div>
-   <p>ขอให้ปีใหม่นี้เต็มไปด้วยรอยยิ้ม<br>ความรัก ความสุข และเรื่องดี ๆ</p>
-   <p class="midnight-note">ขอบคุณที่ได้ใช้ช่วงเวลาพิเศษนี้ด้วยกันนะ 💗</p>
+
+   <p>
+    ขอให้ปีใหม่นี้เต็มไปด้วยรอยยิ้ม<br>
+    ความรัก ความสุข และเรื่องดี ๆ
+   </p>
+
+   <p class="midnight-note">
+    ขอบคุณที่ได้ใช้ช่วงเวลาพิเศษนี้ด้วยกันนะ 💗
+   </p>
+
    <button type="button" id="closeMidnight">ปิดข้อความ</button>
+
   </div>
+
  </section>
- <footer>Made with love ♡ • Thailand time (UTC+7) • See you at midnight!</footer>
+
+ <footer>
+  Made with love ♡ • Thailand time (UTC+7) • See you at midnight!
+ </footer>
+
 </main>
 
 <script>
+
+/* ==============================
+   CONFIGURATION
+============================== */
+
 const FIREBASE_CONFIG={
  apiKey:"PASTE_API_KEY_HERE",
  authDomain:"PASTE_PROJECT_ID.firebaseapp.com",
@@ -180,438 +678,1211 @@ const FIREBASE_CONFIG={
 };
 
 const target=new Date('2027-01-01T00:00:00+07:00').getTime();
+
 const $=id=>document.getElementById(id);
+
 let reachedNewYear=false;
 
+
+/* ==============================
+   COUNTDOWN
+============================== */
+
 function updateCountdown(){
+
  const ms=target-Date.now();
+
  if(ms<=0){
+
   $('countlabel').textContent='HAPPY NEW YEAR';
   $('countnum').textContent='2027';
   $('yearSign').textContent='HAPPY NEW YEAR ♡';
-  $('status').textContent='ขอให้ปีนี้เต็มไปด้วยความสุขและเรื่องดี ๆ 🎆';
+
+  $('status').textContent=
+   'ขอให้ปีนี้เต็มไปด้วยความสุขและเรื่องดี ๆ 🎆';
+
   if(!reachedNewYear){
+
    reachedNewYear=true;
-   window.startCelebration();
+
+   if(window.startCelebration){
+    window.startCelebration();
+   }
+
    showMidnightWish();
+
   }
+
   return;
  }
+
  const d=Math.floor(ms/86400000);
  const h=Math.floor(ms%86400000/3600000);
  const m=Math.floor(ms%3600000/60000);
  const s=Math.floor(ms%60000/1000);
+
  if(d>0){
-  $('countlabel').textContent='DAYS • HOURS • MINUTES • SECONDS';
-  $('countnum').textContent=`${d}d ${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+
+  $('countlabel').textContent=
+   'DAYS • HOURS • MINUTES • SECONDS';
+
+  $('countnum').textContent=
+   `${d}d ${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+
  }else{
+
   $('countlabel').textContent='COUNTDOWN TO 2027';
-  $('countnum').textContent=`${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+
+  $('countnum').textContent=
+   `${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+
  }
+
 }
+
 updateCountdown();
+
 setInterval(updateCountdown,250);
 
-const floatingWishes=['ขอให้มีความสุขนะ ♡','รักและยิ้มเยอะ ๆ 💗','ปีใหม่นี้ใจฟู ✨','ขอให้สมหวังทุกเรื่อง 🌟','You are special ♡','เริ่มต้นสิ่งดี ๆ ด้วยกัน','กอดแน่น ๆ รับปีใหม่ 💕','ขอให้โชคดีตลอดปี 🎀'];
+
+/* ==============================
+   FLOATING WISHES
+============================== */
+
+const floatingWishes=[
+ 'ขอให้มีความสุขนะ ♡',
+ 'รักและยิ้มเยอะ ๆ 💗',
+ 'ปีใหม่นี้ใจฟู ✨',
+ 'ขอให้สมหวังทุกเรื่อง 🌟',
+ 'You are special ♡',
+ 'เริ่มต้นสิ่งดี ๆ ด้วยกัน',
+ 'กอดแน่น ๆ รับปีใหม่ 💕',
+ 'ขอให้โชคดีตลอดปี 🎀'
+];
+
 function floatWish(){
+
  const el=document.createElement('div');
+
  el.className='floating-wish';
- el.textContent=floatingWishes[Math.floor(Math.random()*floatingWishes.length)];
- el.style.setProperty('--x',(5+Math.random()*78)+'vw');
- el.style.setProperty('--duration',(5+Math.random()*3)+'s');
+
+ el.textContent=
+  floatingWishes[Math.floor(Math.random()*floatingWishes.length)];
+
+ el.style.setProperty(
+  '--x',
+  (5+Math.random()*78)+'vw'
+ );
+
+ el.style.setProperty(
+  '--duration',
+  (5+Math.random()*3)+'s'
+ );
+
  el.style.fontSize=(15+Math.random()*9)+'px';
+
  document.body.appendChild(el);
+
  setTimeout(()=>el.remove(),8500);
+
 }
+
 setInterval(floatWish,1800);
+
+
 $('yearSign').addEventListener('click',()=>{
- $('status').textContent='ขอให้คำอธิษฐานทุกข้อกลายเป็นจริงนะ 🎆💗';
- for(let i=0;i<18;i++)setTimeout(floatWish,i*130);
+
+ $('status').textContent=
+  'ขอให้คำอธิษฐานทุกข้อกลายเป็นจริงนะ 🎆💗';
+
+ for(let i=0;i<18;i++){
+  setTimeout(floatWish,i*130);
+ }
+
  window.dispatchEvent(new CustomEvent('ny27-fireworks'));
+
 });
 
-/* เพลงเริ่มเล่นแบบปิดเสียงอัตโนมัติ เพื่อให้รองรับข้อจำกัดของเบราว์เซอร์ */
-let playing=true;
-let soundOn=false;
 
-function youtubeCommand(command){
- const frame=$('songFrame');
- if(frame && frame.contentWindow){
-  frame.contentWindow.postMessage(JSON.stringify({
-   event:'command',func:command,args:[]
-  }), '*');
+/* ==============================
+   MP4 MUSIC PLAYER
+============================== */
+
+const songVideo=$('songVideo');
+
+let soundOn=false;
+let playing=false;
+
+const songButtons=document.querySelectorAll('.song-choice');
+
+
+/* เริ่มเล่นแบบปิดเสียง */
+
+songVideo.muted=true;
+
+function startSong(){
+
+ const result=songVideo.play();
+
+ if(result!==undefined){
+
+  result.then(()=>{
+
+   playing=true;
+
+  }).catch(()=>{
+
+   playing=false;
+
+   $('songTitle').textContent=
+    'แตะปุ่มเล่นวิดีโอเพื่อเริ่มเพลง ♡';
+
+  });
+
  }
+
 }
+
+startSong();
+
+
+/* เปิดเสียง / ปิดเสียง */
 
 $('music').textContent='♫ เปิดเสียงเพลง';
-$('music').addEventListener('click',()=>{
+
+$('music').addEventListener('click',async()=>{
+
  if(!soundOn){
-  youtubeCommand('unMute');
-  youtubeCommand('playVideo');
-  soundOn=true;
-  playing=true;
-  $('music').textContent='♫ ปิดเพลง';
-  $('musicBox').scrollIntoView({behavior:'smooth',block:'center'});
- }else if(playing){
-  youtubeCommand('pauseVideo');
-  playing=false;
-  $('music').textContent='♫ เล่นเพลงต่อ';
+
+  songVideo.muted=false;
+
+  try{
+
+   await songVideo.play();
+
+   soundOn=true;
+   playing=true;
+
+   $('music').textContent='♫ ปิดเสียงเพลง';
+
+   $('musicBox').scrollIntoView({
+    behavior:'smooth',
+    block:'center'
+   });
+
+  }catch(error){
+
+   songVideo.muted=true;
+
+   $('music').textContent='♫ แตะเพื่อเล่นเพลง';
+
+  }
+
  }else{
-  youtubeCommand('playVideo');
-  playing=true;
-  $('music').textContent='♫ ปิดเพลง';
+
+  songVideo.muted=true;
+
+  soundOn=false;
+
+  $('music').textContent='♫ เปิดเสียงเพลง';
+
  }
+
 });
 
-document.querySelectorAll('.song-choice').forEach(button=>{
- button.addEventListener('click',()=>{
-  const video=button.dataset.video;
+
+/* เปลี่ยนเพลง */
+
+songButtons.forEach(button=>{
+
+ button.addEventListener('click',async()=>{
+
+  const file=button.dataset.file;
   const title=button.dataset.title;
-  $('songFrame').src='https://www.youtube.com/embed/'+video+'?playsinline=1&enablejsapi=1&autoplay=1&mute=0';
-  $('songTitle').textContent='กำลังเล่นเพลง: '+title+' ♡';
-  document.querySelectorAll('.song-choice').forEach(b=>b.classList.remove('active'));
+
+  songVideo.pause();
+
+  // เข้ารหัสชื่อไฟล์เพื่อรองรับภาษาไทยและช่องว่าง
+  songVideo.src='./'+encodeURIComponent(file);
+
+  songVideo.load();
+
+  // รักษาสถานะเปิด/ปิดเสียง
+  songVideo.muted=!soundOn;
+
+  $('songTitle').textContent=
+   'กำลังเล่นเพลง: '+title+' ♡';
+
+  songButtons.forEach(b=>{
+   b.classList.remove('active');
+  });
+
   button.classList.add('active');
-  playing=true;
-  soundOn=true;
-  $('music').textContent='♫ ปิดเพลง';
+
+  try{
+
+   await songVideo.play();
+
+   playing=true;
+
+  }catch(error){
+
+   playing=false;
+
+   $('songTitle').textContent=
+    'แตะปุ่มเล่นบนวิดีโอเพื่อเริ่มเพลง ♡';
+
+  }
+
  });
+
 });
+
+
+/* เมื่อเพลงจบ */
+
+songVideo.addEventListener('ended',()=>{
+
+ playing=false;
+
+ $('songTitle').textContent=
+  'เพลงจบแล้ว ♡ เลือกเพลงถัดไปได้เลย';
+
+});
+
+
+/* เมื่อวิดีโอมีปัญหา */
+
+songVideo.addEventListener('error',()=>{
+
+ playing=false;
+
+ $('songTitle').textContent=
+  'โหลดวิดีโอไม่สำเร็จ กรุณาตรวจสอบชื่อไฟล์ MP4';
+
+});
+
+
+/* อัปเดตสถานะเมื่อเล่นและหยุด */
+
+songVideo.addEventListener('play',()=>{
+ playing=true;
+});
+
+songVideo.addEventListener('pause',()=>{
+ playing=false;
+});
+
+
+/* ==============================
+   MIDNIGHT WISH
+============================== */
 
 function showMidnightWish(){
- const overlay=$('midnightWish');
- if(overlay)overlay.classList.add('show');
- const wishes=['ขอให้ทุกวันมีรอยยิ้ม','ขอให้ความรักโอบกอดเราเสมอ','ขอให้สิ่งที่ตั้งใจกลายเป็นจริง','ขอให้ปีนี้ใจดีกับเรา'];
- for(let i=0;i<24;i++)setTimeout(()=>{
-  const el=document.createElement('div');
-  el.className='floating-wish';
-  el.textContent=wishes[Math.floor(Math.random()*wishes.length)]+' 💗';
-  el.style.setProperty('--x',(4+Math.random()*78)+'vw');
-  el.style.setProperty('--duration',(5+Math.random()*3)+'s');
-  document.body.appendChild(el);
-  setTimeout(()=>el.remove(),8500);
- },i*180);
-}
-$('closeMidnight').addEventListener('click',()=> $('midnightWish').classList.remove('show'));
 
-/* สมุดข้อความ */
-let db=null,remote=false,localMessages=[];
+ const overlay=$('midnightWish');
+
+ if(overlay){
+  overlay.classList.add('show');
+ }
+
+ const wishes=[
+  'ขอให้ทุกวันมีรอยยิ้ม',
+  'ขอให้ความรักโอบกอดเราเสมอ',
+  'ขอให้สิ่งที่ตั้งใจกลายเป็นจริง',
+  'ขอให้ปีนี้ใจดีกับเรา'
+ ];
+
+ for(let i=0;i<24;i++){
+
+  setTimeout(()=>{
+
+   const el=document.createElement('div');
+
+   el.className='floating-wish';
+
+   el.textContent=
+    wishes[Math.floor(Math.random()*wishes.length)]+' 💗';
+
+   el.style.setProperty(
+    '--x',
+    (4+Math.random()*78)+'vw'
+   );
+
+   el.style.setProperty(
+    '--duration',
+    (5+Math.random()*3)+'s'
+   );
+
+   document.body.appendChild(el);
+
+   setTimeout(()=>el.remove(),8500);
+
+  },i*180);
+
+ }
+
+}
+
+$('closeMidnight').addEventListener('click',()=>{
+ $('midnightWish').classList.remove('show');
+});
+
+
+/* ==============================
+   GUESTBOOK
+============================== */
+
+let db=null;
+let remote=false;
+let localMessages=[];
+
 function esc(s){
+
  return String(s).replace(/[&<>"']/g,c=>({
-  '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
+  '&':'&amp;',
+  '<':'&lt;',
+  '>':'&gt;',
+  '"':'&quot;',
+  "'":'&#39;'
  }[c]));
+
 }
+
 function draw(items){
+
  $('messages').innerHTML=items.length
-  ?items.slice(-50).reverse().map(v=>`<div class="msg"><b>${esc(v.name||'Guest')}</b><p>${esc(v.message||'')}</p></div>`).join('')
+  ?items.slice(-50).reverse().map(v=>
+   `<div class="msg"><b>${esc(v.name||'Guest')}</b><p>${esc(v.message||'')}</p></div>`
+  ).join('')
   :'<div class="empty">ยังไม่มีข้อความ มาเป็นคนแรกกันนะ ♡</div>';
+
 }
+
 function localLoad(){
- try{localMessages=JSON.parse(localStorage.getItem('ny27-msgs')||'[]');}
- catch(e){localMessages=[];}
+
+ try{
+
+  localMessages=JSON.parse(
+   localStorage.getItem('ny27-msgs')||'[]'
+  );
+
+ }catch(e){
+
+  localMessages=[];
+
+ }
+
  draw(localMessages);
+
 }
+
 $('send').onclick=async()=>{
+
  const message=$('guestMessage').value.trim();
- if(!message){$('guestMessage').focus();return;}
+
+ if(!message){
+  $('guestMessage').focus();
+  return;
+ }
+
  const item={
+
   name:$('guestName').value.trim()||'คนพิเศษ',
   message,
   createdAt:Date.now()
+
  };
+
  $('send').disabled=true;
+
  try{
+
   if(remote){
+
    await db.ref('guestbook').push(item);
+
   }else{
+
    localMessages.push(item);
+
    localMessages=localMessages.slice(-50);
-   localStorage.setItem('ny27-msgs',JSON.stringify(localMessages));
+
+   localStorage.setItem(
+    'ny27-msgs',
+    JSON.stringify(localMessages)
+   );
+
    draw(localMessages);
+
   }
+
   $('guestMessage').value='';
+
  }catch(e){
+
   alert('ส่งไม่สำเร็จ ลองใหม่อีกครั้งนะ');
+
  }finally{
+
   $('send').disabled=false;
+
  }
+
 };
+
 $('reload').onclick=()=>{
+
  if(remote){
-  db.ref('guestbook').limitToLast(50).once('value').then(s=>{
-   const a=[];s.forEach(c=>a.push(c.val()));draw(a);
-  });
- }else localLoad();
+
+  db.ref('guestbook')
+   .limitToLast(50)
+   .once('value')
+   .then(s=>{
+
+    const a=[];
+
+    s.forEach(c=>a.push(c.val()));
+
+    draw(a);
+
+   });
+
+ }else{
+
+  localLoad();
+
+ }
+
 };
+
+
 function setupFirebase(){
- if(FIREBASE_CONFIG.apiKey==='PASTE_API_KEY_HERE')return;
+
+ if(FIREBASE_CONFIG.apiKey==='PASTE_API_KEY_HERE'){
+  return;
+ }
+
  const appScript=document.createElement('script');
- appScript.src='https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js';
+
+ appScript.src=
+  'https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js';
+
  appScript.onload=()=>{
+
   const dbScript=document.createElement('script');
-  dbScript.src='https://www.gstatic.com/firebasejs/10.14.1/firebase-database-compat.js';
+
+  dbScript.src=
+   'https://www.gstatic.com/firebasejs/10.14.1/firebase-database-compat.js';
+
   dbScript.onload=()=>{
+
    try{
+
     firebase.initializeApp(FIREBASE_CONFIG);
+
     db=firebase.database();
+
     remote=true;
-    $('connection').textContent='เชื่อมต่อสมุดข้อความออนไลน์แล้ว ♡';
-    db.ref('guestbook').limitToLast(50).on('value',s=>{
-     const a=[];s.forEach(c=>a.push(c.val()));draw(a);
-    });
+
+    $('connection').textContent=
+     'เชื่อมต่อสมุดข้อความออนไลน์แล้ว ♡';
+
+    db.ref('guestbook')
+     .limitToLast(50)
+     .on('value',s=>{
+
+      const a=[];
+
+      s.forEach(c=>a.push(c.val()));
+
+      draw(a);
+
+     });
+
    }catch(e){
-    $('connection').textContent='Firebase config ยังไม่ถูกต้อง';
+
+    $('connection').textContent=
+     'Firebase config ยังไม่ถูกต้อง';
+
    }
+
   };
+
   document.head.appendChild(dbScript);
+
  };
+
  document.head.appendChild(appScript);
+
 }
+
 localLoad();
 setupFirebase();
 
-/* QR และแชร์เว็บไซต์ */
+
+/* ==============================
+   QR CODE AND SHARE
+============================== */
+
 const url=location.href.split('#')[0];
-const isOnline=/^https?:$/.test(location.protocol)&&
- !url.includes('localhost')&&!url.includes('127.0.0.1');
+
+const isOnline=
+ /^https?:$/.test(location.protocol)&&
+ !url.includes('localhost')&&
+ !url.includes('127.0.0.1');
+
 if(isOnline){
- $('qrImage').src='https://api.qrserver.com/v1/create-qr-code/?size=360x360&margin=12&data='+encodeURIComponent(url);
+
+ $('qrImage').src=
+  'https://api.qrserver.com/v1/create-qr-code/?size=360x360&margin=12&data='+
+  encodeURIComponent(url);
+
  $('qrImage').style.display='block';
+
  $('qrPlaceholder').style.display='none';
- $('qrNote').textContent='สแกน QR เพื่อเข้าร่วมปาร์ตี้ได้เลย';
+
+ $('qrNote').textContent=
+  'สแกน QR เพื่อเข้าร่วมปาร์ตี้ได้เลย';
+
 }
+
 async function copyUrl(){
+
  try{
+
   await navigator.clipboard.writeText(url);
+
   $('copy').textContent='คัดลอกแล้ว ✓';
+
  }catch(e){
+
   prompt('คัดลอกลิงก์นี้',url);
+
  }
+
 }
+
 $('copy').onclick=copyUrl;
+
 async function shareUrl(){
+
  if(navigator.share){
-  try{await navigator.share({title:'New Year Together 2027',text:'มาเค้าดาวด้วยกันนะ ♡',url});}
-  catch(e){}
- }else copyUrl();
+
+  try{
+
+   await navigator.share({
+    title:'New Year Together 2027',
+    text:'มาเค้าดาวด้วยกันนะ ♡',
+    url
+   });
+
+  }catch(e){}
+
+ }else{
+
+  copyUrl();
+
+ }
+
 }
+
 $('share').onclick=shareUrl;
 $('share2').onclick=shareUrl;
+
 </script>
 
+
+<!-- ==============================
+     THREE.JS 3D CITY AND FIREWORKS
+============================== -->
+
 <script type="module">
+
 import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
 
+
 const canvas=document.getElementById('scene');
-const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});
+
+const renderer=new THREE.WebGLRenderer({
+ canvas,
+ antialias:true,
+ alpha:true
+});
+
 renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+
 renderer.setSize(innerWidth,innerHeight);
+
 renderer.shadowMap.enabled=true;
 
+
 const scene=new THREE.Scene();
+
 scene.fog=new THREE.Fog(0x101941,35,115);
-const camera=new THREE.PerspectiveCamera(48,innerWidth/innerHeight,.1,180);
+
+const camera=new THREE.PerspectiveCamera(
+ 48,
+ innerWidth/innerHeight,
+ .1,
+ 180
+);
+
 camera.position.set(0,10,28);
+
 camera.lookAt(0,5,-9);
 
-scene.add(new THREE.HemisphereLight(0xb8c8ff,0x302040,2));
-const moonLight=new THREE.DirectionalLight(0xffd9e8,2.2);
+
+scene.add(
+ new THREE.HemisphereLight(0xb8c8ff,0x302040,2)
+);
+
+const moonLight=new THREE.DirectionalLight(
+ 0xffd9e8,
+ 2.2
+);
+
 moonLight.position.set(-10,20,8);
+
 scene.add(moonLight);
+
 
 const ground=new THREE.Mesh(
  new THREE.PlaneGeometry(180,180),
- new THREE.MeshStandardMaterial({color:0x171a42,roughness:.9})
+ new THREE.MeshStandardMaterial({
+  color:0x171a42,
+  roughness:.9
+ })
 );
+
 ground.rotation.x=-Math.PI/2;
+
 ground.position.y=-.12;
+
 scene.add(ground);
 
+
 function mat(c,em=0){
- return new THREE.MeshStandardMaterial({color:c,emissive:c,emissiveIntensity:em,roughness:.65});
+
+ return new THREE.MeshStandardMaterial({
+  color:c,
+  emissive:c,
+  emissiveIntensity:em,
+  roughness:.65
+ });
+
 }
 
-/* อาคารเมืองและแสงหน้าต่าง */
-const cityColors=[0x202e65,0x26366e,0x30275c,0x183a60,0x3c2a65];
+
+/* CITY BUILDINGS */
+
+const cityColors=[
+ 0x202e65,
+ 0x26366e,
+ 0x30275c,
+ 0x183a60,
+ 0x3c2a65
+];
+
 for(let i=0;i<46;i++){
+
  const side=i%2?1:-1;
+
  const x=side*(9+Math.random()*32);
+
  const z=-12-Math.random()*52;
+
  const w=2+Math.random()*3;
+
  const h=5+Math.random()*20;
+
  const d=2+Math.random()*3;
+
  const building=new THREE.Mesh(
   new THREE.BoxGeometry(w,h,d),
-  new THREE.MeshStandardMaterial({color:cityColors[i%cityColors.length],roughness:.8})
+  new THREE.MeshStandardMaterial({
+   color:cityColors[i%cityColors.length],
+   roughness:.8
+  })
  );
+
  building.position.set(x,h/2-.1,z);
+
  scene.add(building);
+
  const rows=Math.floor(h/1.8);
+
  const cols=Math.max(1,Math.floor(w/.75));
- for(let r=0;r<rows;r++)for(let c=0;c<cols;c++){
-  if(Math.random()<.28)continue;
-  const win=new THREE.Mesh(
-   new THREE.PlaneGeometry(.32,.48),
-   new THREE.MeshBasicMaterial({color:[0xffd99b,0x86c9ff,0xffa9d5][Math.floor(Math.random()*3)]})
-  );
-  win.position.set(x-w/2+.45+c*.7,r*1.55+.8,z+d/2+.012);
-  scene.add(win);
+
+ for(let r=0;r<rows;r++){
+
+  for(let c=0;c<cols;c++){
+
+   if(Math.random()<.28)continue;
+
+   const win=new THREE.Mesh(
+    new THREE.PlaneGeometry(.32,.48),
+    new THREE.MeshBasicMaterial({
+     color:[
+      0xffd99b,
+      0x86c9ff,
+      0xffa9d5
+     ][Math.floor(Math.random()*3)]
+    })
+   );
+
+   win.position.set(
+    x-w/2+.45+c*.7,
+    r*1.55+.8,
+    z+d/2+.012
+   );
+
+   scene.add(win);
+
+  }
+
  }
+
 }
 
-/* ทางเดินและราวสีชมพู */
+
+/* WALKWAY */
+
 const deck=new THREE.Mesh(
  new THREE.BoxGeometry(12,.45,26),
- new THREE.MeshStandardMaterial({color:0x603c59,roughness:.7})
+ new THREE.MeshStandardMaterial({
+  color:0x603c59,
+  roughness:.7
+ })
 );
+
 deck.position.set(0,.1,7);
+
 scene.add(deck);
+
+
 for(const side of [-1,1]){
- const rail=new THREE.Mesh(new THREE.BoxGeometry(.18,1.1,25),mat(0xffb9d7,.25));
+
+ const rail=new THREE.Mesh(
+  new THREE.BoxGeometry(.18,1.1,25),
+  mat(0xffb9d7,.25)
+ );
+
  rail.position.set(side*5.8,.8,7);
+
  scene.add(rail);
+
  for(let i=0;i<12;i++){
-  const post=new THREE.Mesh(new THREE.BoxGeometry(.22,1.4,.22),mat(0xffd4a1,.2));
+
+  const post=new THREE.Mesh(
+   new THREE.BoxGeometry(.22,1.4,.22),
+   mat(0xffd4a1,.2)
+  );
+
   post.position.set(side*5.8,.8,-4+i*2);
+
   scene.add(post);
+
  }
-}
-for(const side of [-1,1])for(let i=0;i<10;i++){
- const lamp=new THREE.PointLight(0xffb5d9,1.2,5);
- lamp.position.set(side*4.8,1,-4+i*2.2);
- scene.add(lamp);
- const bulb=new THREE.Mesh(new THREE.SphereGeometry(.12,10,8),new THREE.MeshBasicMaterial({color:0xffd9e8}));
- bulb.position.copy(lamp.position);
- scene.add(bulb);
+
 }
 
-/* ชิงช้าสวรรค์ */
+
+for(const side of [-1,1]){
+
+ for(let i=0;i<10;i++){
+
+  const lamp=new THREE.PointLight(0xffb5d9,1.2,5);
+
+  lamp.position.set(side*4.8,1,-4+i*2.2);
+
+  scene.add(lamp);
+
+  const bulb=new THREE.Mesh(
+   new THREE.SphereGeometry(.12,10,8),
+   new THREE.MeshBasicMaterial({
+    color:0xffd9e8
+   })
+  );
+
+  bulb.position.copy(lamp.position);
+
+  scene.add(bulb);
+
+ }
+
+}
+
+
+/* FERRIS WHEEL */
+
 const wheelGroup=new THREE.Group();
+
 wheelGroup.position.set(-13,9,-18);
+
 scene.add(wheelGroup);
-wheelGroup.add(new THREE.Mesh(new THREE.TorusGeometry(5.5,.16,12,64),mat(0xff9fc9,.6)));
-wheelGroup.add(new THREE.Mesh(new THREE.SphereGeometry(.42,20,16),mat(0xffd9a3,1)));
+
+wheelGroup.add(
+ new THREE.Mesh(
+  new THREE.TorusGeometry(5.5,.16,12,64),
+  mat(0xff9fc9,.6)
+ )
+);
+
+wheelGroup.add(
+ new THREE.Mesh(
+  new THREE.SphereGeometry(.42,20,16),
+  mat(0xffd9a3,1)
+ )
+);
+
 for(let i=0;i<12;i++){
+
  const a=i*Math.PI/6;
- const spoke=new THREE.Mesh(new THREE.CylinderGeometry(.055,.055,5.5,8),mat(0xffc6dc,.5));
+
+ const spoke=new THREE.Mesh(
+  new THREE.CylinderGeometry(.055,.055,5.5,8),
+  mat(0xffc6dc,.5)
+ );
+
  spoke.rotation.z=-a;
- spoke.position.set(Math.cos(a)*2.75,Math.sin(a)*2.75,0);
+
+ spoke.position.set(
+  Math.cos(a)*2.75,
+  Math.sin(a)*2.75,
+  0
+ );
+
  wheelGroup.add(spoke);
- const cabin=new THREE.Mesh(new THREE.BoxGeometry(.65,.55,.65),mat(i%2?0xffb7d8:0xffd68c,.3));
- cabin.position.set(Math.cos(a)*5.5,Math.sin(a)*5.5,0);
+
+ const cabin=new THREE.Mesh(
+  new THREE.BoxGeometry(.65,.55,.65),
+  mat(i%2?0xffb7d8:0xffd68c,.3)
+ );
+
+ cabin.position.set(
+  Math.cos(a)*5.5,
+  Math.sin(a)*5.5,
+  0
+ );
+
  wheelGroup.add(cabin);
+
 }
 
-/* ตัวการ์ตูนสองคน */
+
+/* TWO CHARACTERS */
+
 function avatar(x,coat,hair){
+
  const g=new THREE.Group();
- const body=new THREE.Mesh(new THREE.CapsuleGeometry(.42,.95,5,10),mat(coat,.08));
- body.position.y=1.05;g.add(body);
- const head=new THREE.Mesh(new THREE.SphereGeometry(.34,18,14),mat(0xffd1b8));
- head.position.y=1.95;g.add(head);
- const hairMesh=new THREE.Mesh(new THREE.SphereGeometry(.36,16,12,0,Math.PI*2,0,Math.PI*.58),mat(hair));
- hairMesh.position.set(0,2.08,0);g.add(hairMesh);
+
+ const body=new THREE.Mesh(
+  new THREE.CapsuleGeometry(.42,.95,5,10),
+  mat(coat,.08)
+ );
+
+ body.position.y=1.05;
+
+ g.add(body);
+
+ const head=new THREE.Mesh(
+  new THREE.SphereGeometry(.34,18,14),
+  mat(0xffd1b8)
+ );
+
+ head.position.y=1.95;
+
+ g.add(head);
+
+ const hairMesh=new THREE.Mesh(
+  new THREE.SphereGeometry(
+   .36,
+   16,
+   12,
+   0,
+   Math.PI*2,
+   0,
+   Math.PI*.58
+  ),
+  mat(hair)
+ );
+
+ hairMesh.position.set(0,2.08,0);
+
+ g.add(hairMesh);
+
  const legmat=mat(0x252947);
+
  for(const sx of [-.19,.19]){
-  const leg=new THREE.Mesh(new THREE.CylinderGeometry(.12,.14,.65,8),legmat);
-  leg.position.set(sx,.35,0);g.add(leg);
+
+  const leg=new THREE.Mesh(
+   new THREE.CylinderGeometry(.12,.14,.65,8),
+   legmat
+  );
+
+  leg.position.set(sx,.35,0);
+
+  g.add(leg);
+
  }
+
  return g;
+
 }
+
 const girl=avatar(-.8,0xf5b5d0,0x39243d);
+
 const boy=avatar(.8,0x263d68,0x25202b);
+
 girl.position.set(-.8,.4,7);
+
 boy.position.set(.8,.4,7);
+
 scene.add(girl,boy);
 
-/* ดาวบนท้องฟ้า */
-const starGeo=new THREE.BufferGeometry();
-const starPos=[];
-for(let i=0;i<240;i++)starPos.push((Math.random()-.5)*100,8+Math.random()*30,-Math.random()*75);
-starGeo.setAttribute('position',new THREE.Float32BufferAttribute(starPos,3));
-scene.add(new THREE.Points(starGeo,new THREE.PointsMaterial({color:0xffe5f2,size:.16})));
 
-/* ระบบพลุ */
+/* STARS */
+
+const starGeo=new THREE.BufferGeometry();
+
+const starPos=[];
+
+for(let i=0;i<240;i++){
+
+ starPos.push(
+  (Math.random()-.5)*100,
+  8+Math.random()*30,
+  -Math.random()*75
+ );
+
+}
+
+starGeo.setAttribute(
+ 'position',
+ new THREE.Float32BufferAttribute(starPos,3)
+);
+
+scene.add(
+ new THREE.Points(
+  starGeo,
+  new THREE.PointsMaterial({
+   color:0xffe5f2,
+   size:.16
+  })
+ )
+);
+
+
+/* FIREWORKS */
+
 const bursts=[];
+
 function launchFirework(){
+
  const x=(Math.random()-.5)*35;
+
  const y=8+Math.random()*13;
+
  const z=-12-Math.random()*24;
+
  const group=new THREE.Group();
+
  group.position.set(x,y,z);
+
  scene.add(group);
- const color=[0xff8fc8,0xffd36e,0x9ddaff,0xffffff,0xc6a2ff][Math.floor(Math.random()*5)];
+
+ const color=[
+  0xff8fc8,
+  0xffd36e,
+  0x9ddaff,
+  0xffffff,
+  0xc6a2ff
+ ][Math.floor(Math.random()*5)];
+
  for(let i=0;i<65;i++){
+
   const a=Math.random()*Math.PI*2;
+
   const v=1+Math.random()*3.2;
+
   const particle=new THREE.Mesh(
    new THREE.SphereGeometry(.075,6,6),
-   new THREE.MeshBasicMaterial({color,transparent:true})
+   new THREE.MeshBasicMaterial({
+    color,
+    transparent:true
+   })
   );
-  particle.userData.vel=new THREE.Vector3(Math.cos(a)*v,Math.sin(a)*v,(Math.random()-.5)*2);
+
+  particle.userData.vel=new THREE.Vector3(
+   Math.cos(a)*v,
+   Math.sin(a)*v,
+   (Math.random()-.5)*2
+  );
+
   group.add(particle);
+
  }
- bursts.push({group,life:100});
+
+ bursts.push({
+  group,
+  life:100
+ });
+
 }
+
+
 let celebrationTimer=null;
+
 window.startCelebration=function(){
- document.getElementById('status').textContent='HAPPY NEW YEAR 2027 🎆 ขอให้เรามีความสุขไปด้วยกันนะ ♡';
- document.getElementById('countlabel').textContent='LET’S CELEBRATE';
- for(let i=0;i<18;i++)setTimeout(launchFirework,i*300);
- if(celebrationTimer)clearInterval(celebrationTimer);
+
+ document.getElementById('status').textContent=
+  'HAPPY NEW YEAR 2027 🎆 ขอให้เรามีความสุขไปด้วยกันนะ ♡';
+
+ document.getElementById('countlabel').textContent=
+  'LET’S CELEBRATE';
+
+ for(let i=0;i<18;i++){
+
+  setTimeout(launchFirework,i*300);
+
+ }
+
+ if(celebrationTimer){
+
+  clearInterval(celebrationTimer);
+
+ }
+
  let remaining=12;
+
  celebrationTimer=setInterval(()=>{
+
   launchFirework();
+
   remaining--;
-  if(remaining<=0)clearInterval(celebrationTimer);
+
+  if(remaining<=0){
+
+   clearInterval(celebrationTimer);
+
+  }
+
  },650);
+
 };
-document.getElementById('yearSign').addEventListener('click',window.startCelebration);
+
+
+document.getElementById('yearSign').addEventListener(
+ 'click',
+ window.startCelebration
+);
+
 
 let lastBurst=0;
+
 window.addEventListener('ny27-fireworks',()=>{
- for(let i=0;i<14;i++)setTimeout(()=>launchFirework(),i*170);
+
+ for(let i=0;i<14;i++){
+
+  setTimeout(()=>launchFirework(),i*170);
+
+ }
+
 });
 
+
+/* RESIZE */
+
 function resize(){
+
  camera.aspect=innerWidth/innerHeight;
+
  camera.updateProjectionMatrix();
+
  renderer.setSize(innerWidth,innerHeight);
+
 }
+
 addEventListener('resize',resize);
+
+
+/* ANIMATION */
+
 const clock=new THREE.Clock();
+
 function animate(){
+
  requestAnimationFrame(animate);
+
  const t=clock.getElapsedTime();
+
  wheelGroup.rotation.z=Math.sin(t*.22)*.08;
+
  girl.position.y=.4+Math.sin(t*1.5)*.035;
+
  boy.position.y=.4+Math.sin(t*1.5+1)*.035;
+
  camera.position.x=Math.sin(t*.08)*.6;
+
  camera.lookAt(0,5,-9);
 
+
  if(t-lastBurst>5.5){
+
   launchFirework();
+
   lastBurst=t;
+
  }
+
+
  for(let i=bursts.length-1;i>=0;i--){
+
   const b=bursts[i];
+
   b.life--;
+
   for(const p of b.group.children){
+
    p.position.addScaledVector(p.userData.vel,.035);
+
    p.userData.vel.y-=.012;
+
    p.material.opacity=Math.max(0,b.life/100);
+
   }
+
   if(b.life<=0){
+
    scene.remove(b.group);
+
    b.group.traverse(obj=>{
-    if(obj.isMesh){obj.geometry.dispose();obj.material.dispose();}
+
+    if(obj.isMesh){
+
+     obj.geometry.dispose();
+
+     obj.material.dispose();
+
+    }
+
    });
+
    bursts.splice(i,1);
+
   }
+
  }
+
  renderer.render(scene,camera);
+
 }
+
 animate();
+
 </script>
+
 </body>
 </html>
 
