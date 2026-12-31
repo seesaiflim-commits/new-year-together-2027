@@ -64,6 +64,30 @@ footer{text-align:center;color:#bdb2d1;font-size:12px;margin:25px 0 0}
  .countnum{font-size:clamp(48px,12vw,76px)}
 }
 </style>
+
+<style>
+.floating-wish{position:fixed;z-index:20;left:var(--x);bottom:-45px;color:#ffe0ef;font:500 17px Kanit,sans-serif;text-shadow:0 0 12px #ff8fc8,0 2px 8px #000;white-space:nowrap;pointer-events:none;animation:wishRise var(--duration) ease-out forwards}
+@keyframes wishRise{0%{transform:translateY(0) scale(.7) rotate(-5deg);opacity:0}12%{opacity:1}75%{opacity:1}100%{transform:translateY(-110vh) scale(1.25) rotate(8deg);opacity:0}}
+#yearSign{cursor:pointer;transition:transform .2s,filter .2s}
+#yearSign:active{transform:scale(.94);filter:brightness(1.25)}
+</style>
+<style>
+.song-list{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:12px 0}
+.song-choice{background:#ffffff16;border:1px solid #ffc4df88;color:#ffe5f2}
+.song-choice.active{background:linear-gradient(100deg,#ffacd2,#ffe2b9);color:#43213d}
+.song-title{font-size:13px;color:#ffe0ef;margin:8px 0}
+.midnight-wish{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:18px;background:#070b25df;backdrop-filter:blur(7px)}
+.midnight-wish.show{display:flex;animation:midFade .8s ease both}
+@keyframes midFade{from{opacity:0}to{opacity:1}}
+.midnight-card{width:min(92vw,480px);padding:30px 22px;text-align:center;border:1px solid #ffd9ed99;border-radius:26px;background:linear-gradient(145deg,#292052f5,#612c65f5);box-shadow:0 0 55px #ff8fc866}
+.midnight-sparkle{font-size:28px;color:#ffe0a8;letter-spacing:10px}
+.midnight-small{font-size:11px;letter-spacing:4px;color:#ffd8ef}
+.midnight-card h2{font:600 clamp(28px,7vw,42px) 'Playfair Display',serif;color:#fff;margin:12px 0 0}
+.midnight-year{font:700 56px 'Playfair Display',serif;color:#ffd6e9;text-shadow:0 0 25px #ff8fc8}
+.midnight-card p{line-height:1.9;color:#fff0f8}
+.midnight-note{font-size:14px;color:#ffe0a8!important}
+@media(max-width:480px){.song-choice{font-size:12px;padding:9px 11px}.midnight-card{padding:24px 16px}}
+</style>
 </head>
 <body>
 <section id="world">
@@ -117,18 +141,37 @@ footer{text-align:center;color:#bdb2d1;font-size:12px;margin:25px 0 0}
     <button class="alt" id="share2" type="button">แชร์ให้คนรู้ใจ</button>
    </div>
    <p class="small" id="qrNote">เผยแพร่เว็บไซต์ก่อน แล้ว QR จะสร้างจากลิงก์จริงโดยอัตโนมัติ</p>
-   <p class="small">กด “เปิดเพลง” ด้านบนเพื่อฟังเพลงของเรา หรือกดเล่นจากเครื่องเล่นด้านล่างก็ได้ ♡</p>
+   <p class="small">กด “เปิดเพลง” ด้านบนเพื่อฟังเพลงของเรา หรือเลือกรักแรกพบจากรายการด้านล่างก็ได้ ♡</p>
   </section>
  </div>
 
  <section class="music-box" id="musicBox">
-  <p>♡ Our Special Song ♡</p>
+  <p>♡ Our Cute Tattoo Colour Playlist ♡</p>
+  <div class="song-list">
+   <button type="button" class="song-choice active" data-video="uI2PiEz7MRk" data-title="เพลงของเรา">เพลงของเรา</button>
+   <button type="button" class="song-choice" data-video="d1sm_7lOm3k" data-title="No.1">No.1</button>
+   <button type="button" class="song-choice" data-video="rc7KnQAh_1I" data-title="รักแรกพบ">รักแรกพบ</button>
+  </div>
+  <p id="songTitle" class="song-title">กำลังเลือกเพลง: เพลงของเรา ♡</p>
   <iframe id="songFrame"
    src="https://www.youtube.com/embed/uI2PiEz7MRk?playsinline=1&enablejsapi=1"
-   title="Our Special Song - TATTOO COLOUR"
+   title="Tattoo Colour Playlist"
    allow="autoplay; encrypted-media; picture-in-picture"
    allowfullscreen>
   </iframe>
+  <p class="small">เลือกเพลงที่อยากฟังได้เลย เพลงจะเล่นเมื่อกดปุ่มเล่นใน YouTube นะ ♡</p>
+ </section>
+
+ <section id="midnightWish" class="midnight-wish" aria-live="polite">
+  <div class="midnight-card">
+   <div class="midnight-sparkle">✦ ✧ ✦</div>
+   <p class="midnight-small">A NEW CHAPTER BEGINS</p>
+   <h2>HAPPY NEW YEAR</h2>
+   <div class="midnight-year">2027 ♡</div>
+   <p>ขอให้ปีใหม่นี้เต็มไปด้วยรอยยิ้ม<br>ความรัก ความสุข และเรื่องดี ๆ</p>
+   <p class="midnight-note">ขอบคุณที่ได้ใช้ช่วงเวลาพิเศษนี้ด้วยกันนะ 💗</p>
+   <button type="button" id="closeMidnight">ปิดข้อความ</button>
+  </div>
  </section>
  <footer>Made with love ♡ • Thailand time (UTC+7) • See you at midnight!</footer>
 </main>
@@ -156,7 +199,8 @@ function updateCountdown(){
   $('status').textContent='ขอให้ปีนี้เต็มไปด้วยความสุขและเรื่องดี ๆ 🎆';
   if(!reachedNewYear){
    reachedNewYear=true;
-   celebrate(18);
+   window.startCelebration();
+   showMidnightWish();
   }
   return;
  }
@@ -173,7 +217,28 @@ function updateCountdown(){
  }
 }
 updateCountdown();
+
 setInterval(updateCountdown,250);
+
+// Cute floating wishes and a fireworks show when NEXT 2027 is tapped.
+const floatingWishes=['ขอให้มีความสุขนะ ♡','รักและยิ้มเยอะ ๆ 💗','ปีใหม่นี้ใจฟู ✨','ขอให้สมหวังทุกเรื่อง 🌟','You are special ♡','เริ่มต้นสิ่งดี ๆ ด้วยกัน','กอดแน่น ๆ รับปีใหม่ 💕','ขอให้โชคดีตลอดปี 🎀'];
+function floatWish(){
+ const el=document.createElement('div');
+ el.className='floating-wish';
+ el.textContent=floatingWishes[Math.floor(Math.random()*floatingWishes.length)];
+ el.style.setProperty('--x',(5+Math.random()*78)+'vw');
+ el.style.setProperty('--duration',(5+Math.random()*3)+'s');
+ el.style.fontSize=(15+Math.random()*9)+'px';
+ document.body.appendChild(el);
+ setTimeout(()=>el.remove(),8500);
+}
+setInterval(floatWish,1800);
+$('yearSign').addEventListener('click',()=>{
+ $('status').textContent='ขอให้คำอธิษฐานทุกข้อกลายเป็นจริงนะ 🎆💗';
+ for(let i=0;i<18;i++)setTimeout(floatWish,i*130);
+ window.dispatchEvent(new CustomEvent('ny27-fireworks'));
+});
+
 
 /* ปุ่มเปิดเพลงควบคุมเพลง YouTube เพลงเดียวกับเครื่องเล่นด้านล่าง */
 let playing=false;
@@ -195,6 +260,36 @@ $('music').addEventListener('click',()=>{
   $('music').textContent='♫ เปิดเพลง';
  }
 });
+
+// Playlist: switch among Tattoo Colour videos.
+document.querySelectorAll('.song-choice').forEach(button=>{
+ button.addEventListener('click',()=>{
+  const video=button.dataset.video;
+  const title=button.dataset.title;
+  $('songFrame').src='https://www.youtube.com/embed/'+video+'?playsinline=1&enablejsapi=1&autoplay=1';
+  $('songTitle').textContent='กำลังเลือกเพลง: '+title+' ♡';
+  document.querySelectorAll('.song-choice').forEach(b=>b.classList.remove('active'));
+  button.classList.add('active');
+  playing=true;
+  $('music').textContent='♫ ปิดเพลง';
+ });
+});
+
+function showMidnightWish(){
+ const overlay=$('midnightWish');
+ if(overlay)overlay.classList.add('show');
+ const wishes=['ขอให้ทุกวันมีรอยยิ้ม','ขอให้ความรักโอบกอดเราเสมอ','ขอให้สิ่งที่ตั้งใจกลายเป็นจริง','ขอให้ปีนี้ใจดีกับเรา'];
+ for(let i=0;i<24;i++)setTimeout(()=>{
+  const el=document.createElement('div');
+  el.className='floating-wish';
+  el.textContent=wishes[Math.floor(Math.random()*wishes.length)]+' 💗';
+  el.style.setProperty('--x',(4+Math.random()*78)+'vw');
+  el.style.setProperty('--duration',(5+Math.random()*3)+'s');
+  document.body.appendChild(el);
+  setTimeout(()=>el.remove(),8500);
+ },i*180);
+}
+$('closeMidnight').addEventListener('click',()=> $('midnightWish').classList.remove('show'));
 
 /* Guestbook: local mode works immediately; Firebase enables shared messages */
 let db=null,remote=false,localMessages=[];
@@ -471,6 +566,10 @@ window.startCelebration=function(){
 document.getElementById('yearSign').addEventListener('click',window.startCelebration);
 
 let lastBurst=0;
+window.addEventListener('ny27-fireworks',()=>{
+ for(let i=0;i<14;i++)setTimeout(()=>launchFirework(),i*170);
+});
+
 function resize(){
  camera.aspect=innerWidth/innerHeight;
  camera.updateProjectionMatrix();
